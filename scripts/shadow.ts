@@ -138,6 +138,8 @@ try {
         const res = spawnSync("ffmpeg", ["-i", b, "-i", a, "-lavfi", "ssim", "-f", "null", "-"], {
           encoding: "utf8",
         });
+        if (res.error) throw res.error;
+        if (res.status !== 0) throw new Error(`ffmpeg ssim failed (exit ${res.status}): ${(res.stderr ?? "").slice(-300)}`);
         const m = (res.stderr ?? "").match(/All:([0-9.]+)/);
         ssim[String(f)] = m ? Number(m[1]) : 0;
       }
@@ -156,6 +158,8 @@ try {
         const res = spawnSync("ffmpeg", ["-i", ref, "-i", a, "-lavfi", "ssim", "-f", "null", "-"], {
           encoding: "utf8",
         });
+        if (res.error) throw res.error;
+        if (res.status !== 0) throw new Error(`ffmpeg ssim failed (exit ${res.status}): ${(res.stderr ?? "").slice(-300)}`);
         const m = (res.stderr ?? "").match(/All:([0-9.]+)/);
         ssim[String(f)] = m ? Number(m[1]) : 0;
       }
