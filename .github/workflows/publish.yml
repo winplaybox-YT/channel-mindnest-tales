@@ -1,0 +1,117 @@
+# Hourly publish runner across all 8 enabled MindNest channels (en/pt/fr disabled).
+# PUBLISH_MODE defaults to dry: renders + QA + dry ledger check only, zero uploads until live cutover.
+name: Publish
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "Single enabled channel id (e.g. mindnest-hi); empty = all due enabled channels"
+        required: false
+        default: ""
+      n:
+        description: "Explicit fable number (1..14) when channel is set"
+        required: false
+        default: ""
+  schedule:
+    - cron: "5 * * * *"
+permissions:
+  contents: read
+
+env:
+  PUBLISH_MODE: ${{ vars.PUBLISH_MODE || 'dry' }}
+
+jobs:
+  due:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.due.outputs.matrix }}
+      has_work: ${{ steps.due.outputs.has_work }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - id: due
+        env:
+          INPUT_CHANNEL: ${{ inputs.channel }}
+          INPUT_N: ${{ inputs.n }}
+        run: |
+          if [ -n "$INPUT_CHANNEL" ] && [ -n "$INPUT_N" ]; then
+            mat="$(node -e 'console.log(JSON.stringify({ include: [{ channel: process.env.INPUT_CHANNEL, n: Number(process.env.INPUT_N), mode: process.env.PUBLISH_MODE || "dry" }] }))')"
+          else
+            mat="$(npx tsx scripts/due.ts --hours 36 --lead 15)"
+          fi
+          echo "matrix=$mat" >> "$GITHUB_OUTPUT"
+          has="$(node -e 'const m = JSON.parse(process.argv[1]); console.log(m.include.length > 0 ? "true" : "false")' "$mat")"
+          echo "has_work=$has" >> "$GITHUB_OUTPUT"
+
+  post:
+    needs: due
+    if: needs.due.outputs.has_work == 'true'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.due.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: channel
+      - id: pins
+        run: |
+          echo "core=$(node -p 'require("./channel/versions.json")["video-core"]')" >> "$GITHUB_OUTPUT"
+          echo "style=$(node -p 'require("./channel/versions.json")["style-storybook"]')" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: winplaybox-YT/video-core
+          ref: ${{ steps.pins.outputs.core }}
+          token: ${{ secrets.WINPLAYBOX_PRIVATE_TOKEN }}
+          path: video-core
+      - uses: actions/checkout@v4
+        with:
+          repository: winplaybox-YT/style-storybook
+          ref: ${{ steps.pins.outputs.style }}
+          token: ${{ secrets.WINPLAYBOX_PRIVATE_TOKEN }}
+          path: style-storybook
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install --quiet edge-tts
+      - working-directory: channel
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          LEDGER_OPTIONAL: "1"
+        run: |
+          npm ci --no-audit --no-fund
+          npm run private
+          npx tsx scripts/post.ts --channel "${{ matrix.channel }}" --n "${{ matrix.n }}"
+          npx tsx scripts/ledger.ts --channel "${{ matrix.channel }}" --n "${{ matrix.n }}"
+      - name: Upload (live mode only)
+        if: env.PUBLISH_MODE == 'live'
+        working-directory: channel
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          YT_CLIENT_SECRET_JSON: ${{ secrets.YT_CLIENT_SECRET_JSON }}
+          YT_TOKEN_MINDNEST_HI: ${{ secrets.YT_TOKEN_MINDNEST_HI }}
+          YT_TOKEN_MINDNEST_HI_CLIENT: ${{ secrets.YT_TOKEN_MINDNEST_HI_CLIENT }}
+          YT_TOKEN_MINDNEST_ES: ${{ secrets.YT_TOKEN_MINDNEST_ES }}
+          YT_TOKEN_MINDNEST_ES_CLIENT: ${{ secrets.YT_TOKEN_MINDNEST_ES_CLIENT }}
+          YT_TOKEN_MINDNEST_AR: ${{ secrets.YT_TOKEN_MINDNEST_AR }}
+          YT_TOKEN_MINDNEST_AR_CLIENT: ${{ secrets.YT_TOKEN_MINDNEST_AR_CLIENT }}
+          YT_TOKEN_MINDNEST_DE: ${{ secrets.YT_TOKEN_MINDNEST_DE }}
+          YT_TOKEN_MINDNEST_DE_CLIENT: ${{ secrets.YT_TOKEN_MINDNEST_DE_CLIENT }}
+          YT_TOKEN_MINDNEST_JA: ${{ secrets.YT_TOKEN_MINDNEST_JA }}
+          YT_TOKEN_MINDNEST_JA_CLIENT: ${{ secrets.YT_TOKEN_MINDNEST_JA_CLIENT }}
+          YT_TOKEN_MINDNEST_KO: ${{ secrets.YT_TOKEN_MINDNEST_KO }}
+          YT_TOKEN_MINDNEST_KO_CLIENT: ${{ secrets.YT_TOKEN_MINDNEST_KO_CLIENT }}
+          YT_TOKEN_MINDNEST_FIL: ${{ secrets.YT_TOKEN_MINDNEST_FIL }}
+          YT_TOKEN_MINDNEST_FIL_CLIENT: ${{ secrets.YT_TOKEN_MINDNEST_FIL_CLIENT }}
+          YT_TOKEN_MINDNEST_VI: ${{ secrets.YT_TOKEN_MINDNEST_VI }}
+          YT_TOKEN_MINDNEST_VI_CLIENT: ${{ secrets.YT_TOKEN_MINDNEST_VI_CLIENT }}
+        run: npx tsx scripts/upload.ts --channel "${{ matrix.channel }}" --n "${{ matrix.n }}"

@@ -1,0 +1,40 @@
+# Golden frame parity against Winplaybox/Remotion (schedule / workflow_dispatch only — uses WINPLAYBOX_PRIVATE_TOKEN).
+name: Golden parity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "45 3 * * *"
+permissions:
+  contents: read
+
+jobs:
+  golden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: channel
+      - id: pins
+        run: |
+          echo "core=$(node -p 'require("./channel/versions.json")["video-core"]')" >> "$GITHUB_OUTPUT"
+          echo "style=$(node -p 'require("./channel/versions.json")["style-storybook"]')" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: winplaybox-YT/video-core
+          ref: ${{ steps.pins.outputs.core }}
+          token: ${{ secrets.WINPLAYBOX_PRIVATE_TOKEN }}
+          path: video-core
+      - uses: actions/checkout@v4
+        with:
+          repository: winplaybox-YT/style-storybook
+          ref: ${{ steps.pins.outputs.style }}
+          token: ${{ secrets.WINPLAYBOX_PRIVATE_TOKEN }}
+          path: style-storybook
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - working-directory: channel
+        run: |
+          npm ci --no-audit --no-fund
+          npm run private
+          ./scripts/golden.sh

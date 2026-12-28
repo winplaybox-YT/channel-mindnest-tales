@@ -1,0 +1,86 @@
+# Daily dry-mode shadow comparison against live Winplaybox/Remotion (schedule / workflow_dispatch only).
+# Runs on MindNest's real daily schedule (15:30 IST = 10:00 UTC) and records results on the `shadow` branch.
+name: Shadow
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "IST date (YYYY-MM-DD); empty = today IST"
+        required: false
+        default: ""
+      n:
+        description: "Explicit fable number (1..14); empty = today's scheduled post or latest authored fable"
+        required: false
+        default: ""
+  schedule:
+    - cron: "0 10 * * *"
+permissions:
+  contents: write
+
+jobs:
+  shadow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: channel
+      - id: pins
+        run: |
+          echo "core=$(node -p 'require("./channel/versions.json")["video-core"]')" >> "$GITHUB_OUTPUT"
+          echo "style=$(node -p 'require("./channel/versions.json")["style-storybook"]')" >> "$GITHUB_OUTPUT"
+          echo "live=$(node -p 'require("./channel/versions.json")["remotion-live"]')" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: winplaybox-YT/video-core
+          ref: ${{ steps.pins.outputs.core }}
+          token: ${{ secrets.WINPLAYBOX_PRIVATE_TOKEN }}
+          path: video-core
+      - uses: actions/checkout@v4
+        with:
+          repository: winplaybox-YT/style-storybook
+          ref: ${{ steps.pins.outputs.style }}
+          token: ${{ secrets.WINPLAYBOX_PRIVATE_TOKEN }}
+          path: style-storybook
+      - uses: actions/checkout@v4
+        with:
+          repository: Winplaybox/Remotion
+          ref: ${{ steps.pins.outputs.live }}
+          path: Remotion
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - working-directory: channel
+        env:
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_N: ${{ inputs.n }}
+        run: |
+          npm ci --no-audit --no-fund
+          npm run private
+          args=(--live ../Remotion --out output/shadow.json)
+          [ -n "$INPUT_DATE" ] && args+=(--date "$INPUT_DATE")
+          [ -n "$INPUT_N" ] && args+=(--n "$INPUT_N")
+          npx tsx scripts/shadow.ts "${args[@]}"
+      - name: Record shadow run on shadow branch
+        working-directory: channel
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp output/shadow.json /tmp/shadow-today.json
+          if git ls-remote --exit-code --heads origin shadow >/dev/null 2>&1; then
+            git fetch origin shadow
+            git checkout -B shadow origin/shadow
+          else
+            git checkout --orphan shadow
+            git rm -rf . >/dev/null 2>&1 || true
+          fi
+          node -e '
+            const fs = require("node:fs");
+            const next = JSON.parse(fs.readFileSync("/tmp/shadow-today.json", "utf8"));
+            const prev = fs.existsSync("history.json") ? JSON.parse(fs.readFileSync("history.json", "utf8")) : [];
+            const kept = prev.filter((r) => r.date !== next.date);
+            kept.push(next);
+            kept.sort((a, b) => a.date.localeCompare(b.date));
+            fs.writeFileSync("history.json", JSON.stringify(kept, null, 2) + "\n");
+          '
+          git add history.json
+          git diff --cached --quiet || (git commit -m "shadow: $(node -p 'require("/tmp/shadow-today.json").date')" && git push origin shadow)
