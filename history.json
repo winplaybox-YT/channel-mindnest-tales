@@ -1,0 +1,86 @@
+[
+  {
+    "date": "2026-12-28",
+    "liveSha": "e6d70e27df40fb98cee6d5f266030c1a1c4d1bfc",
+    "ok": true,
+    "slots": [
+      {
+        "channel": "mindnest-hi",
+        "slot": 0,
+        "n": 14,
+        "diffs": [],
+        "ssim": {
+          "120": 0.994115
+        },
+        "renderSeconds": 4.1,
+        "ok": true
+      },
+      {
+        "channel": "mindnest-es",
+        "slot": 0,
+        "n": 14,
+        "diffs": [],
+        "ssim": {},
+        "renderSeconds": 0,
+        "ok": true
+      },
+      {
+        "channel": "mindnest-ar",
+        "slot": 0,
+        "n": 14,
+        "diffs": [],
+        "ssim": {},
+        "renderSeconds": 0,
+        "ok": true
+      },
+      {
+        "channel": "mindnest-de",
+        "slot": 0,
+        "n": 14,
+        "diffs": [],
+        "ssim": {},
+        "renderSeconds": 0,
+        "ok": true
+      },
+      {
+        "channel": "mindnest-ja",
+        "slot": 0,
+        "n": 14,
+        "diffs": [],
+        "ssim": {
+          "15": 0.990998,
+          "120": 0.993488
+        },
+        "renderSeconds": 3.5,
+        "ok": true
+      },
+      {
+        "channel": "mindnest-ko",
+        "slot": 0,
+        "n": 14,
+        "diffs": [],
+        "ssim": {},
+        "renderSeconds": 0,
+        "ok": true
+      },
+      {
+        "channel": "mindnest-fil",
+        "slot": 0,
+        "n": 14,
+        "diffs": [],
+        "ssim": {},
+        "renderSeconds": 0,
+        "ok": true
+      },
+      {
+        "channel": "mindnest-vi",
+        "slot": 0,
+        "n": 14,
+        "diffs": [],
+        "ssim": {},
+        "renderSeconds": 0,
+        "ok": true
+      }
+    ]
+  }
+]
