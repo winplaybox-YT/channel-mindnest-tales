@@ -1,6 +1,6 @@
 {
-  "source": "Winplaybox/Remotion@333a10a04998a91b75b78945caf55abe7840d446",
-  "fableCount": 15,
+  "source": "Winplaybox/Remotion@220be47cb65d9d1452c81ab3536dedbd57ec417d",
+  "fableCount": 16,
   "channels": {
     "mindnest-hi": {
       "id": "mindnest-hi",
@@ -1555,6 +1555,81 @@
             ],
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "watercolor-storybook"
+          }
+        },
+        {
+          "n": 16,
+          "meta": {
+            "title": "चिंटू और नन्हा बातू | MindNest Tales #16 #shorts",
+            "description": "चिंटू और नन्हा बातू\nआज की सीख: जब आँखें न देखें तब दिल से सुनो\n\nMindNest Tales · Bachchon ki Kahani\nSubscribe @HindiMindNestTales\n#kahani #bachonkikahani #moralstories #hindistories #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "bachchon ki kahani",
+              "shorts"
+            ],
+            "caption": "चिंटू और नन्हा बातू 🐆\nआज की सीख: जब आँखें न देखें तब दिल से सुनो\n#kahani #bachonkikahani #moralstories #hindistories #reels",
+            "language": "hi",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "hi",
+            "fable": 16,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "चिंटू और",
+              "नन्हा बातू"
+            ],
+            "moralLabel": "आज की सीख",
+            "moral": [
+              "जब आँखें न देखें",
+              "तब दिल से सुनो"
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "चिंटू और नन्हा बातू",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "शाम ढलते ही चिंटू खेलते-खेलते एक अंधेरी और गहरी पथरीली गुफा में भटक गया!",
+                "seconds": 5.5
+              },
+              {
+                "kind": "story",
+                "narration": "वह घबराकर तेज़ी से इधर-उधर दौड़ा, पर हर मोड़ पर नुकीली चट्टानों से टकराने लगा।",
+                "seconds": 6
+              },
+              {
+                "kind": "story",
+                "narration": "तभी हवा में पंखों की सरसराहट हुई, और नन्हा चमगादड़ बातू चिंटू की नाक के पास आकर रुका!",
+                "seconds": 6.5
+              },
+              {
+                "kind": "story",
+                "narration": "बातू ने कहा, 'आँखें बंद करो और हवा की सरगोशी सुनो', और चिंटू को सुरक्षित बाहर पहुँचा दिया।",
+                "seconds": 6.9
+              },
+              {
+                "kind": "moral",
+                "narration": "आज की सीख: जब आँखें न देखें तब दिल से सुनो",
+                "seconds": 4.2
+              },
+              {
+                "kind": "goodbye",
+                "narration": "कल फिर मिलेंगे, एक नई कहानी के साथ!",
+                "seconds": 3.5
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "crayon-kids"
           }
         }
       ]
@@ -3113,6 +3188,81 @@
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "watercolor-storybook"
           }
+        },
+        {
+          "n": 16,
+          "meta": {
+            "title": "Chintu y el Murciélago | MindNest Tales #16 #shorts",
+            "description": "Chintu y el Murciélago\nMORALEJA: Si no puedes ver Escucha bien\n\nMindNest Tales · Cuentos\nSubscribe @SpanishMindNestTales\n#cuentos #cuentosinfantiles #fabulas #cuentosparaniños #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "cuentos",
+              "shorts"
+            ],
+            "caption": "Chintu y el Murciélago 🐆\nMORALEJA: Si no puedes ver Escucha bien\n#cuentos #cuentosinfantiles #fabulas #cuentosparaniños #reels",
+            "language": "es",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "es",
+            "fable": 16,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu y el",
+              "Murciélago"
+            ],
+            "moralLabel": "MORALEJA",
+            "moral": [
+              "Si no puedes ver",
+              "Escucha bien"
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu y el Murciélago",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "¡Al caer la tarde, Chintu se perdió dentro de un desfiladero rocoso y muy oscuro!",
+                "seconds": 6.2
+              },
+              {
+                "kind": "story",
+                "narration": "Asustado, corrió a toda velocidad a ciegas, pero solo chocaba contra piedras duras.",
+                "seconds": 6.4
+              },
+              {
+                "kind": "story",
+                "narration": "De repente, un suave aleteo brilló arriba y el pequeño murciélago Batu bajó volando.",
+                "seconds": 6.5
+              },
+              {
+                "kind": "story",
+                "narration": "Batu le susurró que cerrara los ojos y escuchara la brisa, guiándolo a salvo hasta casa.",
+                "seconds": 6.8
+              },
+              {
+                "kind": "moral",
+                "narration": "La moraleja de hoy: Si no puedes ver Escucha bien",
+                "seconds": 4.8
+              },
+              {
+                "kind": "goodbye",
+                "narration": "¡Nos vemos mañana con un cuento nuevo!",
+                "seconds": 3.7
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "crayon-kids"
+          }
         }
       ]
     },
@@ -4669,6 +4819,81 @@
             ],
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "watercolor-storybook"
+          }
+        },
+        {
+          "n": 16,
+          "meta": {
+            "title": "شينتو والخفاش الصغير | MindNest Tales #16 #shorts",
+            "description": "شينتو والخفاش الصغير\nالعبرة: حين يغيب النور استمع بقلبك\n\nMindNest Tales · قصص أطفال\nSubscribe @ArabicMindNestTales\n#قصص_اطفال #حكايات #قصص #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "قصص أطفال",
+              "shorts"
+            ],
+            "caption": "شينتو والخفاش الصغير 🐆\nالعبرة: حين يغيب النور استمع بقلبك\n#قصص_اطفال #حكايات #قصص #reels",
+            "language": "ar",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "ar",
+            "fable": 16,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "شينتو",
+              "والخفاش الصغير"
+            ],
+            "moralLabel": "العبرة",
+            "moral": [
+              "حين يغيب النور",
+              "استمع بقلبك"
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "شينتو والخفاش الصغير",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "مع غروب الشمس، ضل شينتو طريقه داخل وادٍ صخري مظلم وموحش للغاية!",
+                "seconds": 4.8
+              },
+              {
+                "kind": "story",
+                "narration": "أسرع شينتو بالركض مذعوراً باحثاً عن المخرج، لكنه اصطدم بالصخور الباردة.",
+                "seconds": 5.5
+              },
+              {
+                "kind": "story",
+                "narration": "وفجأة، سُمع رفرفة أجنحة لطيفة في العتمة، وهبط الخفاش الصغير باتو أمامه مباشرة!",
+                "seconds": 6
+              },
+              {
+                "kind": "story",
+                "narration": "همس باتو له أن يغمض عينيه وينصت لنسيم الرياح، وقاده برقة وأمان إلى النور.",
+                "seconds": 5.6
+              },
+              {
+                "kind": "moral",
+                "narration": "عبرة اليوم: حين يغيب النور استمع بقلبك",
+                "seconds": 3.9
+              },
+              {
+                "kind": "goodbye",
+                "narration": "نلتقي غدًا مع قصة جديدة!",
+                "seconds": 3.3
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "crayon-kids"
           }
         }
       ]
@@ -6227,6 +6452,81 @@
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "watercolor-storybook"
           }
+        },
+        {
+          "n": 16,
+          "meta": {
+            "title": "Chintu und die Fledermaus | MindNest Tales #16 #shorts",
+            "description": "Chintu und die Fledermaus\nDIE MORAL: Siehst du nichts Hör genau hin\n\nMindNest Tales · Geschichten\nSubscribe @GermanMindNestTales\n#gutenachtgeschichte #kindergeschichten #fabeln #märchen #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "geschichten",
+              "shorts"
+            ],
+            "caption": "Chintu und die Fledermaus 🐆\nDIE MORAL: Siehst du nichts Hör genau hin\n#gutenachtgeschichte #kindergeschichten #fabeln #märchen #reels",
+            "language": "de",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "de",
+            "fable": 16,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu und die",
+              "Fledermaus"
+            ],
+            "moralLabel": "DIE MORAL",
+            "moral": [
+              "Siehst du nichts",
+              "Hör genau hin"
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu und die Fledermaus",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Als die Dämmerung hereinbrach, verirrte sich Chintu in einer stockdunklen Schlucht!",
+                "seconds": 6.4
+              },
+              {
+                "kind": "story",
+                "narration": "Voller Panik rannte er blindlings los, stieß sich aber nur an den harten Felsen.",
+                "seconds": 6.2
+              },
+              {
+                "kind": "story",
+                "narration": "Plötzlich raschelten kleine Flügel in der Luft, und die Fledermaus Batu landete sanft vor ihm.",
+                "seconds": 7.2
+              },
+              {
+                "kind": "story",
+                "narration": "Batu flüsterte ihm zu, die Augen zu schließen und dem Wind zu lauschen, und führte ihn sicher heim.",
+                "seconds": 7.6
+              },
+              {
+                "kind": "moral",
+                "narration": "Die Moral von heute: Siehst du nichts Hör genau hin",
+                "seconds": 4.9
+              },
+              {
+                "kind": "goodbye",
+                "narration": "Bis morgen, mit einer neuen Geschichte!",
+                "seconds": 3.8
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "crayon-kids"
+          }
         }
       ]
     },
@@ -7783,6 +8083,81 @@
             ],
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "watercolor-storybook"
+          }
+        },
+        {
+          "n": 16,
+          "meta": {
+            "title": "チントゥと ここうもり | MindNest Tales #16 #shorts",
+            "description": "チントゥと ここうもり\nきょうのおしえ: みえないとき こころできこう\n\nMindNest Tales · おはなし\nSubscribe @JapaneseMindNestTales\n#絵本 #童話 #読み聞かせ #子供向け #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "おはなし",
+              "shorts"
+            ],
+            "caption": "チントゥと ここうもり 🐆\nきょうのおしえ: みえないとき こころできこう\n#絵本 #童話 #読み聞かせ #子供向け #reels",
+            "language": "ja",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "ja",
+            "fable": 16,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "チントゥと",
+              "ここうもり"
+            ],
+            "moralLabel": "きょうのおしえ",
+            "moral": [
+              "みえないとき",
+              "こころできこう"
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "チントゥと ここうもり",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "夕暮れどき、チントゥは暗くて深い谷底へ落ちてしまいました！",
+                "seconds": 2.5
+              },
+              {
+                "kind": "story",
+                "narration": "暗闇の中であわてて走り回ると、ごつごつした岩にぶつかってしまいます。",
+                "seconds": 2.6
+              },
+              {
+                "kind": "story",
+                "narration": "そのとき、パタパタと羽音がして、小さなコウモリのバトゥが現れました！",
+                "seconds": 2.6
+              },
+              {
+                "kind": "story",
+                "narration": "バトゥは目を閉じて風を信じるようささやき、チントゥをお家へ導きました。",
+                "seconds": 2.7
+              },
+              {
+                "kind": "moral",
+                "narration": "きょうのおしえ。 みえないとき こころできこう",
+                "seconds": 3.5
+              },
+              {
+                "kind": "goodbye",
+                "narration": "またあした、あたらしいおはなしで あおうね！",
+                "seconds": 3.3
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "crayon-kids"
           }
         }
       ]
@@ -9341,6 +9716,81 @@
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "watercolor-storybook"
           }
+        },
+        {
+          "n": 16,
+          "meta": {
+            "title": "친투와 아기 박쥐 | MindNest Tales #16 #shorts",
+            "description": "친투와 아기 박쥐\n오늘의 교훈: 앞이 어두울 땐 귀를 기울여요\n\nMindNest Tales · 동화\nSubscribe @KoreanMindNestTales\n#동화 #어린이동화 #교훈 #동화책 #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "동화",
+              "shorts"
+            ],
+            "caption": "친투와 아기 박쥐 🐆\n오늘의 교훈: 앞이 어두울 땐 귀를 기울여요\n#동화 #어린이동화 #교훈 #동화책 #reels",
+            "language": "ko",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "ko",
+            "fable": 16,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "친투와",
+              "아기 박쥐"
+            ],
+            "moralLabel": "오늘의 교훈",
+            "moral": [
+              "앞이 어두울 땐",
+              "귀를 기울여요"
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "친투와 아기 박쥐",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "어스름이 내리자, 친투는 어둡고 깊은 바위 골짜기에서 길을 잃고 말았어요!",
+                "seconds": 3.2
+              },
+              {
+                "kind": "story",
+                "narration": "당황한 친투는 서둘러 뛰었지만, 뾰족하고 차가운 바위에 부딪히기만 했지요.",
+                "seconds": 3.2
+              },
+              {
+                "kind": "story",
+                "narration": "바로 그때, 귓가에 부드러운 날갯짓 소리가 들리며 아기 박쥐 바투가 내려앉았어요!",
+                "seconds": 3.5
+              },
+              {
+                "kind": "story",
+                "narration": "바투는 눈을 감고 바람 소리에 귀를 기울이라고 말하며 친투를 안전하게 이끌어 주었답니다.",
+                "seconds": 3.8
+              },
+              {
+                "kind": "moral",
+                "narration": "오늘의 교훈: 앞이 어두울 땐 귀를 기울여요",
+                "seconds": 3.5
+              },
+              {
+                "kind": "goodbye",
+                "narration": "내일 새로운 이야기로 또 만나요!",
+                "seconds": 3.3
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "crayon-kids"
+          }
         }
       ]
     },
@@ -10898,6 +11348,81 @@
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "watercolor-storybook"
           }
+        },
+        {
+          "n": 16,
+          "meta": {
+            "title": "Si Chintu at Ang Paniki | MindNest Tales #16 #shorts",
+            "description": "Si Chintu at Ang Paniki\nARAL: Kung madilim Makinig maigi\n\nMindNest Tales · Kwentong Pambata\nSubscribe @FilipinoMindNestTales\n#kwentongpambata #pabula #kwento #aralingbuhay #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "kwentong pambata",
+              "shorts"
+            ],
+            "caption": "Si Chintu at Ang Paniki 🐆\nARAL: Kung madilim Makinig maigi\n#kwentongpambata #pabula #kwento #aralingbuhay #reels",
+            "language": "fil",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "fil",
+            "fable": 16,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Si Chintu at",
+              "Ang Paniki"
+            ],
+            "moralLabel": "ARAL",
+            "moral": [
+              "Kung madilim",
+              "Makinig maigi"
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Si Chintu at Ang Paniki",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Paglubog ng araw, naligaw si Chintu sa loob ng isang madilim at mababatong bangin!",
+                "seconds": 6.3
+              },
+              {
+                "kind": "story",
+                "narration": "Natarantang tumakbo nang mabilis si Chintu ngunit nabangga lang sa matitigas na bato.",
+                "seconds": 6.5
+              },
+              {
+                "kind": "story",
+                "narration": "Biglang may narinig na malumanay na pagaspas, at lumapag sa harap niya ang munting paniki na si Batu!",
+                "seconds": 7.8
+              },
+              {
+                "kind": "story",
+                "narration": "Ibinulong ni Batu na ipikit ang mga mata at pakinggan ang ihip ng hangin, at naiuwi siya nang ligtas.",
+                "seconds": 7.8
+              },
+              {
+                "kind": "moral",
+                "narration": "Ang aral ngayon: Kung madilim Makinig maigi",
+                "seconds": 4.3
+              },
+              {
+                "kind": "goodbye",
+                "narration": "Kita-kits bukas sa isang bagong kuwento!",
+                "seconds": 3.9000000000000004
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "crayon-kids"
+          }
         }
       ]
     },
@@ -12430,6 +12955,80 @@
               {
                 "kind": "moral",
                 "narration": "Today's moral: Still eyes see hidden wonders.",
+                "seconds": 4.5
+              },
+              {
+                "kind": "goodbye",
+                "narration": "See you tomorrow with a brand-new story!",
+                "seconds": 3.9000000000000004
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3"
+          }
+        },
+        {
+          "n": 16,
+          "meta": {
+            "title": "Chintu And The Little Bat | MindNest Tales #16 #shorts",
+            "description": "Chintu And The Little Bat\nMORAL: When eyes cannot Listen closely\n\nMindNest Tales · Bedtime Stories\nSubscribe @EnglishMindNestTales\n#bedtimestories #kidsstories #moralstories #fables #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "bedtime stories",
+              "shorts"
+            ],
+            "caption": "Chintu And The Little Bat 🐆\nMORAL: When eyes cannot Listen closely\n#bedtimestories #kidsstories #moralstories #fables #reels",
+            "language": "en",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "en",
+            "fable": 16,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu And",
+              "The Little Bat"
+            ],
+            "moralLabel": "MORAL",
+            "moral": [
+              "When eyes cannot",
+              "Listen closely"
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu And The Little Bat",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "As dusk fell, Chintu took a wrong leap and tumbled into a dark, shadowy ravine!",
+                "seconds": 6.1
+              },
+              {
+                "kind": "story",
+                "narration": "Panicking in the gloom, he dashed left and right, only to bump painfully into jagged stones.",
+                "seconds": 7.1
+              },
+              {
+                "kind": "story",
+                "narration": "Suddenly, gentle wings fluttered overhead, and tiny Batu the fruit bat hovered right before his nose!",
+                "seconds": 7.8
+              },
+              {
+                "kind": "story",
+                "narration": "Batu whispered to close his eyes and trust the whispering breeze, guiding Chintu safely home.",
+                "seconds": 7.2
+              },
+              {
+                "kind": "moral",
+                "narration": "Today's moral: When eyes cannot Listen closely",
                 "seconds": 4.5
               },
               {
@@ -13982,6 +14581,80 @@
             ],
             "music": "mindnest-v2/audio/music-box-loop.mp3"
           }
+        },
+        {
+          "n": 16,
+          "meta": {
+            "title": "Chintu e o Morceguinho | MindNest Tales #16 #shorts",
+            "description": "Chintu e o Morceguinho\nMORAL: Se não puder ver Escute com calma\n\nMindNest Tales · Historinhas\nSubscribe @PortugueseMindNestTales\n#historinhas #historiasinfantis #fabulas #historiaparadormir #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "historinhas",
+              "shorts"
+            ],
+            "caption": "Chintu e o Morceguinho 🐆\nMORAL: Se não puder ver Escute com calma\n#historinhas #historiasinfantis #fabulas #historiaparadormir #reels",
+            "language": "pt",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "pt",
+            "fable": 16,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu e o",
+              "Morceguinho"
+            ],
+            "moralLabel": "MORAL",
+            "moral": [
+              "Se não puder ver",
+              "Escute com calma"
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu e o Morceguinho",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Ao cair da tarde, Chintu se perdeu dentro de uma garganta rochosa e muito escura!",
+                "seconds": 6.2
+              },
+              {
+                "kind": "story",
+                "narration": "Assustado, ele correu às cegas procurando a saída, mas só bateu nas pedras pontiagudas.",
+                "seconds": 6.7
+              },
+              {
+                "kind": "story",
+                "narration": "De repente, um suave bater de asas soou no ar, e o pequeno morcego Batu pousou ao seu lado!",
+                "seconds": 7
+              },
+              {
+                "kind": "story",
+                "narration": "Batu sussurrou para fechar os olhos e escutar o som do vento, guiando Chintu com segurança de volta.",
+                "seconds": 7.7
+              },
+              {
+                "kind": "moral",
+                "narration": "A moral de hoje: Se não puder ver Escute com calma",
+                "seconds": 4.8
+              },
+              {
+                "kind": "goodbye",
+                "narration": "Até amanhã com uma nova história!",
+                "seconds": 3.3
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3"
+          }
         }
       ]
     },
@@ -15514,6 +16187,80 @@
               {
                 "kind": "moral",
                 "narration": "La morale du jour : L'œil apaisé voit l'invisible.",
+                "seconds": 4.8
+              },
+              {
+                "kind": "goodbye",
+                "narration": "À demain pour une nouvelle histoire !",
+                "seconds": 3.5999999999999996
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3"
+          }
+        },
+        {
+          "n": 16,
+          "meta": {
+            "title": "Chintu et la Chauve-souris | MindNest Tales #16 #shorts",
+            "description": "Chintu et la Chauve-souris\nLA MORALE: Quand tout est Écoute ton cœur\n\nMindNest Tales · Histoires\nSubscribe @FrenchMindNestTales\n#histoirepourenfants #contes #fables #histoiredusoir #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "histoires",
+              "shorts"
+            ],
+            "caption": "Chintu et la Chauve-souris 🐆\nLA MORALE: Quand tout est Écoute ton cœur\n#histoirepourenfants #contes #fables #histoiredusoir #reels",
+            "language": "fr",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "fr",
+            "fable": 16,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu et la",
+              "Chauve-souris"
+            ],
+            "moralLabel": "LA MORALE",
+            "moral": [
+              "Quand tout est",
+              "Écoute ton cœur"
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu et la Chauve-souris",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Au crépuscule, Chintu fit un faux pas et s'égara dans un ravin rocheux plongé dans le noir!",
+                "seconds": 7
+              },
+              {
+                "kind": "story",
+                "narration": "Paniqué, il courut dans tous les sens pour fuir, mais ne fit que heurter de froides pierres.",
+                "seconds": 7.1
+              },
+              {
+                "kind": "story",
+                "narration": "Soudain, un doux battement d'ailes résonna, et la petite chauve-souris Batu vint se poser devant lui!",
+                "seconds": 7.8
+              },
+              {
+                "kind": "story",
+                "narration": "Batu lui murmura de fermer les yeux et d'écouter la brise, le guidant en toute quiétude vers la sortie.",
+                "seconds": 7.9
+              },
+              {
+                "kind": "moral",
+                "narration": "La morale du jour : Quand tout est Écoute ton cœur",
                 "seconds": 4.8
               },
               {
@@ -17057,6 +17804,80 @@
                 "kind": "moral",
                 "narration": "Bài học hôm nay: Tâm bình yên thấy điều lạ.",
                 "seconds": 4.3
+              },
+              {
+                "kind": "goodbye",
+                "narration": "Hẹn gặp lại ngày mai với một câu chuyện mới nhé!",
+                "seconds": 4.5
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3"
+          }
+        },
+        {
+          "n": 16,
+          "meta": {
+            "title": "Chintu Và Chú Dơi Nhỏ | MindNest Tales #16 #shorts",
+            "description": "Chintu Và Chú Dơi Nhỏ\nBÀI HỌC: Khi mắt mờ đi Hãy lắng nghe\n\nMindNest Tales · Truyện thiếu nhi\nSubscribe @VietnameseMindNestTales\n#truyenthieunhi #truyenngungon #truyenkechobe #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "truyện thiếu nhi",
+              "shorts"
+            ],
+            "caption": "Chintu Và Chú Dơi Nhỏ 🐆\nBÀI HỌC: Khi mắt mờ đi Hãy lắng nghe\n#truyenthieunhi #truyenngungon #truyenkechobe #reels",
+            "language": "vi",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "vi",
+            "fable": 16,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu Và",
+              "Chú Dơi Nhỏ"
+            ],
+            "moralLabel": "BÀI HỌC",
+            "moral": [
+              "Khi mắt mờ đi",
+              "Hãy lắng nghe"
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu Và Chú Dơi Nhỏ",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Khi hoàng hôn buông xuống, Chintu vô tình lạc vào một hẻm núi đá tối tăm mịt mù!",
+                "seconds": 6.2
+              },
+              {
+                "kind": "story",
+                "narration": "Chintu hoảng sợ chạy vội vã tìm lối ra, nhưng chỉ va phải những vách đá lạnh buốt.",
+                "seconds": 6.3
+              },
+              {
+                "kind": "story",
+                "narration": "Bỗng nhiên có tiếng đập cánh khẽ khàng, và chú dơi nhỏ Batu nhẹ nhàng đáp xuống trước mũi cậu!",
+                "seconds": 7.2
+              },
+              {
+                "kind": "story",
+                "narration": "Batu thì thầm bảo cậu hãy nhắm mắt và lắng nghe tiếng gió, rồi ân cần dẫn Chintu về nhà bình an.",
+                "seconds": 7.4
+              },
+              {
+                "kind": "moral",
+                "narration": "Bài học hôm nay: Khi mắt mờ đi Hãy lắng nghe",
+                "seconds": 4.4
               },
               {
                 "kind": "goodbye",
