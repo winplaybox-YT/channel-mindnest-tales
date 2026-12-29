@@ -1,6 +1,6 @@
 {
-  "source": "Winplaybox/Remotion@220be47cb65d9d1452c81ab3536dedbd57ec417d",
-  "fableCount": 16,
+  "source": "Winplaybox/Remotion@854f0c443781dec8342507cdddf886225a5d2ab6",
+  "fableCount": 17,
   "channels": {
     "mindnest-hi": {
       "id": "mindnest-hi",
@@ -1630,6 +1630,81 @@
             ],
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "crayon-kids"
+          }
+        },
+        {
+          "n": 17,
+          "meta": {
+            "title": "चिंटू और टूटा घोंसला | MindNest Tales #17 #shorts",
+            "description": "चिंटू और टूटा घोंसला\nआज की सीख: गलती मानना ही असली हिम्मत है।\n\nMindNest Tales · Bachchon ki Kahani\nSubscribe @HindiMindNestTales\n#kahani #bachonkikahani #moralstories #hindistories #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "bachchon ki kahani",
+              "shorts"
+            ],
+            "caption": "चिंटू और टूटा घोंसला 🐆\nआज की सीख: गलती मानना ही असली हिम्मत है।\n#kahani #bachonkikahani #moralstories #hindistories #reels",
+            "language": "hi",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "hi",
+            "fable": 17,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "चिंटू और",
+              "टूटा घोंसला"
+            ],
+            "moralLabel": "आज की सीख",
+            "moral": [
+              "गलती मानना ही",
+              "असली हिम्मत है।"
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "चिंटू और टूटा घोंसला",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "पेड़ की डाली पर बाया चिड़िया तिनका-तिनका जोड़कर अपना सुंदर झूला-घोंसला बुन रही थी।",
+                "seconds": 6.3
+              },
+              {
+                "kind": "story",
+                "narration": "चिंटू तितली पकड़ने के चक्कर में इतनी ज़ोर से उछला कि डाली टूट गई और घोंसला नीचे गिर पड़ा!",
+                "seconds": 6.8
+              },
+              {
+                "kind": "story",
+                "narration": "चिंटू डर के मारे भागने ही वाला था, लेकिन तभी बाया की भीगी आँखें देखकर उसके कदम रुक गए।",
+                "seconds": 6.6
+              },
+              {
+                "kind": "story",
+                "narration": "चिंटू ने भागने के बजाय सॉरी कहा, सबसे मुलायम घास लाकर दी और दोनों ने मिलकर घोंसला फिर से सजा दिया।",
+                "seconds": 7.5
+              },
+              {
+                "kind": "moral",
+                "narration": "आज की सीख: गलती मानना ही असली हिम्मत है।",
+                "seconds": 4.1
+              },
+              {
+                "kind": "goodbye",
+                "narration": "कल फिर मिलेंगे, एक नई कहानी के साथ!",
+                "seconds": 3.5
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "pastel-dream"
           }
         }
       ]
@@ -3263,6 +3338,81 @@
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "crayon-kids"
           }
+        },
+        {
+          "n": 17,
+          "meta": {
+            "title": "Chintu y el Nido Roto | MindNest Tales #17 #shorts",
+            "description": "Chintu y el Nido Roto\nMORALEJA: Reconocer el error es valentía.\n\nMindNest Tales · Cuentos\nSubscribe @SpanishMindNestTales\n#cuentos #cuentosinfantiles #fabulas #cuentosparaniños #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "cuentos",
+              "shorts"
+            ],
+            "caption": "Chintu y el Nido Roto 🐆\nMORALEJA: Reconocer el error es valentía.\n#cuentos #cuentosinfantiles #fabulas #cuentosparaniños #reels",
+            "language": "es",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "es",
+            "fable": 17,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu y el",
+              "Nido Roto"
+            ],
+            "moralLabel": "MORALEJA",
+            "moral": [
+              "Reconocer el error",
+              "es valentía."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu y el Nido Roto",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "En una rama alta, la pequeña Baya tejía con cuidado una hermosa cuna de hierba dorada.",
+                "seconds": 6.6
+              },
+              {
+                "kind": "story",
+                "narration": "¡Chintu saltó jugando tras una hoja brillante y chocó con la rama, rompiendo el delicado nido!",
+                "seconds": 7.2
+              },
+              {
+                "kind": "story",
+                "narration": "Chintu sintió miedo y quiso huir, pero al ver los ojos tristes de Baya, sus patitas se frenaron.",
+                "seconds": 7.4
+              },
+              {
+                "kind": "story",
+                "narration": "En vez de escapar, Chintu pidió perdón, trajo ramitas suaves y juntos repararon el nido con amor.",
+                "seconds": 7.5
+              },
+              {
+                "kind": "moral",
+                "narration": "La moraleja de hoy: Reconocer el error es valentía.",
+                "seconds": 4.9
+              },
+              {
+                "kind": "goodbye",
+                "narration": "¡Nos vemos mañana con un cuento nuevo!",
+                "seconds": 3.7
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "pastel-dream"
+          }
         }
       ]
     },
@@ -4894,6 +5044,81 @@
             ],
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "crayon-kids"
+          }
+        },
+        {
+          "n": 17,
+          "meta": {
+            "title": "شينتو والعش المكسور | MindNest Tales #17 #shorts",
+            "description": "شينتو والعش المكسور\nالعبرة: الاعتراف بالخطأ هو الشجاعة.\n\nMindNest Tales · قصص أطفال\nSubscribe @ArabicMindNestTales\n#قصص_اطفال #حكايات #قصص #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "قصص أطفال",
+              "shorts"
+            ],
+            "caption": "شينتو والعش المكسور 🐆\nالعبرة: الاعتراف بالخطأ هو الشجاعة.\n#قصص_اطفال #حكايات #قصص #reels",
+            "language": "ar",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "ar",
+            "fable": 17,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "شينتو",
+              "والعش المكسور"
+            ],
+            "moralLabel": "العبرة",
+            "moral": [
+              "الاعتراف بالخطأ",
+              "هو الشجاعة."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "شينتو والعش المكسور",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "على غصنٍ عالي، كانت بايا عصفورة الحباك تنسج مهداً رائعاً من خيوط العشب الذهبية.",
+                "seconds": 6.1
+              },
+              {
+                "kind": "story",
+                "narration": "قفز شينتو بحماس ليطارد ورقة متطايرة، فاصطدم بالغصن وسقط العش الصغير مكسوراً!",
+                "seconds": 5.8
+              },
+              {
+                "kind": "story",
+                "narration": "كاد شينتو يهرب خائفاً، لكنه حين رأى دموع بايا الحزينة توقفت خطواته فجأة.",
+                "seconds": 5.5
+              },
+              {
+                "kind": "story",
+                "narration": "بدل أن يهرب، اعتذر شينتو وجمع أنعم الأعشاب، وساعد بايا في إعادة بناء عشهما الجميل.",
+                "seconds": 6.3
+              },
+              {
+                "kind": "moral",
+                "narration": "عبرة اليوم: الاعتراف بالخطأ هو الشجاعة.",
+                "seconds": 4
+              },
+              {
+                "kind": "goodbye",
+                "narration": "نلتقي غدًا مع قصة جديدة!",
+                "seconds": 3.3
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "pastel-dream"
           }
         }
       ]
@@ -6527,6 +6752,81 @@
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "crayon-kids"
           }
+        },
+        {
+          "n": 17,
+          "meta": {
+            "title": "Chintu und das kaputte Nest | MindNest Tales #17 #shorts",
+            "description": "Chintu und das kaputte Nest\nDIE MORAL: Fehler einzusehen zeigt wahren Mut.\n\nMindNest Tales · Geschichten\nSubscribe @GermanMindNestTales\n#gutenachtgeschichte #kindergeschichten #fabeln #märchen #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "geschichten",
+              "shorts"
+            ],
+            "caption": "Chintu und das kaputte Nest 🐆\nDIE MORAL: Fehler einzusehen zeigt wahren Mut.\n#gutenachtgeschichte #kindergeschichten #fabeln #märchen #reels",
+            "language": "de",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "de",
+            "fable": 17,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu und das",
+              "kaputte Nest"
+            ],
+            "moralLabel": "DIE MORAL",
+            "moral": [
+              "Fehler einzusehen",
+              "zeigt wahren Mut."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu und das kaputte Nest",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Hoch auf einem Zweig webte Webervogel Baya geduldig eine zarte Wiege aus goldenem Gras.",
+                "seconds": 6.7
+              },
+              {
+                "kind": "story",
+                "narration": "Chintu sprang übermütig nach einem Blatt, stieß gegen den Ast und riss das kleine Nest entzwei!",
+                "seconds": 7.3
+              },
+              {
+                "kind": "story",
+                "narration": "Chintu wollte voller Schreck weglaufen, doch Bayas traurige Augen ließen ihn plötzlich innehalten.",
+                "seconds": 7.5
+              },
+              {
+                "kind": "story",
+                "narration": "Statt zu fliehen bat Chintu um Entschuldigung, sammelte weiche Halme und half Baya, das Nest zu flicken.",
+                "seconds": 8
+              },
+              {
+                "kind": "moral",
+                "narration": "Die Moral von heute: Fehler einzusehen zeigt wahren Mut.",
+                "seconds": 5.3
+              },
+              {
+                "kind": "goodbye",
+                "narration": "Bis morgen, mit einer neuen Geschichte!",
+                "seconds": 3.8
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "pastel-dream"
+          }
         }
       ]
     },
@@ -8158,6 +8458,81 @@
             ],
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "crayon-kids"
+          }
+        },
+        {
+          "n": 17,
+          "meta": {
+            "title": "チントゥと こわれた巣 | MindNest Tales #17 #shorts",
+            "description": "チントゥと こわれた巣\nきょうのおしえ: まちがいを認める それが本当の勇気。\n\nMindNest Tales · おはなし\nSubscribe @JapaneseMindNestTales\n#絵本 #童話 #読み聞かせ #子供向け #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "おはなし",
+              "shorts"
+            ],
+            "caption": "チントゥと こわれた巣 🐆\nきょうのおしえ: まちがいを認める それが本当の勇気。\n#絵本 #童話 #読み聞かせ #子供向け #reels",
+            "language": "ja",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "ja",
+            "fable": 17,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "チントゥと",
+              "こわれた巣"
+            ],
+            "moralLabel": "きょうのおしえ",
+            "moral": [
+              "まちがいを認める",
+              "それが本当の勇気。"
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "チントゥと こわれた巣",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "木の枝の上で、ハタオリドリのバヤが草をあんで大切なお部屋を作っていました。",
+                "seconds": 2.8
+              },
+              {
+                "kind": "story",
+                "narration": "チントゥが葉っぱを追って大ジャンプすると、枝にぶつかり巣が破れて落ちてしまいました！",
+                "seconds": 3.2
+              },
+              {
+                "kind": "story",
+                "narration": "こわくなって逃げようとしたチントゥでしたが、バヤの悲しそうな瞳を見て足が止まりました。",
+                "seconds": 3.3
+              },
+              {
+                "kind": "story",
+                "narration": "チントゥは逃げずに謝り、やわらかい草を集めて、ふたりでもとの巣より強く直しました。",
+                "seconds": 3.2
+              },
+              {
+                "kind": "moral",
+                "narration": "きょうのおしえ。 まちがいを認める それが本当の勇気。",
+                "seconds": 3.5
+              },
+              {
+                "kind": "goodbye",
+                "narration": "またあした、あたらしいおはなしで あおうね！",
+                "seconds": 3.3
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "pastel-dream"
           }
         }
       ]
@@ -9791,6 +10166,81 @@
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "crayon-kids"
           }
+        },
+        {
+          "n": 17,
+          "meta": {
+            "title": "친투와 부서진 둥지 | MindNest Tales #17 #shorts",
+            "description": "친투와 부서진 둥지\n오늘의 교훈: 실수를 인정하는 것, 진짜 용기예요.\n\nMindNest Tales · 동화\nSubscribe @KoreanMindNestTales\n#동화 #어린이동화 #교훈 #동화책 #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "동화",
+              "shorts"
+            ],
+            "caption": "친투와 부서진 둥지 🐆\n오늘의 교훈: 실수를 인정하는 것, 진짜 용기예요.\n#동화 #어린이동화 #교훈 #동화책 #reels",
+            "language": "ko",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "ko",
+            "fable": 17,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "친투와",
+              "부서진 둥지"
+            ],
+            "moralLabel": "오늘의 교훈",
+            "moral": [
+              "실수를 인정하는 것,",
+              "진짜 용기예요."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "친투와 부서진 둥지",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "높은 나뭇가지 위에서 베짜기새 바야가 황금빛 풀로 아늑한 둥지를 엮고 있었어요.",
+                "seconds": 3.4
+              },
+              {
+                "kind": "story",
+                "narration": "친투가 잎사귀를 쫓아 신나게 뛰어오르다 나뭇가지에 부딪혀 둥지를 부수고 말았어요!",
+                "seconds": 3.5
+              },
+              {
+                "kind": "story",
+                "narration": "겁이 난 친투는 도망치려 했지만, 슬퍼하는 바야의 눈망울을 보고 그 자리에 멈춰 섰어요.",
+                "seconds": 3.8
+              },
+              {
+                "kind": "story",
+                "narration": "친투는 도망치는 대신 사과하고, 부드러운 풀잎을 모아와 바야와 함께 둥지를 더 튼튼하게 고쳤답니다.",
+                "seconds": 4.2
+              },
+              {
+                "kind": "moral",
+                "narration": "오늘의 교훈: 실수를 인정하는 것, 진짜 용기예요.",
+                "seconds": 3.5
+              },
+              {
+                "kind": "goodbye",
+                "narration": "내일 새로운 이야기로 또 만나요!",
+                "seconds": 3.3
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "pastel-dream"
+          }
         }
       ]
     },
@@ -11423,6 +11873,81 @@
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "crayon-kids"
           }
+        },
+        {
+          "n": 17,
+          "meta": {
+            "title": "Si Chintu at ang Pugad | MindNest Tales #17 #shorts",
+            "description": "Si Chintu at ang Pugad\nARAL: Ang pag-amin sa mali ay tunay na tapang.\n\nMindNest Tales · Kwentong Pambata\nSubscribe @FilipinoMindNestTales\n#kwentongpambata #pabula #kwento #aralingbuhay #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "kwentong pambata",
+              "shorts"
+            ],
+            "caption": "Si Chintu at ang Pugad 🐆\nARAL: Ang pag-amin sa mali ay tunay na tapang.\n#kwentongpambata #pabula #kwento #aralingbuhay #reels",
+            "language": "fil",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "fil",
+            "fable": 17,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Si Chintu at",
+              "ang Pugad"
+            ],
+            "moralLabel": "ARAL",
+            "moral": [
+              "Ang pag-amin sa mali",
+              "ay tunay na tapang."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Si Chintu at ang Pugad",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Sa mataas na sanga, masusing hinahabi ng ibong si Baya ang kanyang duyang gawa sa damo.",
+                "seconds": 6.7
+              },
+              {
+                "kind": "story",
+                "narration": "Tumalon si Chintu sa tuwa para hulihin ang dahon, ngunit nabangga niya ang sanga at nasira ang pugad!",
+                "seconds": 7.8
+              },
+              {
+                "kind": "story",
+                "narration": "Nais tumakbo ni Chintu sa takot, ngunit nang makita ang luha ni Baya ay napahinto ang kanyang mga paa.",
+                "seconds": 7.8
+              },
+              {
+                "kind": "story",
+                "narration": "Sa halip na tumakbo, humingi ng tawad si Chintu, nag-ipon ng malalambot na damo, at sama-sama nilang inayos ang pugad.",
+                "seconds": 9.1
+              },
+              {
+                "kind": "moral",
+                "narration": "Ang aral ngayon: Ang pag-amin sa mali ay tunay na tapang.",
+                "seconds": 5.4
+              },
+              {
+                "kind": "goodbye",
+                "narration": "Kita-kits bukas sa isang bagong kuwento!",
+                "seconds": 3.9000000000000004
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "pastel-dream"
+          }
         }
       ]
     },
@@ -13030,6 +13555,80 @@
                 "kind": "moral",
                 "narration": "Today's moral: When eyes cannot Listen closely",
                 "seconds": 4.5
+              },
+              {
+                "kind": "goodbye",
+                "narration": "See you tomorrow with a brand-new story!",
+                "seconds": 3.9000000000000004
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3"
+          }
+        },
+        {
+          "n": 17,
+          "meta": {
+            "title": "Chintu and the Broken Nest | MindNest Tales #17 #shorts",
+            "description": "Chintu and the Broken Nest\nMORAL: Admitting a mistake is true courage.\n\nMindNest Tales · Bedtime Stories\nSubscribe @EnglishMindNestTales\n#bedtimestories #kidsstories #moralstories #fables #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "bedtime stories",
+              "shorts"
+            ],
+            "caption": "Chintu and the Broken Nest 🐆\nMORAL: Admitting a mistake is true courage.\n#bedtimestories #kidsstories #moralstories #fables #reels",
+            "language": "en",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "en",
+            "fable": 17,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu and the",
+              "Broken Nest"
+            ],
+            "moralLabel": "MORAL",
+            "moral": [
+              "Admitting a mistake",
+              "is true courage."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu and the Broken Nest",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "High on a breezy branch, little Baya the weaver bird was knitting a delicate cradle of grass.",
+                "seconds": 7.2
+              },
+              {
+                "kind": "story",
+                "narration": "Chintu leaped excitedly chasing a glowing leaf, crashing straight into the branch and tearing the nest!",
+                "seconds": 7.9
+              },
+              {
+                "kind": "story",
+                "narration": "Chintu wanted to run and hide, but seeing Baya’s tearful eyes stopped him right in his tracks.",
+                "seconds": 7.2
+              },
+              {
+                "kind": "story",
+                "narration": "Instead of running, Chintu said sorry, gathered soft golden stems, and helped Baya weave it stronger than before.",
+                "seconds": 8.7
+              },
+              {
+                "kind": "moral",
+                "narration": "Today's moral: Admitting a mistake is true courage.",
+                "seconds": 4.9
               },
               {
                 "kind": "goodbye",
@@ -14655,6 +15254,80 @@
             ],
             "music": "mindnest-v2/audio/music-box-loop.mp3"
           }
+        },
+        {
+          "n": 17,
+          "meta": {
+            "title": "Chintu e o Ninho Quebrado | MindNest Tales #17 #shorts",
+            "description": "Chintu e o Ninho Quebrado\nMORAL: Reconhecer o erro é verdadeira coragem.\n\nMindNest Tales · Historinhas\nSubscribe @PortugueseMindNestTales\n#historinhas #historiasinfantis #fabulas #historiaparadormir #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "historinhas",
+              "shorts"
+            ],
+            "caption": "Chintu e o Ninho Quebrado 🐆\nMORAL: Reconhecer o erro é verdadeira coragem.\n#historinhas #historiasinfantis #fabulas #historiaparadormir #reels",
+            "language": "pt",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "pt",
+            "fable": 17,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu e o",
+              "Ninho Quebrado"
+            ],
+            "moralLabel": "MORAL",
+            "moral": [
+              "Reconhecer o erro",
+              "é verdadeira coragem."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu e o Ninho Quebrado",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Em um galho alto, a tecelã Baya trançava com carinho um berço dourado feito de folhas.",
+                "seconds": 6.6
+              },
+              {
+                "kind": "story",
+                "narration": "Chintu pulou correndo atrás de uma folha e bateu forte no galho, derrubando o ninho delicado!",
+                "seconds": 7.2
+              },
+              {
+                "kind": "story",
+                "narration": "Com medo, Chintu quase fugiu para se esconder, mas o olhar triste de Baya o fez parar no mesmo instante.",
+                "seconds": 8
+              },
+              {
+                "kind": "story",
+                "narration": "Em vez de fugir, Chintu pediu desculpas, buscou ramos macios e ajudou Baya a tecer tudo de novo.",
+                "seconds": 7.4
+              },
+              {
+                "kind": "moral",
+                "narration": "A moral de hoje: Reconhecer o erro é verdadeira coragem.",
+                "seconds": 5.3
+              },
+              {
+                "kind": "goodbye",
+                "narration": "Até amanhã com uma nova história!",
+                "seconds": 3.3
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3"
+          }
         }
       ]
     },
@@ -16271,6 +16944,80 @@
             ],
             "music": "mindnest-v2/audio/music-box-loop.mp3"
           }
+        },
+        {
+          "n": 17,
+          "meta": {
+            "title": "Chintu et le Nid Cassé | MindNest Tales #17 #shorts",
+            "description": "Chintu et le Nid Cassé\nLA MORALE: Avouer son erreur est un vrai courage.\n\nMindNest Tales · Histoires\nSubscribe @FrenchMindNestTales\n#histoirepourenfants #contes #fables #histoiredusoir #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "histoires",
+              "shorts"
+            ],
+            "caption": "Chintu et le Nid Cassé 🐆\nLA MORALE: Avouer son erreur est un vrai courage.\n#histoirepourenfants #contes #fables #histoiredusoir #reels",
+            "language": "fr",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "fr",
+            "fable": 17,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu et",
+              "le Nid Cassé"
+            ],
+            "moralLabel": "LA MORALE",
+            "moral": [
+              "Avouer son erreur",
+              "est un vrai courage."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu et le Nid Cassé",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Sur une haute branche, le tisserin Baya tressait avec soin un joli berceau d'herbes dorées.",
+                "seconds": 7
+              },
+              {
+                "kind": "story",
+                "narration": "Chintu sauta pour attraper une feuille volante, heurta la branche et déchira le fragile petit nid !",
+                "seconds": 7.6
+              },
+              {
+                "kind": "story",
+                "narration": "Pris de peur, Chintu voulut s'enfuir, mais le regard mouillé de Baya l'arrêta net dans son élan.",
+                "seconds": 7.4
+              },
+              {
+                "kind": "story",
+                "narration": "Au lieu de fuir, Chintu demanda pardon, rapporta des brins très doux et aida Baya à tout réparer.",
+                "seconds": 7.5
+              },
+              {
+                "kind": "moral",
+                "narration": "La morale du jour : Avouer son erreur est un vrai courage.",
+                "seconds": 5.5
+              },
+              {
+                "kind": "goodbye",
+                "narration": "À demain pour une nouvelle histoire !",
+                "seconds": 3.5999999999999996
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3"
+          }
         }
       ]
     },
@@ -17878,6 +18625,80 @@
                 "kind": "moral",
                 "narration": "Bài học hôm nay: Khi mắt mờ đi Hãy lắng nghe",
                 "seconds": 4.4
+              },
+              {
+                "kind": "goodbye",
+                "narration": "Hẹn gặp lại ngày mai với một câu chuyện mới nhé!",
+                "seconds": 4.5
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3"
+          }
+        },
+        {
+          "n": 17,
+          "meta": {
+            "title": "Chintu và Tổ Chim Nhỏ | MindNest Tales #17 #shorts",
+            "description": "Chintu và Tổ Chim Nhỏ\nBÀI HỌC: Dũng cảm nhận lỗi mới là trưởng thành.\n\nMindNest Tales · Truyện thiếu nhi\nSubscribe @VietnameseMindNestTales\n#truyenthieunhi #truyenngungon #truyenkechobe #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "truyện thiếu nhi",
+              "shorts"
+            ],
+            "caption": "Chintu và Tổ Chim Nhỏ 🐆\nBÀI HỌC: Dũng cảm nhận lỗi mới là trưởng thành.\n#truyenthieunhi #truyenngungon #truyenkechobe #reels",
+            "language": "vi",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "vi",
+            "fable": 17,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu và",
+              "Tổ Chim Nhỏ"
+            ],
+            "moralLabel": "BÀI HỌC",
+            "moral": [
+              "Dũng cảm nhận lỗi",
+              "mới là trưởng thành."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu và Tổ Chim Nhỏ",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Trên cành cây cao, chú chim thợ dệt Baya đang cần mẫn đan một chiếc tổ êm ái bằng cỏ vàng.",
+                "seconds": 6.9
+              },
+              {
+                "kind": "story",
+                "narration": "Chintu mải nhảy bắt chiếc lá bay, vô tình va mạnh vào cành cây làm chiếc tổ rách toạc!",
+                "seconds": 6.6
+              },
+              {
+                "kind": "story",
+                "narration": "Chintu định co chân bỏ chạy vì sợ hãi, nhưng nhìn ánh mắt buồn bã của Baya, cậu liền dừng lại.",
+                "seconds": 7.2
+              },
+              {
+                "kind": "story",
+                "narration": "Thay vì trốn chạy, Chintu xin lỗi, đi gom những cọng cỏ mềm nhất để cùng Baya đan lại chiếc tổ bền chắc.",
+                "seconds": 8
+              },
+              {
+                "kind": "moral",
+                "narration": "Bài học hôm nay: Dũng cảm nhận lỗi mới là trưởng thành.",
+                "seconds": 5.2
               },
               {
                 "kind": "goodbye",
