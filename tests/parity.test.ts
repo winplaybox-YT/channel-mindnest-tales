@@ -24,7 +24,7 @@ const golden: GoldenData = JSON.parse(
   fs.readFileSync(path.join(__dirname, "golden/remotion-parity.json"), "utf8"),
 );
 
-describe("MindNest parity with Winplaybox/Remotion@e6d70e27df40fb98cee6d5f266030c1a1c4d1bfc", () => {
+describe("MindNest parity with Winplaybox/Remotion@333a10a04998a91b75b78945caf55abe7840d446", () => {
   test("fable count matches Remotion", () => {
     expect(mindNestCount()).toBe(golden.fableCount);
   });

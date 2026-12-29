@@ -9,7 +9,7 @@ on:
         required: false
         default: ""
       n:
-        description: "Explicit fable number (1..14); empty = today's scheduled post or latest authored fable"
+        description: "Explicit fable number (1..15); empty = today's scheduled post"
         required: false
         default: ""
   schedule:
@@ -49,10 +49,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Install Remotion dependencies
+        working-directory: Remotion
+        run: npm ci --no-audit --no-fund
       - working-directory: channel
         env:
           INPUT_DATE: ${{ inputs.date }}
           INPUT_N: ${{ inputs.n }}
+          START_MINDNEST_HI: "2026-12-14"
+          START_MINDNEST_ES: "2026-12-14"
+          START_MINDNEST_AR: "2026-12-14"
+          START_MINDNEST_DE: "2026-12-14"
+          START_MINDNEST_JA: "2026-12-14"
+          START_MINDNEST_KO: "2026-12-14"
+          START_MINDNEST_FIL: "2026-12-14"
+          START_MINDNEST_VI: "2026-12-14"
         run: |
           npm ci --no-audit --no-fund
           npm run private

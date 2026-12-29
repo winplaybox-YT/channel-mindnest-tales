@@ -36,7 +36,11 @@ describe("shadow comparison", () => {
 
   test("ssimFailures enforces 0.98 threshold", () => {
     expect(ssimFailures({ "15": 0.995, "120": 0.981 })).toEqual([]);
-    expect(ssimFailures({ "15": 0.979 })).toHaveLength(1);
+    expect(ssimFailures({ "15": 0.979, "120": 0.99 })).toHaveLength(1);
+  });
+
+  test("ssimFailures rejects comparisons missing an expected frame", () => {
+    expect(ssimFailures({ "15": 0.995 })).toContain("frame 120: SSIM missing");
   });
 
   test("streak counts consecutive passing days", () => {

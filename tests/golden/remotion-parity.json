@@ -1,10 +1,10 @@
 {
-  "source": "Winplaybox/Remotion@e6d70e27df40fb98cee6d5f266030c1a1c4d1bfc",
-  "fableCount": 14,
+  "source": "Winplaybox/Remotion@333a10a04998a91b75b78945caf55abe7840d446",
+  "fableCount": 15,
   "channels": {
     "mindnest-hi": {
       "id": "mindnest-hi",
-      "startDate": "2026-11-18",
+      "startDate": "2026-12-14",
       "slots": [
         "17:30"
       ],
@@ -12,423 +12,423 @@
       "schedule": [
         {
           "n": 1,
-          "date": "2026-11-18",
-          "slot": 0,
-          "postNumber": 1,
-          "slotTimeISO": "2026-11-18T12:00:00.000Z"
-        },
-        {
-          "n": 2,
-          "date": "2026-11-19",
-          "slot": 0,
-          "postNumber": 2,
-          "slotTimeISO": "2026-11-19T12:00:00.000Z"
-        },
-        {
-          "n": 3,
-          "date": "2026-11-20",
-          "slot": 0,
-          "postNumber": 3,
-          "slotTimeISO": "2026-11-20T12:00:00.000Z"
-        },
-        {
-          "n": 4,
-          "date": "2026-11-21",
-          "slot": 0,
-          "postNumber": 4,
-          "slotTimeISO": "2026-11-21T12:00:00.000Z"
-        },
-        {
-          "n": 5,
-          "date": "2026-11-22",
-          "slot": 0,
-          "postNumber": 5,
-          "slotTimeISO": "2026-11-22T12:00:00.000Z"
-        },
-        {
-          "n": 6,
-          "date": "2026-11-23",
-          "slot": 0,
-          "postNumber": 6,
-          "slotTimeISO": "2026-11-23T12:00:00.000Z"
-        },
-        {
-          "n": 7,
-          "date": "2026-11-24",
-          "slot": 0,
-          "postNumber": 7,
-          "slotTimeISO": "2026-11-24T12:00:00.000Z"
-        },
-        {
-          "n": 8,
-          "date": "2026-11-25",
-          "slot": 0,
-          "postNumber": 8,
-          "slotTimeISO": "2026-11-25T12:00:00.000Z"
-        },
-        {
-          "n": 9,
-          "date": "2026-11-26",
-          "slot": 0,
-          "postNumber": 9,
-          "slotTimeISO": "2026-11-26T12:00:00.000Z"
-        },
-        {
-          "n": 10,
-          "date": "2026-11-27",
-          "slot": 0,
-          "postNumber": 10,
-          "slotTimeISO": "2026-11-27T12:00:00.000Z"
-        },
-        {
-          "n": 11,
-          "date": "2026-11-28",
-          "slot": 0,
-          "postNumber": 11,
-          "slotTimeISO": "2026-11-28T12:00:00.000Z"
-        },
-        {
-          "n": 12,
-          "date": "2026-11-29",
-          "slot": 0,
-          "postNumber": 12,
-          "slotTimeISO": "2026-11-29T12:00:00.000Z"
-        },
-        {
-          "n": 13,
-          "date": "2026-11-30",
-          "slot": 0,
-          "postNumber": 13,
-          "slotTimeISO": "2026-11-30T12:00:00.000Z"
-        },
-        {
-          "n": 14,
-          "date": "2026-12-01",
-          "slot": 0,
-          "postNumber": 14,
-          "slotTimeISO": "2026-12-01T12:00:00.000Z"
-        },
-        {
-          "n": 15,
-          "date": "2026-12-02",
-          "slot": 0,
-          "postNumber": 15,
-          "slotTimeISO": "2026-12-02T12:00:00.000Z"
-        },
-        {
-          "n": 16,
-          "date": "2026-12-03",
-          "slot": 0,
-          "postNumber": 16,
-          "slotTimeISO": "2026-12-03T12:00:00.000Z"
-        },
-        {
-          "n": 17,
-          "date": "2026-12-04",
-          "slot": 0,
-          "postNumber": 17,
-          "slotTimeISO": "2026-12-04T12:00:00.000Z"
-        },
-        {
-          "n": 18,
-          "date": "2026-12-05",
-          "slot": 0,
-          "postNumber": 18,
-          "slotTimeISO": "2026-12-05T12:00:00.000Z"
-        },
-        {
-          "n": 19,
-          "date": "2026-12-06",
-          "slot": 0,
-          "postNumber": 19,
-          "slotTimeISO": "2026-12-06T12:00:00.000Z"
-        },
-        {
-          "n": 20,
-          "date": "2026-12-07",
-          "slot": 0,
-          "postNumber": 20,
-          "slotTimeISO": "2026-12-07T12:00:00.000Z"
-        },
-        {
-          "n": 21,
-          "date": "2026-12-08",
-          "slot": 0,
-          "postNumber": 21,
-          "slotTimeISO": "2026-12-08T12:00:00.000Z"
-        },
-        {
-          "n": 22,
-          "date": "2026-12-09",
-          "slot": 0,
-          "postNumber": 22,
-          "slotTimeISO": "2026-12-09T12:00:00.000Z"
-        },
-        {
-          "n": 23,
-          "date": "2026-12-10",
-          "slot": 0,
-          "postNumber": 23,
-          "slotTimeISO": "2026-12-10T12:00:00.000Z"
-        },
-        {
-          "n": 24,
-          "date": "2026-12-11",
-          "slot": 0,
-          "postNumber": 24,
-          "slotTimeISO": "2026-12-11T12:00:00.000Z"
-        },
-        {
-          "n": 25,
-          "date": "2026-12-12",
-          "slot": 0,
-          "postNumber": 25,
-          "slotTimeISO": "2026-12-12T12:00:00.000Z"
-        },
-        {
-          "n": 26,
-          "date": "2026-12-13",
-          "slot": 0,
-          "postNumber": 26,
-          "slotTimeISO": "2026-12-13T12:00:00.000Z"
-        },
-        {
-          "n": 27,
           "date": "2026-12-14",
           "slot": 0,
-          "postNumber": 27,
+          "postNumber": 1,
           "slotTimeISO": "2026-12-14T12:00:00.000Z"
         },
         {
-          "n": 28,
+          "n": 2,
           "date": "2026-12-15",
           "slot": 0,
-          "postNumber": 28,
+          "postNumber": 2,
           "slotTimeISO": "2026-12-15T12:00:00.000Z"
         },
         {
-          "n": 29,
+          "n": 3,
           "date": "2026-12-16",
           "slot": 0,
-          "postNumber": 29,
+          "postNumber": 3,
           "slotTimeISO": "2026-12-16T12:00:00.000Z"
         },
         {
-          "n": 30,
+          "n": 4,
           "date": "2026-12-17",
           "slot": 0,
-          "postNumber": 30,
+          "postNumber": 4,
           "slotTimeISO": "2026-12-17T12:00:00.000Z"
         },
         {
-          "n": 31,
+          "n": 5,
           "date": "2026-12-18",
           "slot": 0,
-          "postNumber": 31,
+          "postNumber": 5,
           "slotTimeISO": "2026-12-18T12:00:00.000Z"
         },
         {
-          "n": 32,
+          "n": 6,
           "date": "2026-12-19",
           "slot": 0,
-          "postNumber": 32,
+          "postNumber": 6,
           "slotTimeISO": "2026-12-19T12:00:00.000Z"
         },
         {
-          "n": 33,
+          "n": 7,
           "date": "2026-12-20",
           "slot": 0,
-          "postNumber": 33,
+          "postNumber": 7,
           "slotTimeISO": "2026-12-20T12:00:00.000Z"
         },
         {
-          "n": 34,
+          "n": 8,
           "date": "2026-12-21",
           "slot": 0,
-          "postNumber": 34,
+          "postNumber": 8,
           "slotTimeISO": "2026-12-21T12:00:00.000Z"
         },
         {
-          "n": 35,
+          "n": 9,
           "date": "2026-12-22",
           "slot": 0,
-          "postNumber": 35,
+          "postNumber": 9,
           "slotTimeISO": "2026-12-22T12:00:00.000Z"
         },
         {
-          "n": 36,
+          "n": 10,
           "date": "2026-12-23",
           "slot": 0,
-          "postNumber": 36,
+          "postNumber": 10,
           "slotTimeISO": "2026-12-23T12:00:00.000Z"
         },
         {
-          "n": 37,
+          "n": 11,
           "date": "2026-12-24",
           "slot": 0,
-          "postNumber": 37,
+          "postNumber": 11,
           "slotTimeISO": "2026-12-24T12:00:00.000Z"
         },
         {
-          "n": 38,
+          "n": 12,
           "date": "2026-12-25",
           "slot": 0,
-          "postNumber": 38,
+          "postNumber": 12,
           "slotTimeISO": "2026-12-25T12:00:00.000Z"
         },
         {
-          "n": 39,
+          "n": 13,
           "date": "2026-12-26",
           "slot": 0,
-          "postNumber": 39,
+          "postNumber": 13,
           "slotTimeISO": "2026-12-26T12:00:00.000Z"
         },
         {
-          "n": 40,
+          "n": 14,
           "date": "2026-12-27",
           "slot": 0,
-          "postNumber": 40,
+          "postNumber": 14,
           "slotTimeISO": "2026-12-27T12:00:00.000Z"
         },
         {
-          "n": 41,
+          "n": 15,
           "date": "2026-12-28",
           "slot": 0,
-          "postNumber": 41,
+          "postNumber": 15,
           "slotTimeISO": "2026-12-28T12:00:00.000Z"
         },
         {
-          "n": 42,
+          "n": 16,
           "date": "2026-12-29",
           "slot": 0,
-          "postNumber": 42,
+          "postNumber": 16,
           "slotTimeISO": "2026-12-29T12:00:00.000Z"
         },
         {
-          "n": 43,
+          "n": 17,
           "date": "2026-12-30",
           "slot": 0,
-          "postNumber": 43,
+          "postNumber": 17,
           "slotTimeISO": "2026-12-30T12:00:00.000Z"
         },
         {
-          "n": 44,
+          "n": 18,
           "date": "2026-12-31",
           "slot": 0,
-          "postNumber": 44,
+          "postNumber": 18,
           "slotTimeISO": "2026-12-31T12:00:00.000Z"
         },
         {
-          "n": 45,
+          "n": 19,
           "date": "2027-01-01",
           "slot": 0,
-          "postNumber": 45,
+          "postNumber": 19,
           "slotTimeISO": "2027-01-01T12:00:00.000Z"
         },
         {
-          "n": 46,
+          "n": 20,
           "date": "2027-01-02",
           "slot": 0,
-          "postNumber": 46,
+          "postNumber": 20,
           "slotTimeISO": "2027-01-02T12:00:00.000Z"
         },
         {
-          "n": 47,
+          "n": 21,
           "date": "2027-01-03",
           "slot": 0,
-          "postNumber": 47,
+          "postNumber": 21,
           "slotTimeISO": "2027-01-03T12:00:00.000Z"
         },
         {
-          "n": 48,
+          "n": 22,
           "date": "2027-01-04",
           "slot": 0,
-          "postNumber": 48,
+          "postNumber": 22,
           "slotTimeISO": "2027-01-04T12:00:00.000Z"
         },
         {
-          "n": 49,
+          "n": 23,
           "date": "2027-01-05",
           "slot": 0,
-          "postNumber": 49,
+          "postNumber": 23,
           "slotTimeISO": "2027-01-05T12:00:00.000Z"
         },
         {
-          "n": 50,
+          "n": 24,
           "date": "2027-01-06",
           "slot": 0,
-          "postNumber": 50,
+          "postNumber": 24,
           "slotTimeISO": "2027-01-06T12:00:00.000Z"
         },
         {
-          "n": 51,
+          "n": 25,
           "date": "2027-01-07",
           "slot": 0,
-          "postNumber": 51,
+          "postNumber": 25,
           "slotTimeISO": "2027-01-07T12:00:00.000Z"
         },
         {
-          "n": 52,
+          "n": 26,
           "date": "2027-01-08",
           "slot": 0,
-          "postNumber": 52,
+          "postNumber": 26,
           "slotTimeISO": "2027-01-08T12:00:00.000Z"
         },
         {
-          "n": 53,
+          "n": 27,
           "date": "2027-01-09",
           "slot": 0,
-          "postNumber": 53,
+          "postNumber": 27,
           "slotTimeISO": "2027-01-09T12:00:00.000Z"
         },
         {
-          "n": 54,
+          "n": 28,
           "date": "2027-01-10",
           "slot": 0,
-          "postNumber": 54,
+          "postNumber": 28,
           "slotTimeISO": "2027-01-10T12:00:00.000Z"
         },
         {
-          "n": 55,
+          "n": 29,
           "date": "2027-01-11",
           "slot": 0,
-          "postNumber": 55,
+          "postNumber": 29,
           "slotTimeISO": "2027-01-11T12:00:00.000Z"
         },
         {
-          "n": 56,
+          "n": 30,
           "date": "2027-01-12",
           "slot": 0,
-          "postNumber": 56,
+          "postNumber": 30,
           "slotTimeISO": "2027-01-12T12:00:00.000Z"
         },
         {
-          "n": 57,
+          "n": 31,
           "date": "2027-01-13",
           "slot": 0,
-          "postNumber": 57,
+          "postNumber": 31,
           "slotTimeISO": "2027-01-13T12:00:00.000Z"
         },
         {
-          "n": 58,
+          "n": 32,
           "date": "2027-01-14",
           "slot": 0,
-          "postNumber": 58,
+          "postNumber": 32,
           "slotTimeISO": "2027-01-14T12:00:00.000Z"
         },
         {
-          "n": 59,
+          "n": 33,
           "date": "2027-01-15",
           "slot": 0,
-          "postNumber": 59,
+          "postNumber": 33,
           "slotTimeISO": "2027-01-15T12:00:00.000Z"
         },
         {
-          "n": 60,
+          "n": 34,
           "date": "2027-01-16",
           "slot": 0,
-          "postNumber": 60,
+          "postNumber": 34,
           "slotTimeISO": "2027-01-16T12:00:00.000Z"
+        },
+        {
+          "n": 35,
+          "date": "2027-01-17",
+          "slot": 0,
+          "postNumber": 35,
+          "slotTimeISO": "2027-01-17T12:00:00.000Z"
+        },
+        {
+          "n": 36,
+          "date": "2027-01-18",
+          "slot": 0,
+          "postNumber": 36,
+          "slotTimeISO": "2027-01-18T12:00:00.000Z"
+        },
+        {
+          "n": 37,
+          "date": "2027-01-19",
+          "slot": 0,
+          "postNumber": 37,
+          "slotTimeISO": "2027-01-19T12:00:00.000Z"
+        },
+        {
+          "n": 38,
+          "date": "2027-01-20",
+          "slot": 0,
+          "postNumber": 38,
+          "slotTimeISO": "2027-01-20T12:00:00.000Z"
+        },
+        {
+          "n": 39,
+          "date": "2027-01-21",
+          "slot": 0,
+          "postNumber": 39,
+          "slotTimeISO": "2027-01-21T12:00:00.000Z"
+        },
+        {
+          "n": 40,
+          "date": "2027-01-22",
+          "slot": 0,
+          "postNumber": 40,
+          "slotTimeISO": "2027-01-22T12:00:00.000Z"
+        },
+        {
+          "n": 41,
+          "date": "2027-01-23",
+          "slot": 0,
+          "postNumber": 41,
+          "slotTimeISO": "2027-01-23T12:00:00.000Z"
+        },
+        {
+          "n": 42,
+          "date": "2027-01-24",
+          "slot": 0,
+          "postNumber": 42,
+          "slotTimeISO": "2027-01-24T12:00:00.000Z"
+        },
+        {
+          "n": 43,
+          "date": "2027-01-25",
+          "slot": 0,
+          "postNumber": 43,
+          "slotTimeISO": "2027-01-25T12:00:00.000Z"
+        },
+        {
+          "n": 44,
+          "date": "2027-01-26",
+          "slot": 0,
+          "postNumber": 44,
+          "slotTimeISO": "2027-01-26T12:00:00.000Z"
+        },
+        {
+          "n": 45,
+          "date": "2027-01-27",
+          "slot": 0,
+          "postNumber": 45,
+          "slotTimeISO": "2027-01-27T12:00:00.000Z"
+        },
+        {
+          "n": 46,
+          "date": "2027-01-28",
+          "slot": 0,
+          "postNumber": 46,
+          "slotTimeISO": "2027-01-28T12:00:00.000Z"
+        },
+        {
+          "n": 47,
+          "date": "2027-01-29",
+          "slot": 0,
+          "postNumber": 47,
+          "slotTimeISO": "2027-01-29T12:00:00.000Z"
+        },
+        {
+          "n": 48,
+          "date": "2027-01-30",
+          "slot": 0,
+          "postNumber": 48,
+          "slotTimeISO": "2027-01-30T12:00:00.000Z"
+        },
+        {
+          "n": 49,
+          "date": "2027-01-31",
+          "slot": 0,
+          "postNumber": 49,
+          "slotTimeISO": "2027-01-31T12:00:00.000Z"
+        },
+        {
+          "n": 50,
+          "date": "2027-02-01",
+          "slot": 0,
+          "postNumber": 50,
+          "slotTimeISO": "2027-02-01T12:00:00.000Z"
+        },
+        {
+          "n": 51,
+          "date": "2027-02-02",
+          "slot": 0,
+          "postNumber": 51,
+          "slotTimeISO": "2027-02-02T12:00:00.000Z"
+        },
+        {
+          "n": 52,
+          "date": "2027-02-03",
+          "slot": 0,
+          "postNumber": 52,
+          "slotTimeISO": "2027-02-03T12:00:00.000Z"
+        },
+        {
+          "n": 53,
+          "date": "2027-02-04",
+          "slot": 0,
+          "postNumber": 53,
+          "slotTimeISO": "2027-02-04T12:00:00.000Z"
+        },
+        {
+          "n": 54,
+          "date": "2027-02-05",
+          "slot": 0,
+          "postNumber": 54,
+          "slotTimeISO": "2027-02-05T12:00:00.000Z"
+        },
+        {
+          "n": 55,
+          "date": "2027-02-06",
+          "slot": 0,
+          "postNumber": 55,
+          "slotTimeISO": "2027-02-06T12:00:00.000Z"
+        },
+        {
+          "n": 56,
+          "date": "2027-02-07",
+          "slot": 0,
+          "postNumber": 56,
+          "slotTimeISO": "2027-02-07T12:00:00.000Z"
+        },
+        {
+          "n": 57,
+          "date": "2027-02-08",
+          "slot": 0,
+          "postNumber": 57,
+          "slotTimeISO": "2027-02-08T12:00:00.000Z"
+        },
+        {
+          "n": 58,
+          "date": "2027-02-09",
+          "slot": 0,
+          "postNumber": 58,
+          "slotTimeISO": "2027-02-09T12:00:00.000Z"
+        },
+        {
+          "n": 59,
+          "date": "2027-02-10",
+          "slot": 0,
+          "postNumber": 59,
+          "slotTimeISO": "2027-02-10T12:00:00.000Z"
+        },
+        {
+          "n": 60,
+          "date": "2027-02-11",
+          "slot": 0,
+          "postNumber": 60,
+          "slotTimeISO": "2027-02-11T12:00:00.000Z"
         }
       ],
       "posts": [
@@ -503,7 +503,8 @@
                 "seconds": 3.5
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
           }
         },
         {
@@ -577,7 +578,8 @@
                 "seconds": 3.5
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "crayon-kids"
           }
         },
         {
@@ -651,7 +653,8 @@
                 "seconds": 3.5
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "pastel-dream"
           }
         },
         {
@@ -725,7 +728,8 @@
                 "seconds": 3.5
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
           }
         },
         {
@@ -1477,12 +1481,87 @@
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "crayon-kids"
           }
+        },
+        {
+          "n": 15,
+          "meta": {
+            "title": "चिंटू और छिपा दोस्त | MindNest Tales #15 #shorts",
+            "description": "चिंटू और छिपा दोस्त\nआज की सीख: शांत नजर से सब दिखता है।\n\nMindNest Tales · Bachchon ki Kahani\nSubscribe @HindiMindNestTales\n#kahani #bachonkikahani #moralstories #hindistories #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "bachchon ki kahani",
+              "shorts"
+            ],
+            "caption": "चिंटू और छिपा दोस्त 🐆\nआज की सीख: शांत नजर से सब दिखता है।\n#kahani #bachonkikahani #moralstories #hindistories #reels",
+            "language": "hi",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "hi",
+            "fable": 15,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "चिंटू और",
+              "छिपा दोस्त"
+            ],
+            "moralLabel": "आज की सीख",
+            "moral": [
+              "शांत नजर से",
+              "सब दिखता है।"
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "चिंटू और छिपा दोस्त",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "चिंटू ने घमंड से कहा कि उसकी तेज़ आँखें जंगल में किसी को भी एक पल में ढूँढ सकती हैं!",
+                "seconds": 6.5
+              },
+              {
+                "kind": "story",
+                "narration": "वह झाड़ियों और पत्थरों के बीच तेज़ी से दौड़ा, लेकिन पास से ही एक नटखट हँसी गूँजती रही।",
+                "seconds": 6.6
+              },
+              {
+                "kind": "story",
+                "narration": "लेकिन तभी कुछ अजीब हुआ—पेड़ की सूखी भूरी डाली ने आँखें झपकाईं और वह अचानक चमकीली हरी हो गई!",
+                "seconds": 7
+              },
+              {
+                "kind": "story",
+                "narration": "रंगू मुस्कुराया और चिंटू समझ गया कि भागने से नहीं, शांत होकर देखने से ही असली जादू दिखता है।",
+                "seconds": 7.1
+              },
+              {
+                "kind": "moral",
+                "narration": "आज की सीख: शांत नजर से सब दिखता है।",
+                "seconds": 3.7
+              },
+              {
+                "kind": "goodbye",
+                "narration": "कल फिर मिलेंगे, एक नई कहानी के साथ!",
+                "seconds": 3.5
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
+          }
         }
       ]
     },
     "mindnest-es": {
       "id": "mindnest-es",
-      "startDate": "2026-11-18",
+      "startDate": "2026-12-14",
       "slots": [
         "16:30"
       ],
@@ -1490,423 +1569,423 @@
       "schedule": [
         {
           "n": 1,
-          "date": "2026-11-18",
-          "slot": 0,
-          "postNumber": 1,
-          "slotTimeISO": "2026-11-18T11:00:00.000Z"
-        },
-        {
-          "n": 2,
-          "date": "2026-11-19",
-          "slot": 0,
-          "postNumber": 2,
-          "slotTimeISO": "2026-11-19T11:00:00.000Z"
-        },
-        {
-          "n": 3,
-          "date": "2026-11-20",
-          "slot": 0,
-          "postNumber": 3,
-          "slotTimeISO": "2026-11-20T11:00:00.000Z"
-        },
-        {
-          "n": 4,
-          "date": "2026-11-21",
-          "slot": 0,
-          "postNumber": 4,
-          "slotTimeISO": "2026-11-21T11:00:00.000Z"
-        },
-        {
-          "n": 5,
-          "date": "2026-11-22",
-          "slot": 0,
-          "postNumber": 5,
-          "slotTimeISO": "2026-11-22T11:00:00.000Z"
-        },
-        {
-          "n": 6,
-          "date": "2026-11-23",
-          "slot": 0,
-          "postNumber": 6,
-          "slotTimeISO": "2026-11-23T11:00:00.000Z"
-        },
-        {
-          "n": 7,
-          "date": "2026-11-24",
-          "slot": 0,
-          "postNumber": 7,
-          "slotTimeISO": "2026-11-24T11:00:00.000Z"
-        },
-        {
-          "n": 8,
-          "date": "2026-11-25",
-          "slot": 0,
-          "postNumber": 8,
-          "slotTimeISO": "2026-11-25T11:00:00.000Z"
-        },
-        {
-          "n": 9,
-          "date": "2026-11-26",
-          "slot": 0,
-          "postNumber": 9,
-          "slotTimeISO": "2026-11-26T11:00:00.000Z"
-        },
-        {
-          "n": 10,
-          "date": "2026-11-27",
-          "slot": 0,
-          "postNumber": 10,
-          "slotTimeISO": "2026-11-27T11:00:00.000Z"
-        },
-        {
-          "n": 11,
-          "date": "2026-11-28",
-          "slot": 0,
-          "postNumber": 11,
-          "slotTimeISO": "2026-11-28T11:00:00.000Z"
-        },
-        {
-          "n": 12,
-          "date": "2026-11-29",
-          "slot": 0,
-          "postNumber": 12,
-          "slotTimeISO": "2026-11-29T11:00:00.000Z"
-        },
-        {
-          "n": 13,
-          "date": "2026-11-30",
-          "slot": 0,
-          "postNumber": 13,
-          "slotTimeISO": "2026-11-30T11:00:00.000Z"
-        },
-        {
-          "n": 14,
-          "date": "2026-12-01",
-          "slot": 0,
-          "postNumber": 14,
-          "slotTimeISO": "2026-12-01T11:00:00.000Z"
-        },
-        {
-          "n": 15,
-          "date": "2026-12-02",
-          "slot": 0,
-          "postNumber": 15,
-          "slotTimeISO": "2026-12-02T11:00:00.000Z"
-        },
-        {
-          "n": 16,
-          "date": "2026-12-03",
-          "slot": 0,
-          "postNumber": 16,
-          "slotTimeISO": "2026-12-03T11:00:00.000Z"
-        },
-        {
-          "n": 17,
-          "date": "2026-12-04",
-          "slot": 0,
-          "postNumber": 17,
-          "slotTimeISO": "2026-12-04T11:00:00.000Z"
-        },
-        {
-          "n": 18,
-          "date": "2026-12-05",
-          "slot": 0,
-          "postNumber": 18,
-          "slotTimeISO": "2026-12-05T11:00:00.000Z"
-        },
-        {
-          "n": 19,
-          "date": "2026-12-06",
-          "slot": 0,
-          "postNumber": 19,
-          "slotTimeISO": "2026-12-06T11:00:00.000Z"
-        },
-        {
-          "n": 20,
-          "date": "2026-12-07",
-          "slot": 0,
-          "postNumber": 20,
-          "slotTimeISO": "2026-12-07T11:00:00.000Z"
-        },
-        {
-          "n": 21,
-          "date": "2026-12-08",
-          "slot": 0,
-          "postNumber": 21,
-          "slotTimeISO": "2026-12-08T11:00:00.000Z"
-        },
-        {
-          "n": 22,
-          "date": "2026-12-09",
-          "slot": 0,
-          "postNumber": 22,
-          "slotTimeISO": "2026-12-09T11:00:00.000Z"
-        },
-        {
-          "n": 23,
-          "date": "2026-12-10",
-          "slot": 0,
-          "postNumber": 23,
-          "slotTimeISO": "2026-12-10T11:00:00.000Z"
-        },
-        {
-          "n": 24,
-          "date": "2026-12-11",
-          "slot": 0,
-          "postNumber": 24,
-          "slotTimeISO": "2026-12-11T11:00:00.000Z"
-        },
-        {
-          "n": 25,
-          "date": "2026-12-12",
-          "slot": 0,
-          "postNumber": 25,
-          "slotTimeISO": "2026-12-12T11:00:00.000Z"
-        },
-        {
-          "n": 26,
-          "date": "2026-12-13",
-          "slot": 0,
-          "postNumber": 26,
-          "slotTimeISO": "2026-12-13T11:00:00.000Z"
-        },
-        {
-          "n": 27,
           "date": "2026-12-14",
           "slot": 0,
-          "postNumber": 27,
+          "postNumber": 1,
           "slotTimeISO": "2026-12-14T11:00:00.000Z"
         },
         {
-          "n": 28,
+          "n": 2,
           "date": "2026-12-15",
           "slot": 0,
-          "postNumber": 28,
+          "postNumber": 2,
           "slotTimeISO": "2026-12-15T11:00:00.000Z"
         },
         {
-          "n": 29,
+          "n": 3,
           "date": "2026-12-16",
           "slot": 0,
-          "postNumber": 29,
+          "postNumber": 3,
           "slotTimeISO": "2026-12-16T11:00:00.000Z"
         },
         {
-          "n": 30,
+          "n": 4,
           "date": "2026-12-17",
           "slot": 0,
-          "postNumber": 30,
+          "postNumber": 4,
           "slotTimeISO": "2026-12-17T11:00:00.000Z"
         },
         {
-          "n": 31,
+          "n": 5,
           "date": "2026-12-18",
           "slot": 0,
-          "postNumber": 31,
+          "postNumber": 5,
           "slotTimeISO": "2026-12-18T11:00:00.000Z"
         },
         {
-          "n": 32,
+          "n": 6,
           "date": "2026-12-19",
           "slot": 0,
-          "postNumber": 32,
+          "postNumber": 6,
           "slotTimeISO": "2026-12-19T11:00:00.000Z"
         },
         {
-          "n": 33,
+          "n": 7,
           "date": "2026-12-20",
           "slot": 0,
-          "postNumber": 33,
+          "postNumber": 7,
           "slotTimeISO": "2026-12-20T11:00:00.000Z"
         },
         {
-          "n": 34,
+          "n": 8,
           "date": "2026-12-21",
           "slot": 0,
-          "postNumber": 34,
+          "postNumber": 8,
           "slotTimeISO": "2026-12-21T11:00:00.000Z"
         },
         {
-          "n": 35,
+          "n": 9,
           "date": "2026-12-22",
           "slot": 0,
-          "postNumber": 35,
+          "postNumber": 9,
           "slotTimeISO": "2026-12-22T11:00:00.000Z"
         },
         {
-          "n": 36,
+          "n": 10,
           "date": "2026-12-23",
           "slot": 0,
-          "postNumber": 36,
+          "postNumber": 10,
           "slotTimeISO": "2026-12-23T11:00:00.000Z"
         },
         {
-          "n": 37,
+          "n": 11,
           "date": "2026-12-24",
           "slot": 0,
-          "postNumber": 37,
+          "postNumber": 11,
           "slotTimeISO": "2026-12-24T11:00:00.000Z"
         },
         {
-          "n": 38,
+          "n": 12,
           "date": "2026-12-25",
           "slot": 0,
-          "postNumber": 38,
+          "postNumber": 12,
           "slotTimeISO": "2026-12-25T11:00:00.000Z"
         },
         {
-          "n": 39,
+          "n": 13,
           "date": "2026-12-26",
           "slot": 0,
-          "postNumber": 39,
+          "postNumber": 13,
           "slotTimeISO": "2026-12-26T11:00:00.000Z"
         },
         {
-          "n": 40,
+          "n": 14,
           "date": "2026-12-27",
           "slot": 0,
-          "postNumber": 40,
+          "postNumber": 14,
           "slotTimeISO": "2026-12-27T11:00:00.000Z"
         },
         {
-          "n": 41,
+          "n": 15,
           "date": "2026-12-28",
           "slot": 0,
-          "postNumber": 41,
+          "postNumber": 15,
           "slotTimeISO": "2026-12-28T11:00:00.000Z"
         },
         {
-          "n": 42,
+          "n": 16,
           "date": "2026-12-29",
           "slot": 0,
-          "postNumber": 42,
+          "postNumber": 16,
           "slotTimeISO": "2026-12-29T11:00:00.000Z"
         },
         {
-          "n": 43,
+          "n": 17,
           "date": "2026-12-30",
           "slot": 0,
-          "postNumber": 43,
+          "postNumber": 17,
           "slotTimeISO": "2026-12-30T11:00:00.000Z"
         },
         {
-          "n": 44,
+          "n": 18,
           "date": "2026-12-31",
           "slot": 0,
-          "postNumber": 44,
+          "postNumber": 18,
           "slotTimeISO": "2026-12-31T11:00:00.000Z"
         },
         {
-          "n": 45,
+          "n": 19,
           "date": "2027-01-01",
           "slot": 0,
-          "postNumber": 45,
+          "postNumber": 19,
           "slotTimeISO": "2027-01-01T11:00:00.000Z"
         },
         {
-          "n": 46,
+          "n": 20,
           "date": "2027-01-02",
           "slot": 0,
-          "postNumber": 46,
+          "postNumber": 20,
           "slotTimeISO": "2027-01-02T11:00:00.000Z"
         },
         {
-          "n": 47,
+          "n": 21,
           "date": "2027-01-03",
           "slot": 0,
-          "postNumber": 47,
+          "postNumber": 21,
           "slotTimeISO": "2027-01-03T11:00:00.000Z"
         },
         {
-          "n": 48,
+          "n": 22,
           "date": "2027-01-04",
           "slot": 0,
-          "postNumber": 48,
+          "postNumber": 22,
           "slotTimeISO": "2027-01-04T11:00:00.000Z"
         },
         {
-          "n": 49,
+          "n": 23,
           "date": "2027-01-05",
           "slot": 0,
-          "postNumber": 49,
+          "postNumber": 23,
           "slotTimeISO": "2027-01-05T11:00:00.000Z"
         },
         {
-          "n": 50,
+          "n": 24,
           "date": "2027-01-06",
           "slot": 0,
-          "postNumber": 50,
+          "postNumber": 24,
           "slotTimeISO": "2027-01-06T11:00:00.000Z"
         },
         {
-          "n": 51,
+          "n": 25,
           "date": "2027-01-07",
           "slot": 0,
-          "postNumber": 51,
+          "postNumber": 25,
           "slotTimeISO": "2027-01-07T11:00:00.000Z"
         },
         {
-          "n": 52,
+          "n": 26,
           "date": "2027-01-08",
           "slot": 0,
-          "postNumber": 52,
+          "postNumber": 26,
           "slotTimeISO": "2027-01-08T11:00:00.000Z"
         },
         {
-          "n": 53,
+          "n": 27,
           "date": "2027-01-09",
           "slot": 0,
-          "postNumber": 53,
+          "postNumber": 27,
           "slotTimeISO": "2027-01-09T11:00:00.000Z"
         },
         {
-          "n": 54,
+          "n": 28,
           "date": "2027-01-10",
           "slot": 0,
-          "postNumber": 54,
+          "postNumber": 28,
           "slotTimeISO": "2027-01-10T11:00:00.000Z"
         },
         {
-          "n": 55,
+          "n": 29,
           "date": "2027-01-11",
           "slot": 0,
-          "postNumber": 55,
+          "postNumber": 29,
           "slotTimeISO": "2027-01-11T11:00:00.000Z"
         },
         {
-          "n": 56,
+          "n": 30,
           "date": "2027-01-12",
           "slot": 0,
-          "postNumber": 56,
+          "postNumber": 30,
           "slotTimeISO": "2027-01-12T11:00:00.000Z"
         },
         {
-          "n": 57,
+          "n": 31,
           "date": "2027-01-13",
           "slot": 0,
-          "postNumber": 57,
+          "postNumber": 31,
           "slotTimeISO": "2027-01-13T11:00:00.000Z"
         },
         {
-          "n": 58,
+          "n": 32,
           "date": "2027-01-14",
           "slot": 0,
-          "postNumber": 58,
+          "postNumber": 32,
           "slotTimeISO": "2027-01-14T11:00:00.000Z"
         },
         {
-          "n": 59,
+          "n": 33,
           "date": "2027-01-15",
           "slot": 0,
-          "postNumber": 59,
+          "postNumber": 33,
           "slotTimeISO": "2027-01-15T11:00:00.000Z"
         },
         {
-          "n": 60,
+          "n": 34,
           "date": "2027-01-16",
           "slot": 0,
-          "postNumber": 60,
+          "postNumber": 34,
           "slotTimeISO": "2027-01-16T11:00:00.000Z"
+        },
+        {
+          "n": 35,
+          "date": "2027-01-17",
+          "slot": 0,
+          "postNumber": 35,
+          "slotTimeISO": "2027-01-17T11:00:00.000Z"
+        },
+        {
+          "n": 36,
+          "date": "2027-01-18",
+          "slot": 0,
+          "postNumber": 36,
+          "slotTimeISO": "2027-01-18T11:00:00.000Z"
+        },
+        {
+          "n": 37,
+          "date": "2027-01-19",
+          "slot": 0,
+          "postNumber": 37,
+          "slotTimeISO": "2027-01-19T11:00:00.000Z"
+        },
+        {
+          "n": 38,
+          "date": "2027-01-20",
+          "slot": 0,
+          "postNumber": 38,
+          "slotTimeISO": "2027-01-20T11:00:00.000Z"
+        },
+        {
+          "n": 39,
+          "date": "2027-01-21",
+          "slot": 0,
+          "postNumber": 39,
+          "slotTimeISO": "2027-01-21T11:00:00.000Z"
+        },
+        {
+          "n": 40,
+          "date": "2027-01-22",
+          "slot": 0,
+          "postNumber": 40,
+          "slotTimeISO": "2027-01-22T11:00:00.000Z"
+        },
+        {
+          "n": 41,
+          "date": "2027-01-23",
+          "slot": 0,
+          "postNumber": 41,
+          "slotTimeISO": "2027-01-23T11:00:00.000Z"
+        },
+        {
+          "n": 42,
+          "date": "2027-01-24",
+          "slot": 0,
+          "postNumber": 42,
+          "slotTimeISO": "2027-01-24T11:00:00.000Z"
+        },
+        {
+          "n": 43,
+          "date": "2027-01-25",
+          "slot": 0,
+          "postNumber": 43,
+          "slotTimeISO": "2027-01-25T11:00:00.000Z"
+        },
+        {
+          "n": 44,
+          "date": "2027-01-26",
+          "slot": 0,
+          "postNumber": 44,
+          "slotTimeISO": "2027-01-26T11:00:00.000Z"
+        },
+        {
+          "n": 45,
+          "date": "2027-01-27",
+          "slot": 0,
+          "postNumber": 45,
+          "slotTimeISO": "2027-01-27T11:00:00.000Z"
+        },
+        {
+          "n": 46,
+          "date": "2027-01-28",
+          "slot": 0,
+          "postNumber": 46,
+          "slotTimeISO": "2027-01-28T11:00:00.000Z"
+        },
+        {
+          "n": 47,
+          "date": "2027-01-29",
+          "slot": 0,
+          "postNumber": 47,
+          "slotTimeISO": "2027-01-29T11:00:00.000Z"
+        },
+        {
+          "n": 48,
+          "date": "2027-01-30",
+          "slot": 0,
+          "postNumber": 48,
+          "slotTimeISO": "2027-01-30T11:00:00.000Z"
+        },
+        {
+          "n": 49,
+          "date": "2027-01-31",
+          "slot": 0,
+          "postNumber": 49,
+          "slotTimeISO": "2027-01-31T11:00:00.000Z"
+        },
+        {
+          "n": 50,
+          "date": "2027-02-01",
+          "slot": 0,
+          "postNumber": 50,
+          "slotTimeISO": "2027-02-01T11:00:00.000Z"
+        },
+        {
+          "n": 51,
+          "date": "2027-02-02",
+          "slot": 0,
+          "postNumber": 51,
+          "slotTimeISO": "2027-02-02T11:00:00.000Z"
+        },
+        {
+          "n": 52,
+          "date": "2027-02-03",
+          "slot": 0,
+          "postNumber": 52,
+          "slotTimeISO": "2027-02-03T11:00:00.000Z"
+        },
+        {
+          "n": 53,
+          "date": "2027-02-04",
+          "slot": 0,
+          "postNumber": 53,
+          "slotTimeISO": "2027-02-04T11:00:00.000Z"
+        },
+        {
+          "n": 54,
+          "date": "2027-02-05",
+          "slot": 0,
+          "postNumber": 54,
+          "slotTimeISO": "2027-02-05T11:00:00.000Z"
+        },
+        {
+          "n": 55,
+          "date": "2027-02-06",
+          "slot": 0,
+          "postNumber": 55,
+          "slotTimeISO": "2027-02-06T11:00:00.000Z"
+        },
+        {
+          "n": 56,
+          "date": "2027-02-07",
+          "slot": 0,
+          "postNumber": 56,
+          "slotTimeISO": "2027-02-07T11:00:00.000Z"
+        },
+        {
+          "n": 57,
+          "date": "2027-02-08",
+          "slot": 0,
+          "postNumber": 57,
+          "slotTimeISO": "2027-02-08T11:00:00.000Z"
+        },
+        {
+          "n": 58,
+          "date": "2027-02-09",
+          "slot": 0,
+          "postNumber": 58,
+          "slotTimeISO": "2027-02-09T11:00:00.000Z"
+        },
+        {
+          "n": 59,
+          "date": "2027-02-10",
+          "slot": 0,
+          "postNumber": 59,
+          "slotTimeISO": "2027-02-10T11:00:00.000Z"
+        },
+        {
+          "n": 60,
+          "date": "2027-02-11",
+          "slot": 0,
+          "postNumber": 60,
+          "slotTimeISO": "2027-02-11T11:00:00.000Z"
         }
       ],
       "posts": [
@@ -1981,7 +2060,8 @@
                 "seconds": 3.7
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
           }
         },
         {
@@ -2055,7 +2135,8 @@
                 "seconds": 3.7
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "crayon-kids"
           }
         },
         {
@@ -2129,7 +2210,8 @@
                 "seconds": 3.7
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "pastel-dream"
           }
         },
         {
@@ -2203,7 +2285,8 @@
                 "seconds": 3.7
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
           }
         },
         {
@@ -2955,12 +3038,87 @@
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "crayon-kids"
           }
+        },
+        {
+          "n": 15,
+          "meta": {
+            "title": "Chintu y El Amigo Oculto | MindNest Tales #15 #shorts",
+            "description": "Chintu y El Amigo Oculto\nMORALEJA: Ojos en calma ven maravillas.\n\nMindNest Tales · Cuentos\nSubscribe @SpanishMindNestTales\n#cuentos #cuentosinfantiles #fabulas #cuentosparaniños #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "cuentos",
+              "shorts"
+            ],
+            "caption": "Chintu y El Amigo Oculto 🐆\nMORALEJA: Ojos en calma ven maravillas.\n#cuentos #cuentosinfantiles #fabulas #cuentosparaniños #reels",
+            "language": "es",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "es",
+            "fable": 15,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu y",
+              "El Amigo Oculto"
+            ],
+            "moralLabel": "MORALEJA",
+            "moral": [
+              "Ojos en calma",
+              "ven maravillas."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu y El Amigo Oculto",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "¡Chintu presumió que con su vista veloz podía encontrar a cualquiera en el bosque al instante!",
+                "seconds": 7.2
+              },
+              {
+                "kind": "story",
+                "narration": "Corrió entre arbustos y rocas a toda prisa, pero una risita juguetona sonaba muy cerca de él.",
+                "seconds": 7.2
+              },
+              {
+                "kind": "story",
+                "narration": "De repente, ocurrió algo asombroso: ¡una rama seca parpadeó y se volvió de un verde brillante ante sus ojos!",
+                "seconds": 8.3
+              },
+              {
+                "kind": "story",
+                "narration": "El camaleón Rangoo sonrió, enseñándole a Chintu que la prisa ciega, mientras que la calma revela la verdadera magia.",
+                "seconds": 8.9
+              },
+              {
+                "kind": "moral",
+                "narration": "La moraleja de hoy: Ojos en calma ven maravillas.",
+                "seconds": 4.8
+              },
+              {
+                "kind": "goodbye",
+                "narration": "¡Nos vemos mañana con un cuento nuevo!",
+                "seconds": 3.7
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
+          }
         }
       ]
     },
     "mindnest-ar": {
       "id": "mindnest-ar",
-      "startDate": "2026-11-18",
+      "startDate": "2026-12-14",
       "slots": [
         "21:00"
       ],
@@ -2968,423 +3126,423 @@
       "schedule": [
         {
           "n": 1,
-          "date": "2026-11-18",
-          "slot": 0,
-          "postNumber": 1,
-          "slotTimeISO": "2026-11-18T15:30:00.000Z"
-        },
-        {
-          "n": 2,
-          "date": "2026-11-19",
-          "slot": 0,
-          "postNumber": 2,
-          "slotTimeISO": "2026-11-19T15:30:00.000Z"
-        },
-        {
-          "n": 3,
-          "date": "2026-11-20",
-          "slot": 0,
-          "postNumber": 3,
-          "slotTimeISO": "2026-11-20T15:30:00.000Z"
-        },
-        {
-          "n": 4,
-          "date": "2026-11-21",
-          "slot": 0,
-          "postNumber": 4,
-          "slotTimeISO": "2026-11-21T15:30:00.000Z"
-        },
-        {
-          "n": 5,
-          "date": "2026-11-22",
-          "slot": 0,
-          "postNumber": 5,
-          "slotTimeISO": "2026-11-22T15:30:00.000Z"
-        },
-        {
-          "n": 6,
-          "date": "2026-11-23",
-          "slot": 0,
-          "postNumber": 6,
-          "slotTimeISO": "2026-11-23T15:30:00.000Z"
-        },
-        {
-          "n": 7,
-          "date": "2026-11-24",
-          "slot": 0,
-          "postNumber": 7,
-          "slotTimeISO": "2026-11-24T15:30:00.000Z"
-        },
-        {
-          "n": 8,
-          "date": "2026-11-25",
-          "slot": 0,
-          "postNumber": 8,
-          "slotTimeISO": "2026-11-25T15:30:00.000Z"
-        },
-        {
-          "n": 9,
-          "date": "2026-11-26",
-          "slot": 0,
-          "postNumber": 9,
-          "slotTimeISO": "2026-11-26T15:30:00.000Z"
-        },
-        {
-          "n": 10,
-          "date": "2026-11-27",
-          "slot": 0,
-          "postNumber": 10,
-          "slotTimeISO": "2026-11-27T15:30:00.000Z"
-        },
-        {
-          "n": 11,
-          "date": "2026-11-28",
-          "slot": 0,
-          "postNumber": 11,
-          "slotTimeISO": "2026-11-28T15:30:00.000Z"
-        },
-        {
-          "n": 12,
-          "date": "2026-11-29",
-          "slot": 0,
-          "postNumber": 12,
-          "slotTimeISO": "2026-11-29T15:30:00.000Z"
-        },
-        {
-          "n": 13,
-          "date": "2026-11-30",
-          "slot": 0,
-          "postNumber": 13,
-          "slotTimeISO": "2026-11-30T15:30:00.000Z"
-        },
-        {
-          "n": 14,
-          "date": "2026-12-01",
-          "slot": 0,
-          "postNumber": 14,
-          "slotTimeISO": "2026-12-01T15:30:00.000Z"
-        },
-        {
-          "n": 15,
-          "date": "2026-12-02",
-          "slot": 0,
-          "postNumber": 15,
-          "slotTimeISO": "2026-12-02T15:30:00.000Z"
-        },
-        {
-          "n": 16,
-          "date": "2026-12-03",
-          "slot": 0,
-          "postNumber": 16,
-          "slotTimeISO": "2026-12-03T15:30:00.000Z"
-        },
-        {
-          "n": 17,
-          "date": "2026-12-04",
-          "slot": 0,
-          "postNumber": 17,
-          "slotTimeISO": "2026-12-04T15:30:00.000Z"
-        },
-        {
-          "n": 18,
-          "date": "2026-12-05",
-          "slot": 0,
-          "postNumber": 18,
-          "slotTimeISO": "2026-12-05T15:30:00.000Z"
-        },
-        {
-          "n": 19,
-          "date": "2026-12-06",
-          "slot": 0,
-          "postNumber": 19,
-          "slotTimeISO": "2026-12-06T15:30:00.000Z"
-        },
-        {
-          "n": 20,
-          "date": "2026-12-07",
-          "slot": 0,
-          "postNumber": 20,
-          "slotTimeISO": "2026-12-07T15:30:00.000Z"
-        },
-        {
-          "n": 21,
-          "date": "2026-12-08",
-          "slot": 0,
-          "postNumber": 21,
-          "slotTimeISO": "2026-12-08T15:30:00.000Z"
-        },
-        {
-          "n": 22,
-          "date": "2026-12-09",
-          "slot": 0,
-          "postNumber": 22,
-          "slotTimeISO": "2026-12-09T15:30:00.000Z"
-        },
-        {
-          "n": 23,
-          "date": "2026-12-10",
-          "slot": 0,
-          "postNumber": 23,
-          "slotTimeISO": "2026-12-10T15:30:00.000Z"
-        },
-        {
-          "n": 24,
-          "date": "2026-12-11",
-          "slot": 0,
-          "postNumber": 24,
-          "slotTimeISO": "2026-12-11T15:30:00.000Z"
-        },
-        {
-          "n": 25,
-          "date": "2026-12-12",
-          "slot": 0,
-          "postNumber": 25,
-          "slotTimeISO": "2026-12-12T15:30:00.000Z"
-        },
-        {
-          "n": 26,
-          "date": "2026-12-13",
-          "slot": 0,
-          "postNumber": 26,
-          "slotTimeISO": "2026-12-13T15:30:00.000Z"
-        },
-        {
-          "n": 27,
           "date": "2026-12-14",
           "slot": 0,
-          "postNumber": 27,
+          "postNumber": 1,
           "slotTimeISO": "2026-12-14T15:30:00.000Z"
         },
         {
-          "n": 28,
+          "n": 2,
           "date": "2026-12-15",
           "slot": 0,
-          "postNumber": 28,
+          "postNumber": 2,
           "slotTimeISO": "2026-12-15T15:30:00.000Z"
         },
         {
-          "n": 29,
+          "n": 3,
           "date": "2026-12-16",
           "slot": 0,
-          "postNumber": 29,
+          "postNumber": 3,
           "slotTimeISO": "2026-12-16T15:30:00.000Z"
         },
         {
-          "n": 30,
+          "n": 4,
           "date": "2026-12-17",
           "slot": 0,
-          "postNumber": 30,
+          "postNumber": 4,
           "slotTimeISO": "2026-12-17T15:30:00.000Z"
         },
         {
-          "n": 31,
+          "n": 5,
           "date": "2026-12-18",
           "slot": 0,
-          "postNumber": 31,
+          "postNumber": 5,
           "slotTimeISO": "2026-12-18T15:30:00.000Z"
         },
         {
-          "n": 32,
+          "n": 6,
           "date": "2026-12-19",
           "slot": 0,
-          "postNumber": 32,
+          "postNumber": 6,
           "slotTimeISO": "2026-12-19T15:30:00.000Z"
         },
         {
-          "n": 33,
+          "n": 7,
           "date": "2026-12-20",
           "slot": 0,
-          "postNumber": 33,
+          "postNumber": 7,
           "slotTimeISO": "2026-12-20T15:30:00.000Z"
         },
         {
-          "n": 34,
+          "n": 8,
           "date": "2026-12-21",
           "slot": 0,
-          "postNumber": 34,
+          "postNumber": 8,
           "slotTimeISO": "2026-12-21T15:30:00.000Z"
         },
         {
-          "n": 35,
+          "n": 9,
           "date": "2026-12-22",
           "slot": 0,
-          "postNumber": 35,
+          "postNumber": 9,
           "slotTimeISO": "2026-12-22T15:30:00.000Z"
         },
         {
-          "n": 36,
+          "n": 10,
           "date": "2026-12-23",
           "slot": 0,
-          "postNumber": 36,
+          "postNumber": 10,
           "slotTimeISO": "2026-12-23T15:30:00.000Z"
         },
         {
-          "n": 37,
+          "n": 11,
           "date": "2026-12-24",
           "slot": 0,
-          "postNumber": 37,
+          "postNumber": 11,
           "slotTimeISO": "2026-12-24T15:30:00.000Z"
         },
         {
-          "n": 38,
+          "n": 12,
           "date": "2026-12-25",
           "slot": 0,
-          "postNumber": 38,
+          "postNumber": 12,
           "slotTimeISO": "2026-12-25T15:30:00.000Z"
         },
         {
-          "n": 39,
+          "n": 13,
           "date": "2026-12-26",
           "slot": 0,
-          "postNumber": 39,
+          "postNumber": 13,
           "slotTimeISO": "2026-12-26T15:30:00.000Z"
         },
         {
-          "n": 40,
+          "n": 14,
           "date": "2026-12-27",
           "slot": 0,
-          "postNumber": 40,
+          "postNumber": 14,
           "slotTimeISO": "2026-12-27T15:30:00.000Z"
         },
         {
-          "n": 41,
+          "n": 15,
           "date": "2026-12-28",
           "slot": 0,
-          "postNumber": 41,
+          "postNumber": 15,
           "slotTimeISO": "2026-12-28T15:30:00.000Z"
         },
         {
-          "n": 42,
+          "n": 16,
           "date": "2026-12-29",
           "slot": 0,
-          "postNumber": 42,
+          "postNumber": 16,
           "slotTimeISO": "2026-12-29T15:30:00.000Z"
         },
         {
-          "n": 43,
+          "n": 17,
           "date": "2026-12-30",
           "slot": 0,
-          "postNumber": 43,
+          "postNumber": 17,
           "slotTimeISO": "2026-12-30T15:30:00.000Z"
         },
         {
-          "n": 44,
+          "n": 18,
           "date": "2026-12-31",
           "slot": 0,
-          "postNumber": 44,
+          "postNumber": 18,
           "slotTimeISO": "2026-12-31T15:30:00.000Z"
         },
         {
-          "n": 45,
+          "n": 19,
           "date": "2027-01-01",
           "slot": 0,
-          "postNumber": 45,
+          "postNumber": 19,
           "slotTimeISO": "2027-01-01T15:30:00.000Z"
         },
         {
-          "n": 46,
+          "n": 20,
           "date": "2027-01-02",
           "slot": 0,
-          "postNumber": 46,
+          "postNumber": 20,
           "slotTimeISO": "2027-01-02T15:30:00.000Z"
         },
         {
-          "n": 47,
+          "n": 21,
           "date": "2027-01-03",
           "slot": 0,
-          "postNumber": 47,
+          "postNumber": 21,
           "slotTimeISO": "2027-01-03T15:30:00.000Z"
         },
         {
-          "n": 48,
+          "n": 22,
           "date": "2027-01-04",
           "slot": 0,
-          "postNumber": 48,
+          "postNumber": 22,
           "slotTimeISO": "2027-01-04T15:30:00.000Z"
         },
         {
-          "n": 49,
+          "n": 23,
           "date": "2027-01-05",
           "slot": 0,
-          "postNumber": 49,
+          "postNumber": 23,
           "slotTimeISO": "2027-01-05T15:30:00.000Z"
         },
         {
-          "n": 50,
+          "n": 24,
           "date": "2027-01-06",
           "slot": 0,
-          "postNumber": 50,
+          "postNumber": 24,
           "slotTimeISO": "2027-01-06T15:30:00.000Z"
         },
         {
-          "n": 51,
+          "n": 25,
           "date": "2027-01-07",
           "slot": 0,
-          "postNumber": 51,
+          "postNumber": 25,
           "slotTimeISO": "2027-01-07T15:30:00.000Z"
         },
         {
-          "n": 52,
+          "n": 26,
           "date": "2027-01-08",
           "slot": 0,
-          "postNumber": 52,
+          "postNumber": 26,
           "slotTimeISO": "2027-01-08T15:30:00.000Z"
         },
         {
-          "n": 53,
+          "n": 27,
           "date": "2027-01-09",
           "slot": 0,
-          "postNumber": 53,
+          "postNumber": 27,
           "slotTimeISO": "2027-01-09T15:30:00.000Z"
         },
         {
-          "n": 54,
+          "n": 28,
           "date": "2027-01-10",
           "slot": 0,
-          "postNumber": 54,
+          "postNumber": 28,
           "slotTimeISO": "2027-01-10T15:30:00.000Z"
         },
         {
-          "n": 55,
+          "n": 29,
           "date": "2027-01-11",
           "slot": 0,
-          "postNumber": 55,
+          "postNumber": 29,
           "slotTimeISO": "2027-01-11T15:30:00.000Z"
         },
         {
-          "n": 56,
+          "n": 30,
           "date": "2027-01-12",
           "slot": 0,
-          "postNumber": 56,
+          "postNumber": 30,
           "slotTimeISO": "2027-01-12T15:30:00.000Z"
         },
         {
-          "n": 57,
+          "n": 31,
           "date": "2027-01-13",
           "slot": 0,
-          "postNumber": 57,
+          "postNumber": 31,
           "slotTimeISO": "2027-01-13T15:30:00.000Z"
         },
         {
-          "n": 58,
+          "n": 32,
           "date": "2027-01-14",
           "slot": 0,
-          "postNumber": 58,
+          "postNumber": 32,
           "slotTimeISO": "2027-01-14T15:30:00.000Z"
         },
         {
-          "n": 59,
+          "n": 33,
           "date": "2027-01-15",
           "slot": 0,
-          "postNumber": 59,
+          "postNumber": 33,
           "slotTimeISO": "2027-01-15T15:30:00.000Z"
         },
         {
-          "n": 60,
+          "n": 34,
           "date": "2027-01-16",
           "slot": 0,
-          "postNumber": 60,
+          "postNumber": 34,
           "slotTimeISO": "2027-01-16T15:30:00.000Z"
+        },
+        {
+          "n": 35,
+          "date": "2027-01-17",
+          "slot": 0,
+          "postNumber": 35,
+          "slotTimeISO": "2027-01-17T15:30:00.000Z"
+        },
+        {
+          "n": 36,
+          "date": "2027-01-18",
+          "slot": 0,
+          "postNumber": 36,
+          "slotTimeISO": "2027-01-18T15:30:00.000Z"
+        },
+        {
+          "n": 37,
+          "date": "2027-01-19",
+          "slot": 0,
+          "postNumber": 37,
+          "slotTimeISO": "2027-01-19T15:30:00.000Z"
+        },
+        {
+          "n": 38,
+          "date": "2027-01-20",
+          "slot": 0,
+          "postNumber": 38,
+          "slotTimeISO": "2027-01-20T15:30:00.000Z"
+        },
+        {
+          "n": 39,
+          "date": "2027-01-21",
+          "slot": 0,
+          "postNumber": 39,
+          "slotTimeISO": "2027-01-21T15:30:00.000Z"
+        },
+        {
+          "n": 40,
+          "date": "2027-01-22",
+          "slot": 0,
+          "postNumber": 40,
+          "slotTimeISO": "2027-01-22T15:30:00.000Z"
+        },
+        {
+          "n": 41,
+          "date": "2027-01-23",
+          "slot": 0,
+          "postNumber": 41,
+          "slotTimeISO": "2027-01-23T15:30:00.000Z"
+        },
+        {
+          "n": 42,
+          "date": "2027-01-24",
+          "slot": 0,
+          "postNumber": 42,
+          "slotTimeISO": "2027-01-24T15:30:00.000Z"
+        },
+        {
+          "n": 43,
+          "date": "2027-01-25",
+          "slot": 0,
+          "postNumber": 43,
+          "slotTimeISO": "2027-01-25T15:30:00.000Z"
+        },
+        {
+          "n": 44,
+          "date": "2027-01-26",
+          "slot": 0,
+          "postNumber": 44,
+          "slotTimeISO": "2027-01-26T15:30:00.000Z"
+        },
+        {
+          "n": 45,
+          "date": "2027-01-27",
+          "slot": 0,
+          "postNumber": 45,
+          "slotTimeISO": "2027-01-27T15:30:00.000Z"
+        },
+        {
+          "n": 46,
+          "date": "2027-01-28",
+          "slot": 0,
+          "postNumber": 46,
+          "slotTimeISO": "2027-01-28T15:30:00.000Z"
+        },
+        {
+          "n": 47,
+          "date": "2027-01-29",
+          "slot": 0,
+          "postNumber": 47,
+          "slotTimeISO": "2027-01-29T15:30:00.000Z"
+        },
+        {
+          "n": 48,
+          "date": "2027-01-30",
+          "slot": 0,
+          "postNumber": 48,
+          "slotTimeISO": "2027-01-30T15:30:00.000Z"
+        },
+        {
+          "n": 49,
+          "date": "2027-01-31",
+          "slot": 0,
+          "postNumber": 49,
+          "slotTimeISO": "2027-01-31T15:30:00.000Z"
+        },
+        {
+          "n": 50,
+          "date": "2027-02-01",
+          "slot": 0,
+          "postNumber": 50,
+          "slotTimeISO": "2027-02-01T15:30:00.000Z"
+        },
+        {
+          "n": 51,
+          "date": "2027-02-02",
+          "slot": 0,
+          "postNumber": 51,
+          "slotTimeISO": "2027-02-02T15:30:00.000Z"
+        },
+        {
+          "n": 52,
+          "date": "2027-02-03",
+          "slot": 0,
+          "postNumber": 52,
+          "slotTimeISO": "2027-02-03T15:30:00.000Z"
+        },
+        {
+          "n": 53,
+          "date": "2027-02-04",
+          "slot": 0,
+          "postNumber": 53,
+          "slotTimeISO": "2027-02-04T15:30:00.000Z"
+        },
+        {
+          "n": 54,
+          "date": "2027-02-05",
+          "slot": 0,
+          "postNumber": 54,
+          "slotTimeISO": "2027-02-05T15:30:00.000Z"
+        },
+        {
+          "n": 55,
+          "date": "2027-02-06",
+          "slot": 0,
+          "postNumber": 55,
+          "slotTimeISO": "2027-02-06T15:30:00.000Z"
+        },
+        {
+          "n": 56,
+          "date": "2027-02-07",
+          "slot": 0,
+          "postNumber": 56,
+          "slotTimeISO": "2027-02-07T15:30:00.000Z"
+        },
+        {
+          "n": 57,
+          "date": "2027-02-08",
+          "slot": 0,
+          "postNumber": 57,
+          "slotTimeISO": "2027-02-08T15:30:00.000Z"
+        },
+        {
+          "n": 58,
+          "date": "2027-02-09",
+          "slot": 0,
+          "postNumber": 58,
+          "slotTimeISO": "2027-02-09T15:30:00.000Z"
+        },
+        {
+          "n": 59,
+          "date": "2027-02-10",
+          "slot": 0,
+          "postNumber": 59,
+          "slotTimeISO": "2027-02-10T15:30:00.000Z"
+        },
+        {
+          "n": 60,
+          "date": "2027-02-11",
+          "slot": 0,
+          "postNumber": 60,
+          "slotTimeISO": "2027-02-11T15:30:00.000Z"
         }
       ],
       "posts": [
@@ -3459,7 +3617,8 @@
                 "seconds": 3.3
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
           }
         },
         {
@@ -3533,7 +3692,8 @@
                 "seconds": 3.3
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "crayon-kids"
           }
         },
         {
@@ -3607,7 +3767,8 @@
                 "seconds": 3.3
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "pastel-dream"
           }
         },
         {
@@ -3681,7 +3842,8 @@
                 "seconds": 3.3
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
           }
         },
         {
@@ -4433,12 +4595,87 @@
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "crayon-kids"
           }
+        },
+        {
+          "n": 15,
+          "meta": {
+            "title": "شينتو و الصديق الخفي | MindNest Tales #15 #shorts",
+            "description": "شينتو و الصديق الخفي\nالعبرة: الهدوء يكشف أجمل الأسرار.\n\nMindNest Tales · قصص أطفال\nSubscribe @ArabicMindNestTales\n#قصص_اطفال #حكايات #قصص #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "قصص أطفال",
+              "shorts"
+            ],
+            "caption": "شينتو و الصديق الخفي 🐆\nالعبرة: الهدوء يكشف أجمل الأسرار.\n#قصص_اطفال #حكايات #قصص #reels",
+            "language": "ar",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "ar",
+            "fable": 15,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "شينتو و",
+              "الصديق الخفي"
+            ],
+            "moralLabel": "العبرة",
+            "moral": [
+              "الهدوء يكشف",
+              "أجمل الأسرار."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "شينتو و الصديق الخفي",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "تفاخر شينتو في الغابة بأن عينيه الثاقبتين قادرتان على العثور على أي شخص في غمضة عين!",
+                "seconds": 6.5
+              },
+              {
+                "kind": "story",
+                "narration": "ركض بين الشجيرات والصخور بسرعة فائقة، ومع ذلك ظلت ضحكة خافتة تتردد بجانبه تماماً.",
+                "seconds": 6.2
+              },
+              {
+                "kind": "story",
+                "narration": "ولكن فجأة حدث شيء مدهش؛ رفّ غصن بني جاف بعينين ذهبيتين وتحول فجأة إلى لون أخضر زاهٍ!",
+                "seconds": 6.5
+              },
+              {
+                "kind": "story",
+                "narration": "ابتسم رانغو، ليتعلم شينتو أن التسرع يعمي البصر، بينما الهدوء هو ما يكشف عجائب الدنيا الخفية.",
+                "seconds": 7.1
+              },
+              {
+                "kind": "moral",
+                "narration": "عبرة اليوم: الهدوء يكشف أجمل الأسرار.",
+                "seconds": 3.8
+              },
+              {
+                "kind": "goodbye",
+                "narration": "نلتقي غدًا مع قصة جديدة!",
+                "seconds": 3.3
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
+          }
         }
       ]
     },
     "mindnest-de": {
       "id": "mindnest-de",
-      "startDate": "2026-11-18",
+      "startDate": "2026-12-14",
       "slots": [
         "22:30"
       ],
@@ -4446,423 +4683,423 @@
       "schedule": [
         {
           "n": 1,
-          "date": "2026-11-18",
-          "slot": 0,
-          "postNumber": 1,
-          "slotTimeISO": "2026-11-18T17:00:00.000Z"
-        },
-        {
-          "n": 2,
-          "date": "2026-11-19",
-          "slot": 0,
-          "postNumber": 2,
-          "slotTimeISO": "2026-11-19T17:00:00.000Z"
-        },
-        {
-          "n": 3,
-          "date": "2026-11-20",
-          "slot": 0,
-          "postNumber": 3,
-          "slotTimeISO": "2026-11-20T17:00:00.000Z"
-        },
-        {
-          "n": 4,
-          "date": "2026-11-21",
-          "slot": 0,
-          "postNumber": 4,
-          "slotTimeISO": "2026-11-21T17:00:00.000Z"
-        },
-        {
-          "n": 5,
-          "date": "2026-11-22",
-          "slot": 0,
-          "postNumber": 5,
-          "slotTimeISO": "2026-11-22T17:00:00.000Z"
-        },
-        {
-          "n": 6,
-          "date": "2026-11-23",
-          "slot": 0,
-          "postNumber": 6,
-          "slotTimeISO": "2026-11-23T17:00:00.000Z"
-        },
-        {
-          "n": 7,
-          "date": "2026-11-24",
-          "slot": 0,
-          "postNumber": 7,
-          "slotTimeISO": "2026-11-24T17:00:00.000Z"
-        },
-        {
-          "n": 8,
-          "date": "2026-11-25",
-          "slot": 0,
-          "postNumber": 8,
-          "slotTimeISO": "2026-11-25T17:00:00.000Z"
-        },
-        {
-          "n": 9,
-          "date": "2026-11-26",
-          "slot": 0,
-          "postNumber": 9,
-          "slotTimeISO": "2026-11-26T17:00:00.000Z"
-        },
-        {
-          "n": 10,
-          "date": "2026-11-27",
-          "slot": 0,
-          "postNumber": 10,
-          "slotTimeISO": "2026-11-27T17:00:00.000Z"
-        },
-        {
-          "n": 11,
-          "date": "2026-11-28",
-          "slot": 0,
-          "postNumber": 11,
-          "slotTimeISO": "2026-11-28T17:00:00.000Z"
-        },
-        {
-          "n": 12,
-          "date": "2026-11-29",
-          "slot": 0,
-          "postNumber": 12,
-          "slotTimeISO": "2026-11-29T17:00:00.000Z"
-        },
-        {
-          "n": 13,
-          "date": "2026-11-30",
-          "slot": 0,
-          "postNumber": 13,
-          "slotTimeISO": "2026-11-30T17:00:00.000Z"
-        },
-        {
-          "n": 14,
-          "date": "2026-12-01",
-          "slot": 0,
-          "postNumber": 14,
-          "slotTimeISO": "2026-12-01T17:00:00.000Z"
-        },
-        {
-          "n": 15,
-          "date": "2026-12-02",
-          "slot": 0,
-          "postNumber": 15,
-          "slotTimeISO": "2026-12-02T17:00:00.000Z"
-        },
-        {
-          "n": 16,
-          "date": "2026-12-03",
-          "slot": 0,
-          "postNumber": 16,
-          "slotTimeISO": "2026-12-03T17:00:00.000Z"
-        },
-        {
-          "n": 17,
-          "date": "2026-12-04",
-          "slot": 0,
-          "postNumber": 17,
-          "slotTimeISO": "2026-12-04T17:00:00.000Z"
-        },
-        {
-          "n": 18,
-          "date": "2026-12-05",
-          "slot": 0,
-          "postNumber": 18,
-          "slotTimeISO": "2026-12-05T17:00:00.000Z"
-        },
-        {
-          "n": 19,
-          "date": "2026-12-06",
-          "slot": 0,
-          "postNumber": 19,
-          "slotTimeISO": "2026-12-06T17:00:00.000Z"
-        },
-        {
-          "n": 20,
-          "date": "2026-12-07",
-          "slot": 0,
-          "postNumber": 20,
-          "slotTimeISO": "2026-12-07T17:00:00.000Z"
-        },
-        {
-          "n": 21,
-          "date": "2026-12-08",
-          "slot": 0,
-          "postNumber": 21,
-          "slotTimeISO": "2026-12-08T17:00:00.000Z"
-        },
-        {
-          "n": 22,
-          "date": "2026-12-09",
-          "slot": 0,
-          "postNumber": 22,
-          "slotTimeISO": "2026-12-09T17:00:00.000Z"
-        },
-        {
-          "n": 23,
-          "date": "2026-12-10",
-          "slot": 0,
-          "postNumber": 23,
-          "slotTimeISO": "2026-12-10T17:00:00.000Z"
-        },
-        {
-          "n": 24,
-          "date": "2026-12-11",
-          "slot": 0,
-          "postNumber": 24,
-          "slotTimeISO": "2026-12-11T17:00:00.000Z"
-        },
-        {
-          "n": 25,
-          "date": "2026-12-12",
-          "slot": 0,
-          "postNumber": 25,
-          "slotTimeISO": "2026-12-12T17:00:00.000Z"
-        },
-        {
-          "n": 26,
-          "date": "2026-12-13",
-          "slot": 0,
-          "postNumber": 26,
-          "slotTimeISO": "2026-12-13T17:00:00.000Z"
-        },
-        {
-          "n": 27,
           "date": "2026-12-14",
           "slot": 0,
-          "postNumber": 27,
+          "postNumber": 1,
           "slotTimeISO": "2026-12-14T17:00:00.000Z"
         },
         {
-          "n": 28,
+          "n": 2,
           "date": "2026-12-15",
           "slot": 0,
-          "postNumber": 28,
+          "postNumber": 2,
           "slotTimeISO": "2026-12-15T17:00:00.000Z"
         },
         {
-          "n": 29,
+          "n": 3,
           "date": "2026-12-16",
           "slot": 0,
-          "postNumber": 29,
+          "postNumber": 3,
           "slotTimeISO": "2026-12-16T17:00:00.000Z"
         },
         {
-          "n": 30,
+          "n": 4,
           "date": "2026-12-17",
           "slot": 0,
-          "postNumber": 30,
+          "postNumber": 4,
           "slotTimeISO": "2026-12-17T17:00:00.000Z"
         },
         {
-          "n": 31,
+          "n": 5,
           "date": "2026-12-18",
           "slot": 0,
-          "postNumber": 31,
+          "postNumber": 5,
           "slotTimeISO": "2026-12-18T17:00:00.000Z"
         },
         {
-          "n": 32,
+          "n": 6,
           "date": "2026-12-19",
           "slot": 0,
-          "postNumber": 32,
+          "postNumber": 6,
           "slotTimeISO": "2026-12-19T17:00:00.000Z"
         },
         {
-          "n": 33,
+          "n": 7,
           "date": "2026-12-20",
           "slot": 0,
-          "postNumber": 33,
+          "postNumber": 7,
           "slotTimeISO": "2026-12-20T17:00:00.000Z"
         },
         {
-          "n": 34,
+          "n": 8,
           "date": "2026-12-21",
           "slot": 0,
-          "postNumber": 34,
+          "postNumber": 8,
           "slotTimeISO": "2026-12-21T17:00:00.000Z"
         },
         {
-          "n": 35,
+          "n": 9,
           "date": "2026-12-22",
           "slot": 0,
-          "postNumber": 35,
+          "postNumber": 9,
           "slotTimeISO": "2026-12-22T17:00:00.000Z"
         },
         {
-          "n": 36,
+          "n": 10,
           "date": "2026-12-23",
           "slot": 0,
-          "postNumber": 36,
+          "postNumber": 10,
           "slotTimeISO": "2026-12-23T17:00:00.000Z"
         },
         {
-          "n": 37,
+          "n": 11,
           "date": "2026-12-24",
           "slot": 0,
-          "postNumber": 37,
+          "postNumber": 11,
           "slotTimeISO": "2026-12-24T17:00:00.000Z"
         },
         {
-          "n": 38,
+          "n": 12,
           "date": "2026-12-25",
           "slot": 0,
-          "postNumber": 38,
+          "postNumber": 12,
           "slotTimeISO": "2026-12-25T17:00:00.000Z"
         },
         {
-          "n": 39,
+          "n": 13,
           "date": "2026-12-26",
           "slot": 0,
-          "postNumber": 39,
+          "postNumber": 13,
           "slotTimeISO": "2026-12-26T17:00:00.000Z"
         },
         {
-          "n": 40,
+          "n": 14,
           "date": "2026-12-27",
           "slot": 0,
-          "postNumber": 40,
+          "postNumber": 14,
           "slotTimeISO": "2026-12-27T17:00:00.000Z"
         },
         {
-          "n": 41,
+          "n": 15,
           "date": "2026-12-28",
           "slot": 0,
-          "postNumber": 41,
+          "postNumber": 15,
           "slotTimeISO": "2026-12-28T17:00:00.000Z"
         },
         {
-          "n": 42,
+          "n": 16,
           "date": "2026-12-29",
           "slot": 0,
-          "postNumber": 42,
+          "postNumber": 16,
           "slotTimeISO": "2026-12-29T17:00:00.000Z"
         },
         {
-          "n": 43,
+          "n": 17,
           "date": "2026-12-30",
           "slot": 0,
-          "postNumber": 43,
+          "postNumber": 17,
           "slotTimeISO": "2026-12-30T17:00:00.000Z"
         },
         {
-          "n": 44,
+          "n": 18,
           "date": "2026-12-31",
           "slot": 0,
-          "postNumber": 44,
+          "postNumber": 18,
           "slotTimeISO": "2026-12-31T17:00:00.000Z"
         },
         {
-          "n": 45,
+          "n": 19,
           "date": "2027-01-01",
           "slot": 0,
-          "postNumber": 45,
+          "postNumber": 19,
           "slotTimeISO": "2027-01-01T17:00:00.000Z"
         },
         {
-          "n": 46,
+          "n": 20,
           "date": "2027-01-02",
           "slot": 0,
-          "postNumber": 46,
+          "postNumber": 20,
           "slotTimeISO": "2027-01-02T17:00:00.000Z"
         },
         {
-          "n": 47,
+          "n": 21,
           "date": "2027-01-03",
           "slot": 0,
-          "postNumber": 47,
+          "postNumber": 21,
           "slotTimeISO": "2027-01-03T17:00:00.000Z"
         },
         {
-          "n": 48,
+          "n": 22,
           "date": "2027-01-04",
           "slot": 0,
-          "postNumber": 48,
+          "postNumber": 22,
           "slotTimeISO": "2027-01-04T17:00:00.000Z"
         },
         {
-          "n": 49,
+          "n": 23,
           "date": "2027-01-05",
           "slot": 0,
-          "postNumber": 49,
+          "postNumber": 23,
           "slotTimeISO": "2027-01-05T17:00:00.000Z"
         },
         {
-          "n": 50,
+          "n": 24,
           "date": "2027-01-06",
           "slot": 0,
-          "postNumber": 50,
+          "postNumber": 24,
           "slotTimeISO": "2027-01-06T17:00:00.000Z"
         },
         {
-          "n": 51,
+          "n": 25,
           "date": "2027-01-07",
           "slot": 0,
-          "postNumber": 51,
+          "postNumber": 25,
           "slotTimeISO": "2027-01-07T17:00:00.000Z"
         },
         {
-          "n": 52,
+          "n": 26,
           "date": "2027-01-08",
           "slot": 0,
-          "postNumber": 52,
+          "postNumber": 26,
           "slotTimeISO": "2027-01-08T17:00:00.000Z"
         },
         {
-          "n": 53,
+          "n": 27,
           "date": "2027-01-09",
           "slot": 0,
-          "postNumber": 53,
+          "postNumber": 27,
           "slotTimeISO": "2027-01-09T17:00:00.000Z"
         },
         {
-          "n": 54,
+          "n": 28,
           "date": "2027-01-10",
           "slot": 0,
-          "postNumber": 54,
+          "postNumber": 28,
           "slotTimeISO": "2027-01-10T17:00:00.000Z"
         },
         {
-          "n": 55,
+          "n": 29,
           "date": "2027-01-11",
           "slot": 0,
-          "postNumber": 55,
+          "postNumber": 29,
           "slotTimeISO": "2027-01-11T17:00:00.000Z"
         },
         {
-          "n": 56,
+          "n": 30,
           "date": "2027-01-12",
           "slot": 0,
-          "postNumber": 56,
+          "postNumber": 30,
           "slotTimeISO": "2027-01-12T17:00:00.000Z"
         },
         {
-          "n": 57,
+          "n": 31,
           "date": "2027-01-13",
           "slot": 0,
-          "postNumber": 57,
+          "postNumber": 31,
           "slotTimeISO": "2027-01-13T17:00:00.000Z"
         },
         {
-          "n": 58,
+          "n": 32,
           "date": "2027-01-14",
           "slot": 0,
-          "postNumber": 58,
+          "postNumber": 32,
           "slotTimeISO": "2027-01-14T17:00:00.000Z"
         },
         {
-          "n": 59,
+          "n": 33,
           "date": "2027-01-15",
           "slot": 0,
-          "postNumber": 59,
+          "postNumber": 33,
           "slotTimeISO": "2027-01-15T17:00:00.000Z"
         },
         {
-          "n": 60,
+          "n": 34,
           "date": "2027-01-16",
           "slot": 0,
-          "postNumber": 60,
+          "postNumber": 34,
           "slotTimeISO": "2027-01-16T17:00:00.000Z"
+        },
+        {
+          "n": 35,
+          "date": "2027-01-17",
+          "slot": 0,
+          "postNumber": 35,
+          "slotTimeISO": "2027-01-17T17:00:00.000Z"
+        },
+        {
+          "n": 36,
+          "date": "2027-01-18",
+          "slot": 0,
+          "postNumber": 36,
+          "slotTimeISO": "2027-01-18T17:00:00.000Z"
+        },
+        {
+          "n": 37,
+          "date": "2027-01-19",
+          "slot": 0,
+          "postNumber": 37,
+          "slotTimeISO": "2027-01-19T17:00:00.000Z"
+        },
+        {
+          "n": 38,
+          "date": "2027-01-20",
+          "slot": 0,
+          "postNumber": 38,
+          "slotTimeISO": "2027-01-20T17:00:00.000Z"
+        },
+        {
+          "n": 39,
+          "date": "2027-01-21",
+          "slot": 0,
+          "postNumber": 39,
+          "slotTimeISO": "2027-01-21T17:00:00.000Z"
+        },
+        {
+          "n": 40,
+          "date": "2027-01-22",
+          "slot": 0,
+          "postNumber": 40,
+          "slotTimeISO": "2027-01-22T17:00:00.000Z"
+        },
+        {
+          "n": 41,
+          "date": "2027-01-23",
+          "slot": 0,
+          "postNumber": 41,
+          "slotTimeISO": "2027-01-23T17:00:00.000Z"
+        },
+        {
+          "n": 42,
+          "date": "2027-01-24",
+          "slot": 0,
+          "postNumber": 42,
+          "slotTimeISO": "2027-01-24T17:00:00.000Z"
+        },
+        {
+          "n": 43,
+          "date": "2027-01-25",
+          "slot": 0,
+          "postNumber": 43,
+          "slotTimeISO": "2027-01-25T17:00:00.000Z"
+        },
+        {
+          "n": 44,
+          "date": "2027-01-26",
+          "slot": 0,
+          "postNumber": 44,
+          "slotTimeISO": "2027-01-26T17:00:00.000Z"
+        },
+        {
+          "n": 45,
+          "date": "2027-01-27",
+          "slot": 0,
+          "postNumber": 45,
+          "slotTimeISO": "2027-01-27T17:00:00.000Z"
+        },
+        {
+          "n": 46,
+          "date": "2027-01-28",
+          "slot": 0,
+          "postNumber": 46,
+          "slotTimeISO": "2027-01-28T17:00:00.000Z"
+        },
+        {
+          "n": 47,
+          "date": "2027-01-29",
+          "slot": 0,
+          "postNumber": 47,
+          "slotTimeISO": "2027-01-29T17:00:00.000Z"
+        },
+        {
+          "n": 48,
+          "date": "2027-01-30",
+          "slot": 0,
+          "postNumber": 48,
+          "slotTimeISO": "2027-01-30T17:00:00.000Z"
+        },
+        {
+          "n": 49,
+          "date": "2027-01-31",
+          "slot": 0,
+          "postNumber": 49,
+          "slotTimeISO": "2027-01-31T17:00:00.000Z"
+        },
+        {
+          "n": 50,
+          "date": "2027-02-01",
+          "slot": 0,
+          "postNumber": 50,
+          "slotTimeISO": "2027-02-01T17:00:00.000Z"
+        },
+        {
+          "n": 51,
+          "date": "2027-02-02",
+          "slot": 0,
+          "postNumber": 51,
+          "slotTimeISO": "2027-02-02T17:00:00.000Z"
+        },
+        {
+          "n": 52,
+          "date": "2027-02-03",
+          "slot": 0,
+          "postNumber": 52,
+          "slotTimeISO": "2027-02-03T17:00:00.000Z"
+        },
+        {
+          "n": 53,
+          "date": "2027-02-04",
+          "slot": 0,
+          "postNumber": 53,
+          "slotTimeISO": "2027-02-04T17:00:00.000Z"
+        },
+        {
+          "n": 54,
+          "date": "2027-02-05",
+          "slot": 0,
+          "postNumber": 54,
+          "slotTimeISO": "2027-02-05T17:00:00.000Z"
+        },
+        {
+          "n": 55,
+          "date": "2027-02-06",
+          "slot": 0,
+          "postNumber": 55,
+          "slotTimeISO": "2027-02-06T17:00:00.000Z"
+        },
+        {
+          "n": 56,
+          "date": "2027-02-07",
+          "slot": 0,
+          "postNumber": 56,
+          "slotTimeISO": "2027-02-07T17:00:00.000Z"
+        },
+        {
+          "n": 57,
+          "date": "2027-02-08",
+          "slot": 0,
+          "postNumber": 57,
+          "slotTimeISO": "2027-02-08T17:00:00.000Z"
+        },
+        {
+          "n": 58,
+          "date": "2027-02-09",
+          "slot": 0,
+          "postNumber": 58,
+          "slotTimeISO": "2027-02-09T17:00:00.000Z"
+        },
+        {
+          "n": 59,
+          "date": "2027-02-10",
+          "slot": 0,
+          "postNumber": 59,
+          "slotTimeISO": "2027-02-10T17:00:00.000Z"
+        },
+        {
+          "n": 60,
+          "date": "2027-02-11",
+          "slot": 0,
+          "postNumber": 60,
+          "slotTimeISO": "2027-02-11T17:00:00.000Z"
         }
       ],
       "posts": [
@@ -4937,7 +5174,8 @@
                 "seconds": 3.8
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
           }
         },
         {
@@ -5011,7 +5249,8 @@
                 "seconds": 3.8
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "crayon-kids"
           }
         },
         {
@@ -5085,7 +5324,8 @@
                 "seconds": 3.8
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "pastel-dream"
           }
         },
         {
@@ -5159,7 +5399,8 @@
                 "seconds": 3.8
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
           }
         },
         {
@@ -5911,12 +6152,87 @@
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "crayon-kids"
           }
+        },
+        {
+          "n": 15,
+          "meta": {
+            "title": "Chintu und der Geheime Freund | MindNest Tales #15 #shorts",
+            "description": "Chintu und der Geheime Freund\nDIE MORAL: Ruhige Blicke sehen Wunder.\n\nMindNest Tales · Geschichten\nSubscribe @GermanMindNestTales\n#gutenachtgeschichte #kindergeschichten #fabeln #märchen #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "geschichten",
+              "shorts"
+            ],
+            "caption": "Chintu und der Geheime Freund 🐆\nDIE MORAL: Ruhige Blicke sehen Wunder.\n#gutenachtgeschichte #kindergeschichten #fabeln #märchen #reels",
+            "language": "de",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "de",
+            "fable": 15,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu und der",
+              "Geheime Freund"
+            ],
+            "moralLabel": "DIE MORAL",
+            "moral": [
+              "Ruhige Blicke",
+              "sehen Wunder."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu und der Geheime Freund",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Chintu prahlte, dass seine scharfen Gepardenaugen jeden im Dschungel blitzschnell entdecken könnten!",
+                "seconds": 7.7
+              },
+              {
+                "kind": "story",
+                "narration": "Er raste im Sturmlauf durch Büsche und Felsen, doch direkt neben ihm kicherte eine geheimnisvolle Stimme.",
+                "seconds": 8.1
+              },
+              {
+                "kind": "story",
+                "narration": "Doch dann geschah ein Wunder: Ein trockener brauner Ast blinzelte plötzlich und färbte sich leuchtend grün!",
+                "seconds": 8.2
+              },
+              {
+                "kind": "story",
+                "narration": "Chamäleon Rangoo lächelte und lehrte Chintu, dass Hektik blind macht, während ruhiges Hinsehen die schönsten Geheimnisse zeigt.",
+                "seconds": 9.8
+              },
+              {
+                "kind": "moral",
+                "narration": "Die Moral von heute: Ruhige Blicke sehen Wunder.",
+                "seconds": 4.7
+              },
+              {
+                "kind": "goodbye",
+                "narration": "Bis morgen, mit einer neuen Geschichte!",
+                "seconds": 3.8
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
+          }
         }
       ]
     },
     "mindnest-ja": {
       "id": "mindnest-ja",
-      "startDate": "2026-11-18",
+      "startDate": "2026-12-14",
       "slots": [
         "15:30"
       ],
@@ -5924,423 +6240,423 @@
       "schedule": [
         {
           "n": 1,
-          "date": "2026-11-18",
-          "slot": 0,
-          "postNumber": 1,
-          "slotTimeISO": "2026-11-18T10:00:00.000Z"
-        },
-        {
-          "n": 2,
-          "date": "2026-11-19",
-          "slot": 0,
-          "postNumber": 2,
-          "slotTimeISO": "2026-11-19T10:00:00.000Z"
-        },
-        {
-          "n": 3,
-          "date": "2026-11-20",
-          "slot": 0,
-          "postNumber": 3,
-          "slotTimeISO": "2026-11-20T10:00:00.000Z"
-        },
-        {
-          "n": 4,
-          "date": "2026-11-21",
-          "slot": 0,
-          "postNumber": 4,
-          "slotTimeISO": "2026-11-21T10:00:00.000Z"
-        },
-        {
-          "n": 5,
-          "date": "2026-11-22",
-          "slot": 0,
-          "postNumber": 5,
-          "slotTimeISO": "2026-11-22T10:00:00.000Z"
-        },
-        {
-          "n": 6,
-          "date": "2026-11-23",
-          "slot": 0,
-          "postNumber": 6,
-          "slotTimeISO": "2026-11-23T10:00:00.000Z"
-        },
-        {
-          "n": 7,
-          "date": "2026-11-24",
-          "slot": 0,
-          "postNumber": 7,
-          "slotTimeISO": "2026-11-24T10:00:00.000Z"
-        },
-        {
-          "n": 8,
-          "date": "2026-11-25",
-          "slot": 0,
-          "postNumber": 8,
-          "slotTimeISO": "2026-11-25T10:00:00.000Z"
-        },
-        {
-          "n": 9,
-          "date": "2026-11-26",
-          "slot": 0,
-          "postNumber": 9,
-          "slotTimeISO": "2026-11-26T10:00:00.000Z"
-        },
-        {
-          "n": 10,
-          "date": "2026-11-27",
-          "slot": 0,
-          "postNumber": 10,
-          "slotTimeISO": "2026-11-27T10:00:00.000Z"
-        },
-        {
-          "n": 11,
-          "date": "2026-11-28",
-          "slot": 0,
-          "postNumber": 11,
-          "slotTimeISO": "2026-11-28T10:00:00.000Z"
-        },
-        {
-          "n": 12,
-          "date": "2026-11-29",
-          "slot": 0,
-          "postNumber": 12,
-          "slotTimeISO": "2026-11-29T10:00:00.000Z"
-        },
-        {
-          "n": 13,
-          "date": "2026-11-30",
-          "slot": 0,
-          "postNumber": 13,
-          "slotTimeISO": "2026-11-30T10:00:00.000Z"
-        },
-        {
-          "n": 14,
-          "date": "2026-12-01",
-          "slot": 0,
-          "postNumber": 14,
-          "slotTimeISO": "2026-12-01T10:00:00.000Z"
-        },
-        {
-          "n": 15,
-          "date": "2026-12-02",
-          "slot": 0,
-          "postNumber": 15,
-          "slotTimeISO": "2026-12-02T10:00:00.000Z"
-        },
-        {
-          "n": 16,
-          "date": "2026-12-03",
-          "slot": 0,
-          "postNumber": 16,
-          "slotTimeISO": "2026-12-03T10:00:00.000Z"
-        },
-        {
-          "n": 17,
-          "date": "2026-12-04",
-          "slot": 0,
-          "postNumber": 17,
-          "slotTimeISO": "2026-12-04T10:00:00.000Z"
-        },
-        {
-          "n": 18,
-          "date": "2026-12-05",
-          "slot": 0,
-          "postNumber": 18,
-          "slotTimeISO": "2026-12-05T10:00:00.000Z"
-        },
-        {
-          "n": 19,
-          "date": "2026-12-06",
-          "slot": 0,
-          "postNumber": 19,
-          "slotTimeISO": "2026-12-06T10:00:00.000Z"
-        },
-        {
-          "n": 20,
-          "date": "2026-12-07",
-          "slot": 0,
-          "postNumber": 20,
-          "slotTimeISO": "2026-12-07T10:00:00.000Z"
-        },
-        {
-          "n": 21,
-          "date": "2026-12-08",
-          "slot": 0,
-          "postNumber": 21,
-          "slotTimeISO": "2026-12-08T10:00:00.000Z"
-        },
-        {
-          "n": 22,
-          "date": "2026-12-09",
-          "slot": 0,
-          "postNumber": 22,
-          "slotTimeISO": "2026-12-09T10:00:00.000Z"
-        },
-        {
-          "n": 23,
-          "date": "2026-12-10",
-          "slot": 0,
-          "postNumber": 23,
-          "slotTimeISO": "2026-12-10T10:00:00.000Z"
-        },
-        {
-          "n": 24,
-          "date": "2026-12-11",
-          "slot": 0,
-          "postNumber": 24,
-          "slotTimeISO": "2026-12-11T10:00:00.000Z"
-        },
-        {
-          "n": 25,
-          "date": "2026-12-12",
-          "slot": 0,
-          "postNumber": 25,
-          "slotTimeISO": "2026-12-12T10:00:00.000Z"
-        },
-        {
-          "n": 26,
-          "date": "2026-12-13",
-          "slot": 0,
-          "postNumber": 26,
-          "slotTimeISO": "2026-12-13T10:00:00.000Z"
-        },
-        {
-          "n": 27,
           "date": "2026-12-14",
           "slot": 0,
-          "postNumber": 27,
+          "postNumber": 1,
           "slotTimeISO": "2026-12-14T10:00:00.000Z"
         },
         {
-          "n": 28,
+          "n": 2,
           "date": "2026-12-15",
           "slot": 0,
-          "postNumber": 28,
+          "postNumber": 2,
           "slotTimeISO": "2026-12-15T10:00:00.000Z"
         },
         {
-          "n": 29,
+          "n": 3,
           "date": "2026-12-16",
           "slot": 0,
-          "postNumber": 29,
+          "postNumber": 3,
           "slotTimeISO": "2026-12-16T10:00:00.000Z"
         },
         {
-          "n": 30,
+          "n": 4,
           "date": "2026-12-17",
           "slot": 0,
-          "postNumber": 30,
+          "postNumber": 4,
           "slotTimeISO": "2026-12-17T10:00:00.000Z"
         },
         {
-          "n": 31,
+          "n": 5,
           "date": "2026-12-18",
           "slot": 0,
-          "postNumber": 31,
+          "postNumber": 5,
           "slotTimeISO": "2026-12-18T10:00:00.000Z"
         },
         {
-          "n": 32,
+          "n": 6,
           "date": "2026-12-19",
           "slot": 0,
-          "postNumber": 32,
+          "postNumber": 6,
           "slotTimeISO": "2026-12-19T10:00:00.000Z"
         },
         {
-          "n": 33,
+          "n": 7,
           "date": "2026-12-20",
           "slot": 0,
-          "postNumber": 33,
+          "postNumber": 7,
           "slotTimeISO": "2026-12-20T10:00:00.000Z"
         },
         {
-          "n": 34,
+          "n": 8,
           "date": "2026-12-21",
           "slot": 0,
-          "postNumber": 34,
+          "postNumber": 8,
           "slotTimeISO": "2026-12-21T10:00:00.000Z"
         },
         {
-          "n": 35,
+          "n": 9,
           "date": "2026-12-22",
           "slot": 0,
-          "postNumber": 35,
+          "postNumber": 9,
           "slotTimeISO": "2026-12-22T10:00:00.000Z"
         },
         {
-          "n": 36,
+          "n": 10,
           "date": "2026-12-23",
           "slot": 0,
-          "postNumber": 36,
+          "postNumber": 10,
           "slotTimeISO": "2026-12-23T10:00:00.000Z"
         },
         {
-          "n": 37,
+          "n": 11,
           "date": "2026-12-24",
           "slot": 0,
-          "postNumber": 37,
+          "postNumber": 11,
           "slotTimeISO": "2026-12-24T10:00:00.000Z"
         },
         {
-          "n": 38,
+          "n": 12,
           "date": "2026-12-25",
           "slot": 0,
-          "postNumber": 38,
+          "postNumber": 12,
           "slotTimeISO": "2026-12-25T10:00:00.000Z"
         },
         {
-          "n": 39,
+          "n": 13,
           "date": "2026-12-26",
           "slot": 0,
-          "postNumber": 39,
+          "postNumber": 13,
           "slotTimeISO": "2026-12-26T10:00:00.000Z"
         },
         {
-          "n": 40,
+          "n": 14,
           "date": "2026-12-27",
           "slot": 0,
-          "postNumber": 40,
+          "postNumber": 14,
           "slotTimeISO": "2026-12-27T10:00:00.000Z"
         },
         {
-          "n": 41,
+          "n": 15,
           "date": "2026-12-28",
           "slot": 0,
-          "postNumber": 41,
+          "postNumber": 15,
           "slotTimeISO": "2026-12-28T10:00:00.000Z"
         },
         {
-          "n": 42,
+          "n": 16,
           "date": "2026-12-29",
           "slot": 0,
-          "postNumber": 42,
+          "postNumber": 16,
           "slotTimeISO": "2026-12-29T10:00:00.000Z"
         },
         {
-          "n": 43,
+          "n": 17,
           "date": "2026-12-30",
           "slot": 0,
-          "postNumber": 43,
+          "postNumber": 17,
           "slotTimeISO": "2026-12-30T10:00:00.000Z"
         },
         {
-          "n": 44,
+          "n": 18,
           "date": "2026-12-31",
           "slot": 0,
-          "postNumber": 44,
+          "postNumber": 18,
           "slotTimeISO": "2026-12-31T10:00:00.000Z"
         },
         {
-          "n": 45,
+          "n": 19,
           "date": "2027-01-01",
           "slot": 0,
-          "postNumber": 45,
+          "postNumber": 19,
           "slotTimeISO": "2027-01-01T10:00:00.000Z"
         },
         {
-          "n": 46,
+          "n": 20,
           "date": "2027-01-02",
           "slot": 0,
-          "postNumber": 46,
+          "postNumber": 20,
           "slotTimeISO": "2027-01-02T10:00:00.000Z"
         },
         {
-          "n": 47,
+          "n": 21,
           "date": "2027-01-03",
           "slot": 0,
-          "postNumber": 47,
+          "postNumber": 21,
           "slotTimeISO": "2027-01-03T10:00:00.000Z"
         },
         {
-          "n": 48,
+          "n": 22,
           "date": "2027-01-04",
           "slot": 0,
-          "postNumber": 48,
+          "postNumber": 22,
           "slotTimeISO": "2027-01-04T10:00:00.000Z"
         },
         {
-          "n": 49,
+          "n": 23,
           "date": "2027-01-05",
           "slot": 0,
-          "postNumber": 49,
+          "postNumber": 23,
           "slotTimeISO": "2027-01-05T10:00:00.000Z"
         },
         {
-          "n": 50,
+          "n": 24,
           "date": "2027-01-06",
           "slot": 0,
-          "postNumber": 50,
+          "postNumber": 24,
           "slotTimeISO": "2027-01-06T10:00:00.000Z"
         },
         {
-          "n": 51,
+          "n": 25,
           "date": "2027-01-07",
           "slot": 0,
-          "postNumber": 51,
+          "postNumber": 25,
           "slotTimeISO": "2027-01-07T10:00:00.000Z"
         },
         {
-          "n": 52,
+          "n": 26,
           "date": "2027-01-08",
           "slot": 0,
-          "postNumber": 52,
+          "postNumber": 26,
           "slotTimeISO": "2027-01-08T10:00:00.000Z"
         },
         {
-          "n": 53,
+          "n": 27,
           "date": "2027-01-09",
           "slot": 0,
-          "postNumber": 53,
+          "postNumber": 27,
           "slotTimeISO": "2027-01-09T10:00:00.000Z"
         },
         {
-          "n": 54,
+          "n": 28,
           "date": "2027-01-10",
           "slot": 0,
-          "postNumber": 54,
+          "postNumber": 28,
           "slotTimeISO": "2027-01-10T10:00:00.000Z"
         },
         {
-          "n": 55,
+          "n": 29,
           "date": "2027-01-11",
           "slot": 0,
-          "postNumber": 55,
+          "postNumber": 29,
           "slotTimeISO": "2027-01-11T10:00:00.000Z"
         },
         {
-          "n": 56,
+          "n": 30,
           "date": "2027-01-12",
           "slot": 0,
-          "postNumber": 56,
+          "postNumber": 30,
           "slotTimeISO": "2027-01-12T10:00:00.000Z"
         },
         {
-          "n": 57,
+          "n": 31,
           "date": "2027-01-13",
           "slot": 0,
-          "postNumber": 57,
+          "postNumber": 31,
           "slotTimeISO": "2027-01-13T10:00:00.000Z"
         },
         {
-          "n": 58,
+          "n": 32,
           "date": "2027-01-14",
           "slot": 0,
-          "postNumber": 58,
+          "postNumber": 32,
           "slotTimeISO": "2027-01-14T10:00:00.000Z"
         },
         {
-          "n": 59,
+          "n": 33,
           "date": "2027-01-15",
           "slot": 0,
-          "postNumber": 59,
+          "postNumber": 33,
           "slotTimeISO": "2027-01-15T10:00:00.000Z"
         },
         {
-          "n": 60,
+          "n": 34,
           "date": "2027-01-16",
           "slot": 0,
-          "postNumber": 60,
+          "postNumber": 34,
           "slotTimeISO": "2027-01-16T10:00:00.000Z"
+        },
+        {
+          "n": 35,
+          "date": "2027-01-17",
+          "slot": 0,
+          "postNumber": 35,
+          "slotTimeISO": "2027-01-17T10:00:00.000Z"
+        },
+        {
+          "n": 36,
+          "date": "2027-01-18",
+          "slot": 0,
+          "postNumber": 36,
+          "slotTimeISO": "2027-01-18T10:00:00.000Z"
+        },
+        {
+          "n": 37,
+          "date": "2027-01-19",
+          "slot": 0,
+          "postNumber": 37,
+          "slotTimeISO": "2027-01-19T10:00:00.000Z"
+        },
+        {
+          "n": 38,
+          "date": "2027-01-20",
+          "slot": 0,
+          "postNumber": 38,
+          "slotTimeISO": "2027-01-20T10:00:00.000Z"
+        },
+        {
+          "n": 39,
+          "date": "2027-01-21",
+          "slot": 0,
+          "postNumber": 39,
+          "slotTimeISO": "2027-01-21T10:00:00.000Z"
+        },
+        {
+          "n": 40,
+          "date": "2027-01-22",
+          "slot": 0,
+          "postNumber": 40,
+          "slotTimeISO": "2027-01-22T10:00:00.000Z"
+        },
+        {
+          "n": 41,
+          "date": "2027-01-23",
+          "slot": 0,
+          "postNumber": 41,
+          "slotTimeISO": "2027-01-23T10:00:00.000Z"
+        },
+        {
+          "n": 42,
+          "date": "2027-01-24",
+          "slot": 0,
+          "postNumber": 42,
+          "slotTimeISO": "2027-01-24T10:00:00.000Z"
+        },
+        {
+          "n": 43,
+          "date": "2027-01-25",
+          "slot": 0,
+          "postNumber": 43,
+          "slotTimeISO": "2027-01-25T10:00:00.000Z"
+        },
+        {
+          "n": 44,
+          "date": "2027-01-26",
+          "slot": 0,
+          "postNumber": 44,
+          "slotTimeISO": "2027-01-26T10:00:00.000Z"
+        },
+        {
+          "n": 45,
+          "date": "2027-01-27",
+          "slot": 0,
+          "postNumber": 45,
+          "slotTimeISO": "2027-01-27T10:00:00.000Z"
+        },
+        {
+          "n": 46,
+          "date": "2027-01-28",
+          "slot": 0,
+          "postNumber": 46,
+          "slotTimeISO": "2027-01-28T10:00:00.000Z"
+        },
+        {
+          "n": 47,
+          "date": "2027-01-29",
+          "slot": 0,
+          "postNumber": 47,
+          "slotTimeISO": "2027-01-29T10:00:00.000Z"
+        },
+        {
+          "n": 48,
+          "date": "2027-01-30",
+          "slot": 0,
+          "postNumber": 48,
+          "slotTimeISO": "2027-01-30T10:00:00.000Z"
+        },
+        {
+          "n": 49,
+          "date": "2027-01-31",
+          "slot": 0,
+          "postNumber": 49,
+          "slotTimeISO": "2027-01-31T10:00:00.000Z"
+        },
+        {
+          "n": 50,
+          "date": "2027-02-01",
+          "slot": 0,
+          "postNumber": 50,
+          "slotTimeISO": "2027-02-01T10:00:00.000Z"
+        },
+        {
+          "n": 51,
+          "date": "2027-02-02",
+          "slot": 0,
+          "postNumber": 51,
+          "slotTimeISO": "2027-02-02T10:00:00.000Z"
+        },
+        {
+          "n": 52,
+          "date": "2027-02-03",
+          "slot": 0,
+          "postNumber": 52,
+          "slotTimeISO": "2027-02-03T10:00:00.000Z"
+        },
+        {
+          "n": 53,
+          "date": "2027-02-04",
+          "slot": 0,
+          "postNumber": 53,
+          "slotTimeISO": "2027-02-04T10:00:00.000Z"
+        },
+        {
+          "n": 54,
+          "date": "2027-02-05",
+          "slot": 0,
+          "postNumber": 54,
+          "slotTimeISO": "2027-02-05T10:00:00.000Z"
+        },
+        {
+          "n": 55,
+          "date": "2027-02-06",
+          "slot": 0,
+          "postNumber": 55,
+          "slotTimeISO": "2027-02-06T10:00:00.000Z"
+        },
+        {
+          "n": 56,
+          "date": "2027-02-07",
+          "slot": 0,
+          "postNumber": 56,
+          "slotTimeISO": "2027-02-07T10:00:00.000Z"
+        },
+        {
+          "n": 57,
+          "date": "2027-02-08",
+          "slot": 0,
+          "postNumber": 57,
+          "slotTimeISO": "2027-02-08T10:00:00.000Z"
+        },
+        {
+          "n": 58,
+          "date": "2027-02-09",
+          "slot": 0,
+          "postNumber": 58,
+          "slotTimeISO": "2027-02-09T10:00:00.000Z"
+        },
+        {
+          "n": 59,
+          "date": "2027-02-10",
+          "slot": 0,
+          "postNumber": 59,
+          "slotTimeISO": "2027-02-10T10:00:00.000Z"
+        },
+        {
+          "n": 60,
+          "date": "2027-02-11",
+          "slot": 0,
+          "postNumber": 60,
+          "slotTimeISO": "2027-02-11T10:00:00.000Z"
         }
       ],
       "posts": [
@@ -6415,7 +6731,8 @@
                 "seconds": 3.3
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
           }
         },
         {
@@ -6489,7 +6806,8 @@
                 "seconds": 3.3
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "crayon-kids"
           }
         },
         {
@@ -6563,7 +6881,8 @@
                 "seconds": 3.3
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "pastel-dream"
           }
         },
         {
@@ -6637,7 +6956,8 @@
                 "seconds": 3.3
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
           }
         },
         {
@@ -7389,12 +7709,87 @@
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "crayon-kids"
           }
+        },
+        {
+          "n": 15,
+          "meta": {
+            "title": "チントゥと かくれんぼ | MindNest Tales #15 #shorts",
+            "description": "チントゥと かくれんぼ\nきょうのおしえ: しずかなめに みえるもの。\n\nMindNest Tales · おはなし\nSubscribe @JapaneseMindNestTales\n#絵本 #童話 #読み聞かせ #子供向け #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "おはなし",
+              "shorts"
+            ],
+            "caption": "チントゥと かくれんぼ 🐆\nきょうのおしえ: しずかなめに みえるもの。\n#絵本 #童話 #読み聞かせ #子供向け #reels",
+            "language": "ja",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "ja",
+            "fable": 15,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "チントゥと",
+              "かくれんぼ"
+            ],
+            "moralLabel": "きょうのおしえ",
+            "moral": [
+              "しずかなめに",
+              "みえるもの。"
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "チントゥと かくれんぼ",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "チントゥは自慢の目で、森の誰でもすぐに見つけられると胸を張りました！",
+                "seconds": 2.6
+              },
+              {
+                "kind": "story",
+                "narration": "風のように茂みや岩場を駆け回りましたが、すぐそばから小さな笑い声が聞こえます。",
+                "seconds": 3
+              },
+              {
+                "kind": "story",
+                "narration": "すると不思議なことが起きました。茶色い小枝がパチパチとまばたきし、あざやかな緑に変わったのです！",
+                "seconds": 3.7
+              },
+              {
+                "kind": "story",
+                "narration": "カメレオンのランゴが微笑み、慌てて走るより静かに見つめることで本当の美しさが見えるとチントゥは知りました。",
+                "seconds": 4.1
+              },
+              {
+                "kind": "moral",
+                "narration": "きょうのおしえ。 しずかなめに みえるもの。",
+                "seconds": 3.5
+              },
+              {
+                "kind": "goodbye",
+                "narration": "またあした、あたらしいおはなしで あおうね！",
+                "seconds": 3.3
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
+          }
         }
       ]
     },
     "mindnest-ko": {
       "id": "mindnest-ko",
-      "startDate": "2026-11-18",
+      "startDate": "2026-12-14",
       "slots": [
         "15:45"
       ],
@@ -7402,423 +7797,423 @@
       "schedule": [
         {
           "n": 1,
-          "date": "2026-11-18",
-          "slot": 0,
-          "postNumber": 1,
-          "slotTimeISO": "2026-11-18T10:15:00.000Z"
-        },
-        {
-          "n": 2,
-          "date": "2026-11-19",
-          "slot": 0,
-          "postNumber": 2,
-          "slotTimeISO": "2026-11-19T10:15:00.000Z"
-        },
-        {
-          "n": 3,
-          "date": "2026-11-20",
-          "slot": 0,
-          "postNumber": 3,
-          "slotTimeISO": "2026-11-20T10:15:00.000Z"
-        },
-        {
-          "n": 4,
-          "date": "2026-11-21",
-          "slot": 0,
-          "postNumber": 4,
-          "slotTimeISO": "2026-11-21T10:15:00.000Z"
-        },
-        {
-          "n": 5,
-          "date": "2026-11-22",
-          "slot": 0,
-          "postNumber": 5,
-          "slotTimeISO": "2026-11-22T10:15:00.000Z"
-        },
-        {
-          "n": 6,
-          "date": "2026-11-23",
-          "slot": 0,
-          "postNumber": 6,
-          "slotTimeISO": "2026-11-23T10:15:00.000Z"
-        },
-        {
-          "n": 7,
-          "date": "2026-11-24",
-          "slot": 0,
-          "postNumber": 7,
-          "slotTimeISO": "2026-11-24T10:15:00.000Z"
-        },
-        {
-          "n": 8,
-          "date": "2026-11-25",
-          "slot": 0,
-          "postNumber": 8,
-          "slotTimeISO": "2026-11-25T10:15:00.000Z"
-        },
-        {
-          "n": 9,
-          "date": "2026-11-26",
-          "slot": 0,
-          "postNumber": 9,
-          "slotTimeISO": "2026-11-26T10:15:00.000Z"
-        },
-        {
-          "n": 10,
-          "date": "2026-11-27",
-          "slot": 0,
-          "postNumber": 10,
-          "slotTimeISO": "2026-11-27T10:15:00.000Z"
-        },
-        {
-          "n": 11,
-          "date": "2026-11-28",
-          "slot": 0,
-          "postNumber": 11,
-          "slotTimeISO": "2026-11-28T10:15:00.000Z"
-        },
-        {
-          "n": 12,
-          "date": "2026-11-29",
-          "slot": 0,
-          "postNumber": 12,
-          "slotTimeISO": "2026-11-29T10:15:00.000Z"
-        },
-        {
-          "n": 13,
-          "date": "2026-11-30",
-          "slot": 0,
-          "postNumber": 13,
-          "slotTimeISO": "2026-11-30T10:15:00.000Z"
-        },
-        {
-          "n": 14,
-          "date": "2026-12-01",
-          "slot": 0,
-          "postNumber": 14,
-          "slotTimeISO": "2026-12-01T10:15:00.000Z"
-        },
-        {
-          "n": 15,
-          "date": "2026-12-02",
-          "slot": 0,
-          "postNumber": 15,
-          "slotTimeISO": "2026-12-02T10:15:00.000Z"
-        },
-        {
-          "n": 16,
-          "date": "2026-12-03",
-          "slot": 0,
-          "postNumber": 16,
-          "slotTimeISO": "2026-12-03T10:15:00.000Z"
-        },
-        {
-          "n": 17,
-          "date": "2026-12-04",
-          "slot": 0,
-          "postNumber": 17,
-          "slotTimeISO": "2026-12-04T10:15:00.000Z"
-        },
-        {
-          "n": 18,
-          "date": "2026-12-05",
-          "slot": 0,
-          "postNumber": 18,
-          "slotTimeISO": "2026-12-05T10:15:00.000Z"
-        },
-        {
-          "n": 19,
-          "date": "2026-12-06",
-          "slot": 0,
-          "postNumber": 19,
-          "slotTimeISO": "2026-12-06T10:15:00.000Z"
-        },
-        {
-          "n": 20,
-          "date": "2026-12-07",
-          "slot": 0,
-          "postNumber": 20,
-          "slotTimeISO": "2026-12-07T10:15:00.000Z"
-        },
-        {
-          "n": 21,
-          "date": "2026-12-08",
-          "slot": 0,
-          "postNumber": 21,
-          "slotTimeISO": "2026-12-08T10:15:00.000Z"
-        },
-        {
-          "n": 22,
-          "date": "2026-12-09",
-          "slot": 0,
-          "postNumber": 22,
-          "slotTimeISO": "2026-12-09T10:15:00.000Z"
-        },
-        {
-          "n": 23,
-          "date": "2026-12-10",
-          "slot": 0,
-          "postNumber": 23,
-          "slotTimeISO": "2026-12-10T10:15:00.000Z"
-        },
-        {
-          "n": 24,
-          "date": "2026-12-11",
-          "slot": 0,
-          "postNumber": 24,
-          "slotTimeISO": "2026-12-11T10:15:00.000Z"
-        },
-        {
-          "n": 25,
-          "date": "2026-12-12",
-          "slot": 0,
-          "postNumber": 25,
-          "slotTimeISO": "2026-12-12T10:15:00.000Z"
-        },
-        {
-          "n": 26,
-          "date": "2026-12-13",
-          "slot": 0,
-          "postNumber": 26,
-          "slotTimeISO": "2026-12-13T10:15:00.000Z"
-        },
-        {
-          "n": 27,
           "date": "2026-12-14",
           "slot": 0,
-          "postNumber": 27,
+          "postNumber": 1,
           "slotTimeISO": "2026-12-14T10:15:00.000Z"
         },
         {
-          "n": 28,
+          "n": 2,
           "date": "2026-12-15",
           "slot": 0,
-          "postNumber": 28,
+          "postNumber": 2,
           "slotTimeISO": "2026-12-15T10:15:00.000Z"
         },
         {
-          "n": 29,
+          "n": 3,
           "date": "2026-12-16",
           "slot": 0,
-          "postNumber": 29,
+          "postNumber": 3,
           "slotTimeISO": "2026-12-16T10:15:00.000Z"
         },
         {
-          "n": 30,
+          "n": 4,
           "date": "2026-12-17",
           "slot": 0,
-          "postNumber": 30,
+          "postNumber": 4,
           "slotTimeISO": "2026-12-17T10:15:00.000Z"
         },
         {
-          "n": 31,
+          "n": 5,
           "date": "2026-12-18",
           "slot": 0,
-          "postNumber": 31,
+          "postNumber": 5,
           "slotTimeISO": "2026-12-18T10:15:00.000Z"
         },
         {
-          "n": 32,
+          "n": 6,
           "date": "2026-12-19",
           "slot": 0,
-          "postNumber": 32,
+          "postNumber": 6,
           "slotTimeISO": "2026-12-19T10:15:00.000Z"
         },
         {
-          "n": 33,
+          "n": 7,
           "date": "2026-12-20",
           "slot": 0,
-          "postNumber": 33,
+          "postNumber": 7,
           "slotTimeISO": "2026-12-20T10:15:00.000Z"
         },
         {
-          "n": 34,
+          "n": 8,
           "date": "2026-12-21",
           "slot": 0,
-          "postNumber": 34,
+          "postNumber": 8,
           "slotTimeISO": "2026-12-21T10:15:00.000Z"
         },
         {
-          "n": 35,
+          "n": 9,
           "date": "2026-12-22",
           "slot": 0,
-          "postNumber": 35,
+          "postNumber": 9,
           "slotTimeISO": "2026-12-22T10:15:00.000Z"
         },
         {
-          "n": 36,
+          "n": 10,
           "date": "2026-12-23",
           "slot": 0,
-          "postNumber": 36,
+          "postNumber": 10,
           "slotTimeISO": "2026-12-23T10:15:00.000Z"
         },
         {
-          "n": 37,
+          "n": 11,
           "date": "2026-12-24",
           "slot": 0,
-          "postNumber": 37,
+          "postNumber": 11,
           "slotTimeISO": "2026-12-24T10:15:00.000Z"
         },
         {
-          "n": 38,
+          "n": 12,
           "date": "2026-12-25",
           "slot": 0,
-          "postNumber": 38,
+          "postNumber": 12,
           "slotTimeISO": "2026-12-25T10:15:00.000Z"
         },
         {
-          "n": 39,
+          "n": 13,
           "date": "2026-12-26",
           "slot": 0,
-          "postNumber": 39,
+          "postNumber": 13,
           "slotTimeISO": "2026-12-26T10:15:00.000Z"
         },
         {
-          "n": 40,
+          "n": 14,
           "date": "2026-12-27",
           "slot": 0,
-          "postNumber": 40,
+          "postNumber": 14,
           "slotTimeISO": "2026-12-27T10:15:00.000Z"
         },
         {
-          "n": 41,
+          "n": 15,
           "date": "2026-12-28",
           "slot": 0,
-          "postNumber": 41,
+          "postNumber": 15,
           "slotTimeISO": "2026-12-28T10:15:00.000Z"
         },
         {
-          "n": 42,
+          "n": 16,
           "date": "2026-12-29",
           "slot": 0,
-          "postNumber": 42,
+          "postNumber": 16,
           "slotTimeISO": "2026-12-29T10:15:00.000Z"
         },
         {
-          "n": 43,
+          "n": 17,
           "date": "2026-12-30",
           "slot": 0,
-          "postNumber": 43,
+          "postNumber": 17,
           "slotTimeISO": "2026-12-30T10:15:00.000Z"
         },
         {
-          "n": 44,
+          "n": 18,
           "date": "2026-12-31",
           "slot": 0,
-          "postNumber": 44,
+          "postNumber": 18,
           "slotTimeISO": "2026-12-31T10:15:00.000Z"
         },
         {
-          "n": 45,
+          "n": 19,
           "date": "2027-01-01",
           "slot": 0,
-          "postNumber": 45,
+          "postNumber": 19,
           "slotTimeISO": "2027-01-01T10:15:00.000Z"
         },
         {
-          "n": 46,
+          "n": 20,
           "date": "2027-01-02",
           "slot": 0,
-          "postNumber": 46,
+          "postNumber": 20,
           "slotTimeISO": "2027-01-02T10:15:00.000Z"
         },
         {
-          "n": 47,
+          "n": 21,
           "date": "2027-01-03",
           "slot": 0,
-          "postNumber": 47,
+          "postNumber": 21,
           "slotTimeISO": "2027-01-03T10:15:00.000Z"
         },
         {
-          "n": 48,
+          "n": 22,
           "date": "2027-01-04",
           "slot": 0,
-          "postNumber": 48,
+          "postNumber": 22,
           "slotTimeISO": "2027-01-04T10:15:00.000Z"
         },
         {
-          "n": 49,
+          "n": 23,
           "date": "2027-01-05",
           "slot": 0,
-          "postNumber": 49,
+          "postNumber": 23,
           "slotTimeISO": "2027-01-05T10:15:00.000Z"
         },
         {
-          "n": 50,
+          "n": 24,
           "date": "2027-01-06",
           "slot": 0,
-          "postNumber": 50,
+          "postNumber": 24,
           "slotTimeISO": "2027-01-06T10:15:00.000Z"
         },
         {
-          "n": 51,
+          "n": 25,
           "date": "2027-01-07",
           "slot": 0,
-          "postNumber": 51,
+          "postNumber": 25,
           "slotTimeISO": "2027-01-07T10:15:00.000Z"
         },
         {
-          "n": 52,
+          "n": 26,
           "date": "2027-01-08",
           "slot": 0,
-          "postNumber": 52,
+          "postNumber": 26,
           "slotTimeISO": "2027-01-08T10:15:00.000Z"
         },
         {
-          "n": 53,
+          "n": 27,
           "date": "2027-01-09",
           "slot": 0,
-          "postNumber": 53,
+          "postNumber": 27,
           "slotTimeISO": "2027-01-09T10:15:00.000Z"
         },
         {
-          "n": 54,
+          "n": 28,
           "date": "2027-01-10",
           "slot": 0,
-          "postNumber": 54,
+          "postNumber": 28,
           "slotTimeISO": "2027-01-10T10:15:00.000Z"
         },
         {
-          "n": 55,
+          "n": 29,
           "date": "2027-01-11",
           "slot": 0,
-          "postNumber": 55,
+          "postNumber": 29,
           "slotTimeISO": "2027-01-11T10:15:00.000Z"
         },
         {
-          "n": 56,
+          "n": 30,
           "date": "2027-01-12",
           "slot": 0,
-          "postNumber": 56,
+          "postNumber": 30,
           "slotTimeISO": "2027-01-12T10:15:00.000Z"
         },
         {
-          "n": 57,
+          "n": 31,
           "date": "2027-01-13",
           "slot": 0,
-          "postNumber": 57,
+          "postNumber": 31,
           "slotTimeISO": "2027-01-13T10:15:00.000Z"
         },
         {
-          "n": 58,
+          "n": 32,
           "date": "2027-01-14",
           "slot": 0,
-          "postNumber": 58,
+          "postNumber": 32,
           "slotTimeISO": "2027-01-14T10:15:00.000Z"
         },
         {
-          "n": 59,
+          "n": 33,
           "date": "2027-01-15",
           "slot": 0,
-          "postNumber": 59,
+          "postNumber": 33,
           "slotTimeISO": "2027-01-15T10:15:00.000Z"
         },
         {
-          "n": 60,
+          "n": 34,
           "date": "2027-01-16",
           "slot": 0,
-          "postNumber": 60,
+          "postNumber": 34,
           "slotTimeISO": "2027-01-16T10:15:00.000Z"
+        },
+        {
+          "n": 35,
+          "date": "2027-01-17",
+          "slot": 0,
+          "postNumber": 35,
+          "slotTimeISO": "2027-01-17T10:15:00.000Z"
+        },
+        {
+          "n": 36,
+          "date": "2027-01-18",
+          "slot": 0,
+          "postNumber": 36,
+          "slotTimeISO": "2027-01-18T10:15:00.000Z"
+        },
+        {
+          "n": 37,
+          "date": "2027-01-19",
+          "slot": 0,
+          "postNumber": 37,
+          "slotTimeISO": "2027-01-19T10:15:00.000Z"
+        },
+        {
+          "n": 38,
+          "date": "2027-01-20",
+          "slot": 0,
+          "postNumber": 38,
+          "slotTimeISO": "2027-01-20T10:15:00.000Z"
+        },
+        {
+          "n": 39,
+          "date": "2027-01-21",
+          "slot": 0,
+          "postNumber": 39,
+          "slotTimeISO": "2027-01-21T10:15:00.000Z"
+        },
+        {
+          "n": 40,
+          "date": "2027-01-22",
+          "slot": 0,
+          "postNumber": 40,
+          "slotTimeISO": "2027-01-22T10:15:00.000Z"
+        },
+        {
+          "n": 41,
+          "date": "2027-01-23",
+          "slot": 0,
+          "postNumber": 41,
+          "slotTimeISO": "2027-01-23T10:15:00.000Z"
+        },
+        {
+          "n": 42,
+          "date": "2027-01-24",
+          "slot": 0,
+          "postNumber": 42,
+          "slotTimeISO": "2027-01-24T10:15:00.000Z"
+        },
+        {
+          "n": 43,
+          "date": "2027-01-25",
+          "slot": 0,
+          "postNumber": 43,
+          "slotTimeISO": "2027-01-25T10:15:00.000Z"
+        },
+        {
+          "n": 44,
+          "date": "2027-01-26",
+          "slot": 0,
+          "postNumber": 44,
+          "slotTimeISO": "2027-01-26T10:15:00.000Z"
+        },
+        {
+          "n": 45,
+          "date": "2027-01-27",
+          "slot": 0,
+          "postNumber": 45,
+          "slotTimeISO": "2027-01-27T10:15:00.000Z"
+        },
+        {
+          "n": 46,
+          "date": "2027-01-28",
+          "slot": 0,
+          "postNumber": 46,
+          "slotTimeISO": "2027-01-28T10:15:00.000Z"
+        },
+        {
+          "n": 47,
+          "date": "2027-01-29",
+          "slot": 0,
+          "postNumber": 47,
+          "slotTimeISO": "2027-01-29T10:15:00.000Z"
+        },
+        {
+          "n": 48,
+          "date": "2027-01-30",
+          "slot": 0,
+          "postNumber": 48,
+          "slotTimeISO": "2027-01-30T10:15:00.000Z"
+        },
+        {
+          "n": 49,
+          "date": "2027-01-31",
+          "slot": 0,
+          "postNumber": 49,
+          "slotTimeISO": "2027-01-31T10:15:00.000Z"
+        },
+        {
+          "n": 50,
+          "date": "2027-02-01",
+          "slot": 0,
+          "postNumber": 50,
+          "slotTimeISO": "2027-02-01T10:15:00.000Z"
+        },
+        {
+          "n": 51,
+          "date": "2027-02-02",
+          "slot": 0,
+          "postNumber": 51,
+          "slotTimeISO": "2027-02-02T10:15:00.000Z"
+        },
+        {
+          "n": 52,
+          "date": "2027-02-03",
+          "slot": 0,
+          "postNumber": 52,
+          "slotTimeISO": "2027-02-03T10:15:00.000Z"
+        },
+        {
+          "n": 53,
+          "date": "2027-02-04",
+          "slot": 0,
+          "postNumber": 53,
+          "slotTimeISO": "2027-02-04T10:15:00.000Z"
+        },
+        {
+          "n": 54,
+          "date": "2027-02-05",
+          "slot": 0,
+          "postNumber": 54,
+          "slotTimeISO": "2027-02-05T10:15:00.000Z"
+        },
+        {
+          "n": 55,
+          "date": "2027-02-06",
+          "slot": 0,
+          "postNumber": 55,
+          "slotTimeISO": "2027-02-06T10:15:00.000Z"
+        },
+        {
+          "n": 56,
+          "date": "2027-02-07",
+          "slot": 0,
+          "postNumber": 56,
+          "slotTimeISO": "2027-02-07T10:15:00.000Z"
+        },
+        {
+          "n": 57,
+          "date": "2027-02-08",
+          "slot": 0,
+          "postNumber": 57,
+          "slotTimeISO": "2027-02-08T10:15:00.000Z"
+        },
+        {
+          "n": 58,
+          "date": "2027-02-09",
+          "slot": 0,
+          "postNumber": 58,
+          "slotTimeISO": "2027-02-09T10:15:00.000Z"
+        },
+        {
+          "n": 59,
+          "date": "2027-02-10",
+          "slot": 0,
+          "postNumber": 59,
+          "slotTimeISO": "2027-02-10T10:15:00.000Z"
+        },
+        {
+          "n": 60,
+          "date": "2027-02-11",
+          "slot": 0,
+          "postNumber": 60,
+          "slotTimeISO": "2027-02-11T10:15:00.000Z"
         }
       ],
       "posts": [
@@ -7893,7 +8288,8 @@
                 "seconds": 3.3
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
           }
         },
         {
@@ -7967,7 +8363,8 @@
                 "seconds": 3.3
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "crayon-kids"
           }
         },
         {
@@ -8041,7 +8438,8 @@
                 "seconds": 3.3
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "pastel-dream"
           }
         },
         {
@@ -8115,7 +8513,8 @@
                 "seconds": 3.3
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
           }
         },
         {
@@ -8867,12 +9266,87 @@
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "crayon-kids"
           }
+        },
+        {
+          "n": 15,
+          "meta": {
+            "title": "친투와 숨은 친구 | MindNest Tales #15 #shorts",
+            "description": "친투와 숨은 친구\n오늘의 교훈: 차분한 눈에 보이는 비밀.\n\nMindNest Tales · 동화\nSubscribe @KoreanMindNestTales\n#동화 #어린이동화 #교훈 #동화책 #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "동화",
+              "shorts"
+            ],
+            "caption": "친투와 숨은 친구 🐆\n오늘의 교훈: 차분한 눈에 보이는 비밀.\n#동화 #어린이동화 #교훈 #동화책 #reels",
+            "language": "ko",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "ko",
+            "fable": 15,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "친투와",
+              "숨은 친구"
+            ],
+            "moralLabel": "오늘의 교훈",
+            "moral": [
+              "차분한 눈에",
+              "보이는 비밀."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "친투와 숨은 친구",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "친투는 빠른 눈으로 숲속의 누구든 순식간에 찾아낼 수 있다고 큰소리쳤어요!",
+                "seconds": 3.2
+              },
+              {
+                "kind": "story",
+                "narration": "친투는 덤불과 바위 사이를 전속력으로 달렸지만, 바로 곁에서 장난스러운 웃음소리가 들려왔습니다.",
+                "seconds": 4.1
+              },
+              {
+                "kind": "story",
+                "narration": "그런데 그때 놀라운 일이 벌어졌어요. 마른 나뭇가지가 눈을 깜빡이더니 순식간에 선명한 초록색으로 변한 거예요!",
+                "seconds": 4.7
+              },
+              {
+                "kind": "story",
+                "narration": "카멜레온 랑구는 미소 지으며, 서두르기보다 마음을 가라앉혀야 숨겨진 진짜 마법을 볼 수 있다는 걸 친투에게 알려주었답니다.",
+                "seconds": 5.2
+              },
+              {
+                "kind": "moral",
+                "narration": "오늘의 교훈: 차분한 눈에 보이는 비밀.",
+                "seconds": 3.5
+              },
+              {
+                "kind": "goodbye",
+                "narration": "내일 새로운 이야기로 또 만나요!",
+                "seconds": 3.3
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
+          }
         }
       ]
     },
     "mindnest-fil": {
       "id": "mindnest-fil",
-      "startDate": "2026-11-18",
+      "startDate": "2026-12-14",
       "slots": [
         "18:15"
       ],
@@ -8880,423 +9354,423 @@
       "schedule": [
         {
           "n": 1,
-          "date": "2026-11-18",
-          "slot": 0,
-          "postNumber": 1,
-          "slotTimeISO": "2026-11-18T12:45:00.000Z"
-        },
-        {
-          "n": 2,
-          "date": "2026-11-19",
-          "slot": 0,
-          "postNumber": 2,
-          "slotTimeISO": "2026-11-19T12:45:00.000Z"
-        },
-        {
-          "n": 3,
-          "date": "2026-11-20",
-          "slot": 0,
-          "postNumber": 3,
-          "slotTimeISO": "2026-11-20T12:45:00.000Z"
-        },
-        {
-          "n": 4,
-          "date": "2026-11-21",
-          "slot": 0,
-          "postNumber": 4,
-          "slotTimeISO": "2026-11-21T12:45:00.000Z"
-        },
-        {
-          "n": 5,
-          "date": "2026-11-22",
-          "slot": 0,
-          "postNumber": 5,
-          "slotTimeISO": "2026-11-22T12:45:00.000Z"
-        },
-        {
-          "n": 6,
-          "date": "2026-11-23",
-          "slot": 0,
-          "postNumber": 6,
-          "slotTimeISO": "2026-11-23T12:45:00.000Z"
-        },
-        {
-          "n": 7,
-          "date": "2026-11-24",
-          "slot": 0,
-          "postNumber": 7,
-          "slotTimeISO": "2026-11-24T12:45:00.000Z"
-        },
-        {
-          "n": 8,
-          "date": "2026-11-25",
-          "slot": 0,
-          "postNumber": 8,
-          "slotTimeISO": "2026-11-25T12:45:00.000Z"
-        },
-        {
-          "n": 9,
-          "date": "2026-11-26",
-          "slot": 0,
-          "postNumber": 9,
-          "slotTimeISO": "2026-11-26T12:45:00.000Z"
-        },
-        {
-          "n": 10,
-          "date": "2026-11-27",
-          "slot": 0,
-          "postNumber": 10,
-          "slotTimeISO": "2026-11-27T12:45:00.000Z"
-        },
-        {
-          "n": 11,
-          "date": "2026-11-28",
-          "slot": 0,
-          "postNumber": 11,
-          "slotTimeISO": "2026-11-28T12:45:00.000Z"
-        },
-        {
-          "n": 12,
-          "date": "2026-11-29",
-          "slot": 0,
-          "postNumber": 12,
-          "slotTimeISO": "2026-11-29T12:45:00.000Z"
-        },
-        {
-          "n": 13,
-          "date": "2026-11-30",
-          "slot": 0,
-          "postNumber": 13,
-          "slotTimeISO": "2026-11-30T12:45:00.000Z"
-        },
-        {
-          "n": 14,
-          "date": "2026-12-01",
-          "slot": 0,
-          "postNumber": 14,
-          "slotTimeISO": "2026-12-01T12:45:00.000Z"
-        },
-        {
-          "n": 15,
-          "date": "2026-12-02",
-          "slot": 0,
-          "postNumber": 15,
-          "slotTimeISO": "2026-12-02T12:45:00.000Z"
-        },
-        {
-          "n": 16,
-          "date": "2026-12-03",
-          "slot": 0,
-          "postNumber": 16,
-          "slotTimeISO": "2026-12-03T12:45:00.000Z"
-        },
-        {
-          "n": 17,
-          "date": "2026-12-04",
-          "slot": 0,
-          "postNumber": 17,
-          "slotTimeISO": "2026-12-04T12:45:00.000Z"
-        },
-        {
-          "n": 18,
-          "date": "2026-12-05",
-          "slot": 0,
-          "postNumber": 18,
-          "slotTimeISO": "2026-12-05T12:45:00.000Z"
-        },
-        {
-          "n": 19,
-          "date": "2026-12-06",
-          "slot": 0,
-          "postNumber": 19,
-          "slotTimeISO": "2026-12-06T12:45:00.000Z"
-        },
-        {
-          "n": 20,
-          "date": "2026-12-07",
-          "slot": 0,
-          "postNumber": 20,
-          "slotTimeISO": "2026-12-07T12:45:00.000Z"
-        },
-        {
-          "n": 21,
-          "date": "2026-12-08",
-          "slot": 0,
-          "postNumber": 21,
-          "slotTimeISO": "2026-12-08T12:45:00.000Z"
-        },
-        {
-          "n": 22,
-          "date": "2026-12-09",
-          "slot": 0,
-          "postNumber": 22,
-          "slotTimeISO": "2026-12-09T12:45:00.000Z"
-        },
-        {
-          "n": 23,
-          "date": "2026-12-10",
-          "slot": 0,
-          "postNumber": 23,
-          "slotTimeISO": "2026-12-10T12:45:00.000Z"
-        },
-        {
-          "n": 24,
-          "date": "2026-12-11",
-          "slot": 0,
-          "postNumber": 24,
-          "slotTimeISO": "2026-12-11T12:45:00.000Z"
-        },
-        {
-          "n": 25,
-          "date": "2026-12-12",
-          "slot": 0,
-          "postNumber": 25,
-          "slotTimeISO": "2026-12-12T12:45:00.000Z"
-        },
-        {
-          "n": 26,
-          "date": "2026-12-13",
-          "slot": 0,
-          "postNumber": 26,
-          "slotTimeISO": "2026-12-13T12:45:00.000Z"
-        },
-        {
-          "n": 27,
           "date": "2026-12-14",
           "slot": 0,
-          "postNumber": 27,
+          "postNumber": 1,
           "slotTimeISO": "2026-12-14T12:45:00.000Z"
         },
         {
-          "n": 28,
+          "n": 2,
           "date": "2026-12-15",
           "slot": 0,
-          "postNumber": 28,
+          "postNumber": 2,
           "slotTimeISO": "2026-12-15T12:45:00.000Z"
         },
         {
-          "n": 29,
+          "n": 3,
           "date": "2026-12-16",
           "slot": 0,
-          "postNumber": 29,
+          "postNumber": 3,
           "slotTimeISO": "2026-12-16T12:45:00.000Z"
         },
         {
-          "n": 30,
+          "n": 4,
           "date": "2026-12-17",
           "slot": 0,
-          "postNumber": 30,
+          "postNumber": 4,
           "slotTimeISO": "2026-12-17T12:45:00.000Z"
         },
         {
-          "n": 31,
+          "n": 5,
           "date": "2026-12-18",
           "slot": 0,
-          "postNumber": 31,
+          "postNumber": 5,
           "slotTimeISO": "2026-12-18T12:45:00.000Z"
         },
         {
-          "n": 32,
+          "n": 6,
           "date": "2026-12-19",
           "slot": 0,
-          "postNumber": 32,
+          "postNumber": 6,
           "slotTimeISO": "2026-12-19T12:45:00.000Z"
         },
         {
-          "n": 33,
+          "n": 7,
           "date": "2026-12-20",
           "slot": 0,
-          "postNumber": 33,
+          "postNumber": 7,
           "slotTimeISO": "2026-12-20T12:45:00.000Z"
         },
         {
-          "n": 34,
+          "n": 8,
           "date": "2026-12-21",
           "slot": 0,
-          "postNumber": 34,
+          "postNumber": 8,
           "slotTimeISO": "2026-12-21T12:45:00.000Z"
         },
         {
-          "n": 35,
+          "n": 9,
           "date": "2026-12-22",
           "slot": 0,
-          "postNumber": 35,
+          "postNumber": 9,
           "slotTimeISO": "2026-12-22T12:45:00.000Z"
         },
         {
-          "n": 36,
+          "n": 10,
           "date": "2026-12-23",
           "slot": 0,
-          "postNumber": 36,
+          "postNumber": 10,
           "slotTimeISO": "2026-12-23T12:45:00.000Z"
         },
         {
-          "n": 37,
+          "n": 11,
           "date": "2026-12-24",
           "slot": 0,
-          "postNumber": 37,
+          "postNumber": 11,
           "slotTimeISO": "2026-12-24T12:45:00.000Z"
         },
         {
-          "n": 38,
+          "n": 12,
           "date": "2026-12-25",
           "slot": 0,
-          "postNumber": 38,
+          "postNumber": 12,
           "slotTimeISO": "2026-12-25T12:45:00.000Z"
         },
         {
-          "n": 39,
+          "n": 13,
           "date": "2026-12-26",
           "slot": 0,
-          "postNumber": 39,
+          "postNumber": 13,
           "slotTimeISO": "2026-12-26T12:45:00.000Z"
         },
         {
-          "n": 40,
+          "n": 14,
           "date": "2026-12-27",
           "slot": 0,
-          "postNumber": 40,
+          "postNumber": 14,
           "slotTimeISO": "2026-12-27T12:45:00.000Z"
         },
         {
-          "n": 41,
+          "n": 15,
           "date": "2026-12-28",
           "slot": 0,
-          "postNumber": 41,
+          "postNumber": 15,
           "slotTimeISO": "2026-12-28T12:45:00.000Z"
         },
         {
-          "n": 42,
+          "n": 16,
           "date": "2026-12-29",
           "slot": 0,
-          "postNumber": 42,
+          "postNumber": 16,
           "slotTimeISO": "2026-12-29T12:45:00.000Z"
         },
         {
-          "n": 43,
+          "n": 17,
           "date": "2026-12-30",
           "slot": 0,
-          "postNumber": 43,
+          "postNumber": 17,
           "slotTimeISO": "2026-12-30T12:45:00.000Z"
         },
         {
-          "n": 44,
+          "n": 18,
           "date": "2026-12-31",
           "slot": 0,
-          "postNumber": 44,
+          "postNumber": 18,
           "slotTimeISO": "2026-12-31T12:45:00.000Z"
         },
         {
-          "n": 45,
+          "n": 19,
           "date": "2027-01-01",
           "slot": 0,
-          "postNumber": 45,
+          "postNumber": 19,
           "slotTimeISO": "2027-01-01T12:45:00.000Z"
         },
         {
-          "n": 46,
+          "n": 20,
           "date": "2027-01-02",
           "slot": 0,
-          "postNumber": 46,
+          "postNumber": 20,
           "slotTimeISO": "2027-01-02T12:45:00.000Z"
         },
         {
-          "n": 47,
+          "n": 21,
           "date": "2027-01-03",
           "slot": 0,
-          "postNumber": 47,
+          "postNumber": 21,
           "slotTimeISO": "2027-01-03T12:45:00.000Z"
         },
         {
-          "n": 48,
+          "n": 22,
           "date": "2027-01-04",
           "slot": 0,
-          "postNumber": 48,
+          "postNumber": 22,
           "slotTimeISO": "2027-01-04T12:45:00.000Z"
         },
         {
-          "n": 49,
+          "n": 23,
           "date": "2027-01-05",
           "slot": 0,
-          "postNumber": 49,
+          "postNumber": 23,
           "slotTimeISO": "2027-01-05T12:45:00.000Z"
         },
         {
-          "n": 50,
+          "n": 24,
           "date": "2027-01-06",
           "slot": 0,
-          "postNumber": 50,
+          "postNumber": 24,
           "slotTimeISO": "2027-01-06T12:45:00.000Z"
         },
         {
-          "n": 51,
+          "n": 25,
           "date": "2027-01-07",
           "slot": 0,
-          "postNumber": 51,
+          "postNumber": 25,
           "slotTimeISO": "2027-01-07T12:45:00.000Z"
         },
         {
-          "n": 52,
+          "n": 26,
           "date": "2027-01-08",
           "slot": 0,
-          "postNumber": 52,
+          "postNumber": 26,
           "slotTimeISO": "2027-01-08T12:45:00.000Z"
         },
         {
-          "n": 53,
+          "n": 27,
           "date": "2027-01-09",
           "slot": 0,
-          "postNumber": 53,
+          "postNumber": 27,
           "slotTimeISO": "2027-01-09T12:45:00.000Z"
         },
         {
-          "n": 54,
+          "n": 28,
           "date": "2027-01-10",
           "slot": 0,
-          "postNumber": 54,
+          "postNumber": 28,
           "slotTimeISO": "2027-01-10T12:45:00.000Z"
         },
         {
-          "n": 55,
+          "n": 29,
           "date": "2027-01-11",
           "slot": 0,
-          "postNumber": 55,
+          "postNumber": 29,
           "slotTimeISO": "2027-01-11T12:45:00.000Z"
         },
         {
-          "n": 56,
+          "n": 30,
           "date": "2027-01-12",
           "slot": 0,
-          "postNumber": 56,
+          "postNumber": 30,
           "slotTimeISO": "2027-01-12T12:45:00.000Z"
         },
         {
-          "n": 57,
+          "n": 31,
           "date": "2027-01-13",
           "slot": 0,
-          "postNumber": 57,
+          "postNumber": 31,
           "slotTimeISO": "2027-01-13T12:45:00.000Z"
         },
         {
-          "n": 58,
+          "n": 32,
           "date": "2027-01-14",
           "slot": 0,
-          "postNumber": 58,
+          "postNumber": 32,
           "slotTimeISO": "2027-01-14T12:45:00.000Z"
         },
         {
-          "n": 59,
+          "n": 33,
           "date": "2027-01-15",
           "slot": 0,
-          "postNumber": 59,
+          "postNumber": 33,
           "slotTimeISO": "2027-01-15T12:45:00.000Z"
         },
         {
-          "n": 60,
+          "n": 34,
           "date": "2027-01-16",
           "slot": 0,
-          "postNumber": 60,
+          "postNumber": 34,
           "slotTimeISO": "2027-01-16T12:45:00.000Z"
+        },
+        {
+          "n": 35,
+          "date": "2027-01-17",
+          "slot": 0,
+          "postNumber": 35,
+          "slotTimeISO": "2027-01-17T12:45:00.000Z"
+        },
+        {
+          "n": 36,
+          "date": "2027-01-18",
+          "slot": 0,
+          "postNumber": 36,
+          "slotTimeISO": "2027-01-18T12:45:00.000Z"
+        },
+        {
+          "n": 37,
+          "date": "2027-01-19",
+          "slot": 0,
+          "postNumber": 37,
+          "slotTimeISO": "2027-01-19T12:45:00.000Z"
+        },
+        {
+          "n": 38,
+          "date": "2027-01-20",
+          "slot": 0,
+          "postNumber": 38,
+          "slotTimeISO": "2027-01-20T12:45:00.000Z"
+        },
+        {
+          "n": 39,
+          "date": "2027-01-21",
+          "slot": 0,
+          "postNumber": 39,
+          "slotTimeISO": "2027-01-21T12:45:00.000Z"
+        },
+        {
+          "n": 40,
+          "date": "2027-01-22",
+          "slot": 0,
+          "postNumber": 40,
+          "slotTimeISO": "2027-01-22T12:45:00.000Z"
+        },
+        {
+          "n": 41,
+          "date": "2027-01-23",
+          "slot": 0,
+          "postNumber": 41,
+          "slotTimeISO": "2027-01-23T12:45:00.000Z"
+        },
+        {
+          "n": 42,
+          "date": "2027-01-24",
+          "slot": 0,
+          "postNumber": 42,
+          "slotTimeISO": "2027-01-24T12:45:00.000Z"
+        },
+        {
+          "n": 43,
+          "date": "2027-01-25",
+          "slot": 0,
+          "postNumber": 43,
+          "slotTimeISO": "2027-01-25T12:45:00.000Z"
+        },
+        {
+          "n": 44,
+          "date": "2027-01-26",
+          "slot": 0,
+          "postNumber": 44,
+          "slotTimeISO": "2027-01-26T12:45:00.000Z"
+        },
+        {
+          "n": 45,
+          "date": "2027-01-27",
+          "slot": 0,
+          "postNumber": 45,
+          "slotTimeISO": "2027-01-27T12:45:00.000Z"
+        },
+        {
+          "n": 46,
+          "date": "2027-01-28",
+          "slot": 0,
+          "postNumber": 46,
+          "slotTimeISO": "2027-01-28T12:45:00.000Z"
+        },
+        {
+          "n": 47,
+          "date": "2027-01-29",
+          "slot": 0,
+          "postNumber": 47,
+          "slotTimeISO": "2027-01-29T12:45:00.000Z"
+        },
+        {
+          "n": 48,
+          "date": "2027-01-30",
+          "slot": 0,
+          "postNumber": 48,
+          "slotTimeISO": "2027-01-30T12:45:00.000Z"
+        },
+        {
+          "n": 49,
+          "date": "2027-01-31",
+          "slot": 0,
+          "postNumber": 49,
+          "slotTimeISO": "2027-01-31T12:45:00.000Z"
+        },
+        {
+          "n": 50,
+          "date": "2027-02-01",
+          "slot": 0,
+          "postNumber": 50,
+          "slotTimeISO": "2027-02-01T12:45:00.000Z"
+        },
+        {
+          "n": 51,
+          "date": "2027-02-02",
+          "slot": 0,
+          "postNumber": 51,
+          "slotTimeISO": "2027-02-02T12:45:00.000Z"
+        },
+        {
+          "n": 52,
+          "date": "2027-02-03",
+          "slot": 0,
+          "postNumber": 52,
+          "slotTimeISO": "2027-02-03T12:45:00.000Z"
+        },
+        {
+          "n": 53,
+          "date": "2027-02-04",
+          "slot": 0,
+          "postNumber": 53,
+          "slotTimeISO": "2027-02-04T12:45:00.000Z"
+        },
+        {
+          "n": 54,
+          "date": "2027-02-05",
+          "slot": 0,
+          "postNumber": 54,
+          "slotTimeISO": "2027-02-05T12:45:00.000Z"
+        },
+        {
+          "n": 55,
+          "date": "2027-02-06",
+          "slot": 0,
+          "postNumber": 55,
+          "slotTimeISO": "2027-02-06T12:45:00.000Z"
+        },
+        {
+          "n": 56,
+          "date": "2027-02-07",
+          "slot": 0,
+          "postNumber": 56,
+          "slotTimeISO": "2027-02-07T12:45:00.000Z"
+        },
+        {
+          "n": 57,
+          "date": "2027-02-08",
+          "slot": 0,
+          "postNumber": 57,
+          "slotTimeISO": "2027-02-08T12:45:00.000Z"
+        },
+        {
+          "n": 58,
+          "date": "2027-02-09",
+          "slot": 0,
+          "postNumber": 58,
+          "slotTimeISO": "2027-02-09T12:45:00.000Z"
+        },
+        {
+          "n": 59,
+          "date": "2027-02-10",
+          "slot": 0,
+          "postNumber": 59,
+          "slotTimeISO": "2027-02-10T12:45:00.000Z"
+        },
+        {
+          "n": 60,
+          "date": "2027-02-11",
+          "slot": 0,
+          "postNumber": 60,
+          "slotTimeISO": "2027-02-11T12:45:00.000Z"
         }
       ],
       "posts": [
@@ -9371,7 +9845,8 @@
                 "seconds": 3.9000000000000004
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
           }
         },
         {
@@ -9445,7 +9920,8 @@
                 "seconds": 3.9000000000000004
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "crayon-kids"
           }
         },
         {
@@ -9519,7 +9995,8 @@
                 "seconds": 3.9000000000000004
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "pastel-dream"
           }
         },
         {
@@ -9593,7 +10070,8 @@
                 "seconds": 3.9000000000000004
               }
             ],
-            "music": "mindnest-v2/audio/music-box-loop.mp3"
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
           }
         },
         {
@@ -10344,6 +10822,81 @@
             ],
             "music": "mindnest-v2/audio/music-box-loop.mp3",
             "style": "crayon-kids"
+          }
+        },
+        {
+          "n": 15,
+          "meta": {
+            "title": "Si Chintu at Lihim na Kasama | MindNest Tales #15 #shorts",
+            "description": "Si Chintu at Lihim na Kasama\nARAL: Sa katahimikan, makikita lahat.\n\nMindNest Tales · Kwentong Pambata\nSubscribe @FilipinoMindNestTales\n#kwentongpambata #pabula #kwento #aralingbuhay #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "kwentong pambata",
+              "shorts"
+            ],
+            "caption": "Si Chintu at Lihim na Kasama 🐆\nARAL: Sa katahimikan, makikita lahat.\n#kwentongpambata #pabula #kwento #aralingbuhay #reels",
+            "language": "fil",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "fil",
+            "fable": 15,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Si Chintu at",
+              "Lihim na Kasama"
+            ],
+            "moralLabel": "ARAL",
+            "moral": [
+              "Sa katahimikan,",
+              "makikita lahat."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Si Chintu at Lihim na Kasama",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Ipinagmalaki ni Chintu na kayang makita ng matalas niyang mga mata ang sinuman sa gubat!",
+                "seconds": 6.8
+              },
+              {
+                "kind": "story",
+                "narration": "Buong bilis siyang tumakbo sa mga damuhan at bato, ngunit may munting tawa na maririnig sa mismong tabi niya.",
+                "seconds": 8.4
+              },
+              {
+                "kind": "story",
+                "narration": "Ngunit biglang may kakaibang nangyari—isang tuyong sanga ang kumurap at biglang naging matingkad na berde!",
+                "seconds": 8.2
+              },
+              {
+                "kind": "story",
+                "narration": "Ngumiti ang hunyango na si Rangoo, at natutunan ni Chintu na ang pagmamadali ay nakabubulag, ngunit sa pananahimik natutuklasan ang hiwaga.",
+                "seconds": 10.7
+              },
+              {
+                "kind": "moral",
+                "narration": "Ang aral ngayon: Sa katahimikan, makikita lahat.",
+                "seconds": 4.7
+              },
+              {
+                "kind": "goodbye",
+                "narration": "Kita-kits bukas sa isang bagong kuwento!",
+                "seconds": 3.9000000000000004
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3",
+            "style": "watercolor-storybook"
           }
         }
       ]
@@ -11804,6 +12357,80 @@
                 "kind": "moral",
                 "narration": "Today's moral: Look closer, fear disappears",
                 "seconds": 4.3
+              },
+              {
+                "kind": "goodbye",
+                "narration": "See you tomorrow with a brand-new story!",
+                "seconds": 3.9000000000000004
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3"
+          }
+        },
+        {
+          "n": 15,
+          "meta": {
+            "title": "Chintu and The Hidden Pal | MindNest Tales #15 #shorts",
+            "description": "Chintu and The Hidden Pal\nMORAL: Still eyes see hidden wonders.\n\nMindNest Tales · Bedtime Stories\nSubscribe @EnglishMindNestTales\n#bedtimestories #kidsstories #moralstories #fables #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "bedtime stories",
+              "shorts"
+            ],
+            "caption": "Chintu and The Hidden Pal 🐆\nMORAL: Still eyes see hidden wonders.\n#bedtimestories #kidsstories #moralstories #fables #reels",
+            "language": "en",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "en",
+            "fable": 15,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu and",
+              "The Hidden Pal"
+            ],
+            "moralLabel": "MORAL",
+            "moral": [
+              "Still eyes see",
+              "hidden wonders."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu and The Hidden Pal",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Chintu boasted to the jungle that his sharp cheetah eyes could spot anyone in a heartbeat!",
+                "seconds": 6.9
+              },
+              {
+                "kind": "story",
+                "narration": "He dashed across bushes and rocks at lightning speed, yet a tiny giggle echoed right beside him.",
+                "seconds": 7.4
+              },
+              {
+                "kind": "story",
+                "narration": "But then, something strange happened—a dry brown branch blinked twice and turned dazzling green before his nose!",
+                "seconds": 8.6
+              },
+              {
+                "kind": "story",
+                "narration": "Rangoo the chameleon smiled, showing Chintu that rushing blinds us, while calm eyes reveal every hidden wonder.",
+                "seconds": 8.5
+              },
+              {
+                "kind": "moral",
+                "narration": "Today's moral: Still eyes see hidden wonders.",
+                "seconds": 4.5
               },
               {
                 "kind": "goodbye",
@@ -13281,6 +13908,80 @@
             ],
             "music": "mindnest-v2/audio/music-box-loop.mp3"
           }
+        },
+        {
+          "n": 15,
+          "meta": {
+            "title": "Chintu e o Amigo Oculto | MindNest Tales #15 #shorts",
+            "description": "Chintu e o Amigo Oculto\nMORAL: Olhos calmos veem maravilhas.\n\nMindNest Tales · Historinhas\nSubscribe @PortugueseMindNestTales\n#historinhas #historiasinfantis #fabulas #historiaparadormir #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "historinhas",
+              "shorts"
+            ],
+            "caption": "Chintu e o Amigo Oculto 🐆\nMORAL: Olhos calmos veem maravilhas.\n#historinhas #historiasinfantis #fabulas #historiaparadormir #reels",
+            "language": "pt",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "pt",
+            "fable": 15,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu e o",
+              "Amigo Oculto"
+            ],
+            "moralLabel": "MORAL",
+            "moral": [
+              "Olhos calmos",
+              "veem maravilhas."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu e o Amigo Oculto",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Chintu se gabou de que seus olhos rápidos de guepardo podiam encontrar qualquer um na floresta em segundos!",
+                "seconds": 8.2
+              },
+              {
+                "kind": "story",
+                "narration": "Ele correu velozmente por arbustos e pedras, mas uma risadinha sapeca continuava ecoando bem ao seu lado.",
+                "seconds": 8.1
+              },
+              {
+                "kind": "story",
+                "narration": "De repente, algo incrível aconteceu: um galho seco piscou duas vezes e virou um verde brilhante diante de seu focinho!",
+                "seconds": 9.1
+              },
+              {
+                "kind": "story",
+                "narration": "O camaleão Rangoo sorriu, ensinando a Chintu que a pressa cega os olhos, enquanto a calma revela todas as maravilhas escondidas.",
+                "seconds": 9.8
+              },
+              {
+                "kind": "moral",
+                "narration": "A moral de hoje: Olhos calmos veem maravilhas.",
+                "seconds": 4.5
+              },
+              {
+                "kind": "goodbye",
+                "narration": "Até amanhã com uma nova história!",
+                "seconds": 3.3
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3"
+          }
         }
       ]
     },
@@ -14749,12 +15450,86 @@
             ],
             "music": "mindnest-v2/audio/music-box-loop.mp3"
           }
+        },
+        {
+          "n": 15,
+          "meta": {
+            "title": "Chintu et L'Ami Caché | MindNest Tales #15 #shorts",
+            "description": "Chintu et L'Ami Caché\nLA MORALE: L'œil apaisé voit l'invisible.\n\nMindNest Tales · Histoires\nSubscribe @FrenchMindNestTales\n#histoirepourenfants #contes #fables #histoiredusoir #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "histoires",
+              "shorts"
+            ],
+            "caption": "Chintu et L'Ami Caché 🐆\nLA MORALE: L'œil apaisé voit l'invisible.\n#histoirepourenfants #contes #fables #histoiredusoir #reels",
+            "language": "fr",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "fr",
+            "fable": 15,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu et",
+              "L'Ami Caché"
+            ],
+            "moralLabel": "LA MORALE",
+            "moral": [
+              "L'œil apaisé",
+              "voit l'invisible."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu et L'Ami Caché",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Chintu se vantait que ses yeux vifs de guépard pouvaient repérer n'importe qui dans la jungle en un éclair!",
+                "seconds": 8.2
+              },
+              {
+                "kind": "story",
+                "narration": "Il s'élança à toute allure à travers les buissons et les rochers, mais un petit rire malicieux résonnait tout près de lui.",
+                "seconds": 9.4
+              },
+              {
+                "kind": "story",
+                "narration": "Mais soudain, une chose étrange arriva: une branche sèche cligna des yeux et devint d'un vert éclatant sous son museau!",
+                "seconds": 9.2
+              },
+              {
+                "kind": "story",
+                "narration": "Rangoo le caméléon sourit, montrant à Chintu que la précipitation nous aveugle, alors que le calme révèle les merveilles cachées.",
+                "seconds": 9.9
+              },
+              {
+                "kind": "moral",
+                "narration": "La morale du jour : L'œil apaisé voit l'invisible.",
+                "seconds": 4.8
+              },
+              {
+                "kind": "goodbye",
+                "narration": "À demain pour une nouvelle histoire !",
+                "seconds": 3.5999999999999996
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3"
+          }
         }
       ]
     },
     "mindnest-vi": {
       "id": "mindnest-vi",
-      "startDate": "2026-11-18",
+      "startDate": "2026-12-14",
       "slots": [
         "17:05"
       ],
@@ -14762,423 +15537,423 @@
       "schedule": [
         {
           "n": 1,
-          "date": "2026-11-18",
-          "slot": 0,
-          "postNumber": 1,
-          "slotTimeISO": "2026-11-18T11:35:00.000Z"
-        },
-        {
-          "n": 2,
-          "date": "2026-11-19",
-          "slot": 0,
-          "postNumber": 2,
-          "slotTimeISO": "2026-11-19T11:35:00.000Z"
-        },
-        {
-          "n": 3,
-          "date": "2026-11-20",
-          "slot": 0,
-          "postNumber": 3,
-          "slotTimeISO": "2026-11-20T11:35:00.000Z"
-        },
-        {
-          "n": 4,
-          "date": "2026-11-21",
-          "slot": 0,
-          "postNumber": 4,
-          "slotTimeISO": "2026-11-21T11:35:00.000Z"
-        },
-        {
-          "n": 5,
-          "date": "2026-11-22",
-          "slot": 0,
-          "postNumber": 5,
-          "slotTimeISO": "2026-11-22T11:35:00.000Z"
-        },
-        {
-          "n": 6,
-          "date": "2026-11-23",
-          "slot": 0,
-          "postNumber": 6,
-          "slotTimeISO": "2026-11-23T11:35:00.000Z"
-        },
-        {
-          "n": 7,
-          "date": "2026-11-24",
-          "slot": 0,
-          "postNumber": 7,
-          "slotTimeISO": "2026-11-24T11:35:00.000Z"
-        },
-        {
-          "n": 8,
-          "date": "2026-11-25",
-          "slot": 0,
-          "postNumber": 8,
-          "slotTimeISO": "2026-11-25T11:35:00.000Z"
-        },
-        {
-          "n": 9,
-          "date": "2026-11-26",
-          "slot": 0,
-          "postNumber": 9,
-          "slotTimeISO": "2026-11-26T11:35:00.000Z"
-        },
-        {
-          "n": 10,
-          "date": "2026-11-27",
-          "slot": 0,
-          "postNumber": 10,
-          "slotTimeISO": "2026-11-27T11:35:00.000Z"
-        },
-        {
-          "n": 11,
-          "date": "2026-11-28",
-          "slot": 0,
-          "postNumber": 11,
-          "slotTimeISO": "2026-11-28T11:35:00.000Z"
-        },
-        {
-          "n": 12,
-          "date": "2026-11-29",
-          "slot": 0,
-          "postNumber": 12,
-          "slotTimeISO": "2026-11-29T11:35:00.000Z"
-        },
-        {
-          "n": 13,
-          "date": "2026-11-30",
-          "slot": 0,
-          "postNumber": 13,
-          "slotTimeISO": "2026-11-30T11:35:00.000Z"
-        },
-        {
-          "n": 14,
-          "date": "2026-12-01",
-          "slot": 0,
-          "postNumber": 14,
-          "slotTimeISO": "2026-12-01T11:35:00.000Z"
-        },
-        {
-          "n": 15,
-          "date": "2026-12-02",
-          "slot": 0,
-          "postNumber": 15,
-          "slotTimeISO": "2026-12-02T11:35:00.000Z"
-        },
-        {
-          "n": 16,
-          "date": "2026-12-03",
-          "slot": 0,
-          "postNumber": 16,
-          "slotTimeISO": "2026-12-03T11:35:00.000Z"
-        },
-        {
-          "n": 17,
-          "date": "2026-12-04",
-          "slot": 0,
-          "postNumber": 17,
-          "slotTimeISO": "2026-12-04T11:35:00.000Z"
-        },
-        {
-          "n": 18,
-          "date": "2026-12-05",
-          "slot": 0,
-          "postNumber": 18,
-          "slotTimeISO": "2026-12-05T11:35:00.000Z"
-        },
-        {
-          "n": 19,
-          "date": "2026-12-06",
-          "slot": 0,
-          "postNumber": 19,
-          "slotTimeISO": "2026-12-06T11:35:00.000Z"
-        },
-        {
-          "n": 20,
-          "date": "2026-12-07",
-          "slot": 0,
-          "postNumber": 20,
-          "slotTimeISO": "2026-12-07T11:35:00.000Z"
-        },
-        {
-          "n": 21,
-          "date": "2026-12-08",
-          "slot": 0,
-          "postNumber": 21,
-          "slotTimeISO": "2026-12-08T11:35:00.000Z"
-        },
-        {
-          "n": 22,
-          "date": "2026-12-09",
-          "slot": 0,
-          "postNumber": 22,
-          "slotTimeISO": "2026-12-09T11:35:00.000Z"
-        },
-        {
-          "n": 23,
-          "date": "2026-12-10",
-          "slot": 0,
-          "postNumber": 23,
-          "slotTimeISO": "2026-12-10T11:35:00.000Z"
-        },
-        {
-          "n": 24,
-          "date": "2026-12-11",
-          "slot": 0,
-          "postNumber": 24,
-          "slotTimeISO": "2026-12-11T11:35:00.000Z"
-        },
-        {
-          "n": 25,
-          "date": "2026-12-12",
-          "slot": 0,
-          "postNumber": 25,
-          "slotTimeISO": "2026-12-12T11:35:00.000Z"
-        },
-        {
-          "n": 26,
-          "date": "2026-12-13",
-          "slot": 0,
-          "postNumber": 26,
-          "slotTimeISO": "2026-12-13T11:35:00.000Z"
-        },
-        {
-          "n": 27,
           "date": "2026-12-14",
           "slot": 0,
-          "postNumber": 27,
+          "postNumber": 1,
           "slotTimeISO": "2026-12-14T11:35:00.000Z"
         },
         {
-          "n": 28,
+          "n": 2,
           "date": "2026-12-15",
           "slot": 0,
-          "postNumber": 28,
+          "postNumber": 2,
           "slotTimeISO": "2026-12-15T11:35:00.000Z"
         },
         {
-          "n": 29,
+          "n": 3,
           "date": "2026-12-16",
           "slot": 0,
-          "postNumber": 29,
+          "postNumber": 3,
           "slotTimeISO": "2026-12-16T11:35:00.000Z"
         },
         {
-          "n": 30,
+          "n": 4,
           "date": "2026-12-17",
           "slot": 0,
-          "postNumber": 30,
+          "postNumber": 4,
           "slotTimeISO": "2026-12-17T11:35:00.000Z"
         },
         {
-          "n": 31,
+          "n": 5,
           "date": "2026-12-18",
           "slot": 0,
-          "postNumber": 31,
+          "postNumber": 5,
           "slotTimeISO": "2026-12-18T11:35:00.000Z"
         },
         {
-          "n": 32,
+          "n": 6,
           "date": "2026-12-19",
           "slot": 0,
-          "postNumber": 32,
+          "postNumber": 6,
           "slotTimeISO": "2026-12-19T11:35:00.000Z"
         },
         {
-          "n": 33,
+          "n": 7,
           "date": "2026-12-20",
           "slot": 0,
-          "postNumber": 33,
+          "postNumber": 7,
           "slotTimeISO": "2026-12-20T11:35:00.000Z"
         },
         {
-          "n": 34,
+          "n": 8,
           "date": "2026-12-21",
           "slot": 0,
-          "postNumber": 34,
+          "postNumber": 8,
           "slotTimeISO": "2026-12-21T11:35:00.000Z"
         },
         {
-          "n": 35,
+          "n": 9,
           "date": "2026-12-22",
           "slot": 0,
-          "postNumber": 35,
+          "postNumber": 9,
           "slotTimeISO": "2026-12-22T11:35:00.000Z"
         },
         {
-          "n": 36,
+          "n": 10,
           "date": "2026-12-23",
           "slot": 0,
-          "postNumber": 36,
+          "postNumber": 10,
           "slotTimeISO": "2026-12-23T11:35:00.000Z"
         },
         {
-          "n": 37,
+          "n": 11,
           "date": "2026-12-24",
           "slot": 0,
-          "postNumber": 37,
+          "postNumber": 11,
           "slotTimeISO": "2026-12-24T11:35:00.000Z"
         },
         {
-          "n": 38,
+          "n": 12,
           "date": "2026-12-25",
           "slot": 0,
-          "postNumber": 38,
+          "postNumber": 12,
           "slotTimeISO": "2026-12-25T11:35:00.000Z"
         },
         {
-          "n": 39,
+          "n": 13,
           "date": "2026-12-26",
           "slot": 0,
-          "postNumber": 39,
+          "postNumber": 13,
           "slotTimeISO": "2026-12-26T11:35:00.000Z"
         },
         {
-          "n": 40,
+          "n": 14,
           "date": "2026-12-27",
           "slot": 0,
-          "postNumber": 40,
+          "postNumber": 14,
           "slotTimeISO": "2026-12-27T11:35:00.000Z"
         },
         {
-          "n": 41,
+          "n": 15,
           "date": "2026-12-28",
           "slot": 0,
-          "postNumber": 41,
+          "postNumber": 15,
           "slotTimeISO": "2026-12-28T11:35:00.000Z"
         },
         {
-          "n": 42,
+          "n": 16,
           "date": "2026-12-29",
           "slot": 0,
-          "postNumber": 42,
+          "postNumber": 16,
           "slotTimeISO": "2026-12-29T11:35:00.000Z"
         },
         {
-          "n": 43,
+          "n": 17,
           "date": "2026-12-30",
           "slot": 0,
-          "postNumber": 43,
+          "postNumber": 17,
           "slotTimeISO": "2026-12-30T11:35:00.000Z"
         },
         {
-          "n": 44,
+          "n": 18,
           "date": "2026-12-31",
           "slot": 0,
-          "postNumber": 44,
+          "postNumber": 18,
           "slotTimeISO": "2026-12-31T11:35:00.000Z"
         },
         {
-          "n": 45,
+          "n": 19,
           "date": "2027-01-01",
           "slot": 0,
-          "postNumber": 45,
+          "postNumber": 19,
           "slotTimeISO": "2027-01-01T11:35:00.000Z"
         },
         {
-          "n": 46,
+          "n": 20,
           "date": "2027-01-02",
           "slot": 0,
-          "postNumber": 46,
+          "postNumber": 20,
           "slotTimeISO": "2027-01-02T11:35:00.000Z"
         },
         {
-          "n": 47,
+          "n": 21,
           "date": "2027-01-03",
           "slot": 0,
-          "postNumber": 47,
+          "postNumber": 21,
           "slotTimeISO": "2027-01-03T11:35:00.000Z"
         },
         {
-          "n": 48,
+          "n": 22,
           "date": "2027-01-04",
           "slot": 0,
-          "postNumber": 48,
+          "postNumber": 22,
           "slotTimeISO": "2027-01-04T11:35:00.000Z"
         },
         {
-          "n": 49,
+          "n": 23,
           "date": "2027-01-05",
           "slot": 0,
-          "postNumber": 49,
+          "postNumber": 23,
           "slotTimeISO": "2027-01-05T11:35:00.000Z"
         },
         {
-          "n": 50,
+          "n": 24,
           "date": "2027-01-06",
           "slot": 0,
-          "postNumber": 50,
+          "postNumber": 24,
           "slotTimeISO": "2027-01-06T11:35:00.000Z"
         },
         {
-          "n": 51,
+          "n": 25,
           "date": "2027-01-07",
           "slot": 0,
-          "postNumber": 51,
+          "postNumber": 25,
           "slotTimeISO": "2027-01-07T11:35:00.000Z"
         },
         {
-          "n": 52,
+          "n": 26,
           "date": "2027-01-08",
           "slot": 0,
-          "postNumber": 52,
+          "postNumber": 26,
           "slotTimeISO": "2027-01-08T11:35:00.000Z"
         },
         {
-          "n": 53,
+          "n": 27,
           "date": "2027-01-09",
           "slot": 0,
-          "postNumber": 53,
+          "postNumber": 27,
           "slotTimeISO": "2027-01-09T11:35:00.000Z"
         },
         {
-          "n": 54,
+          "n": 28,
           "date": "2027-01-10",
           "slot": 0,
-          "postNumber": 54,
+          "postNumber": 28,
           "slotTimeISO": "2027-01-10T11:35:00.000Z"
         },
         {
-          "n": 55,
+          "n": 29,
           "date": "2027-01-11",
           "slot": 0,
-          "postNumber": 55,
+          "postNumber": 29,
           "slotTimeISO": "2027-01-11T11:35:00.000Z"
         },
         {
-          "n": 56,
+          "n": 30,
           "date": "2027-01-12",
           "slot": 0,
-          "postNumber": 56,
+          "postNumber": 30,
           "slotTimeISO": "2027-01-12T11:35:00.000Z"
         },
         {
-          "n": 57,
+          "n": 31,
           "date": "2027-01-13",
           "slot": 0,
-          "postNumber": 57,
+          "postNumber": 31,
           "slotTimeISO": "2027-01-13T11:35:00.000Z"
         },
         {
-          "n": 58,
+          "n": 32,
           "date": "2027-01-14",
           "slot": 0,
-          "postNumber": 58,
+          "postNumber": 32,
           "slotTimeISO": "2027-01-14T11:35:00.000Z"
         },
         {
-          "n": 59,
+          "n": 33,
           "date": "2027-01-15",
           "slot": 0,
-          "postNumber": 59,
+          "postNumber": 33,
           "slotTimeISO": "2027-01-15T11:35:00.000Z"
         },
         {
-          "n": 60,
+          "n": 34,
           "date": "2027-01-16",
           "slot": 0,
-          "postNumber": 60,
+          "postNumber": 34,
           "slotTimeISO": "2027-01-16T11:35:00.000Z"
+        },
+        {
+          "n": 35,
+          "date": "2027-01-17",
+          "slot": 0,
+          "postNumber": 35,
+          "slotTimeISO": "2027-01-17T11:35:00.000Z"
+        },
+        {
+          "n": 36,
+          "date": "2027-01-18",
+          "slot": 0,
+          "postNumber": 36,
+          "slotTimeISO": "2027-01-18T11:35:00.000Z"
+        },
+        {
+          "n": 37,
+          "date": "2027-01-19",
+          "slot": 0,
+          "postNumber": 37,
+          "slotTimeISO": "2027-01-19T11:35:00.000Z"
+        },
+        {
+          "n": 38,
+          "date": "2027-01-20",
+          "slot": 0,
+          "postNumber": 38,
+          "slotTimeISO": "2027-01-20T11:35:00.000Z"
+        },
+        {
+          "n": 39,
+          "date": "2027-01-21",
+          "slot": 0,
+          "postNumber": 39,
+          "slotTimeISO": "2027-01-21T11:35:00.000Z"
+        },
+        {
+          "n": 40,
+          "date": "2027-01-22",
+          "slot": 0,
+          "postNumber": 40,
+          "slotTimeISO": "2027-01-22T11:35:00.000Z"
+        },
+        {
+          "n": 41,
+          "date": "2027-01-23",
+          "slot": 0,
+          "postNumber": 41,
+          "slotTimeISO": "2027-01-23T11:35:00.000Z"
+        },
+        {
+          "n": 42,
+          "date": "2027-01-24",
+          "slot": 0,
+          "postNumber": 42,
+          "slotTimeISO": "2027-01-24T11:35:00.000Z"
+        },
+        {
+          "n": 43,
+          "date": "2027-01-25",
+          "slot": 0,
+          "postNumber": 43,
+          "slotTimeISO": "2027-01-25T11:35:00.000Z"
+        },
+        {
+          "n": 44,
+          "date": "2027-01-26",
+          "slot": 0,
+          "postNumber": 44,
+          "slotTimeISO": "2027-01-26T11:35:00.000Z"
+        },
+        {
+          "n": 45,
+          "date": "2027-01-27",
+          "slot": 0,
+          "postNumber": 45,
+          "slotTimeISO": "2027-01-27T11:35:00.000Z"
+        },
+        {
+          "n": 46,
+          "date": "2027-01-28",
+          "slot": 0,
+          "postNumber": 46,
+          "slotTimeISO": "2027-01-28T11:35:00.000Z"
+        },
+        {
+          "n": 47,
+          "date": "2027-01-29",
+          "slot": 0,
+          "postNumber": 47,
+          "slotTimeISO": "2027-01-29T11:35:00.000Z"
+        },
+        {
+          "n": 48,
+          "date": "2027-01-30",
+          "slot": 0,
+          "postNumber": 48,
+          "slotTimeISO": "2027-01-30T11:35:00.000Z"
+        },
+        {
+          "n": 49,
+          "date": "2027-01-31",
+          "slot": 0,
+          "postNumber": 49,
+          "slotTimeISO": "2027-01-31T11:35:00.000Z"
+        },
+        {
+          "n": 50,
+          "date": "2027-02-01",
+          "slot": 0,
+          "postNumber": 50,
+          "slotTimeISO": "2027-02-01T11:35:00.000Z"
+        },
+        {
+          "n": 51,
+          "date": "2027-02-02",
+          "slot": 0,
+          "postNumber": 51,
+          "slotTimeISO": "2027-02-02T11:35:00.000Z"
+        },
+        {
+          "n": 52,
+          "date": "2027-02-03",
+          "slot": 0,
+          "postNumber": 52,
+          "slotTimeISO": "2027-02-03T11:35:00.000Z"
+        },
+        {
+          "n": 53,
+          "date": "2027-02-04",
+          "slot": 0,
+          "postNumber": 53,
+          "slotTimeISO": "2027-02-04T11:35:00.000Z"
+        },
+        {
+          "n": 54,
+          "date": "2027-02-05",
+          "slot": 0,
+          "postNumber": 54,
+          "slotTimeISO": "2027-02-05T11:35:00.000Z"
+        },
+        {
+          "n": 55,
+          "date": "2027-02-06",
+          "slot": 0,
+          "postNumber": 55,
+          "slotTimeISO": "2027-02-06T11:35:00.000Z"
+        },
+        {
+          "n": 56,
+          "date": "2027-02-07",
+          "slot": 0,
+          "postNumber": 56,
+          "slotTimeISO": "2027-02-07T11:35:00.000Z"
+        },
+        {
+          "n": 57,
+          "date": "2027-02-08",
+          "slot": 0,
+          "postNumber": 57,
+          "slotTimeISO": "2027-02-08T11:35:00.000Z"
+        },
+        {
+          "n": 58,
+          "date": "2027-02-09",
+          "slot": 0,
+          "postNumber": 58,
+          "slotTimeISO": "2027-02-09T11:35:00.000Z"
+        },
+        {
+          "n": 59,
+          "date": "2027-02-10",
+          "slot": 0,
+          "postNumber": 59,
+          "slotTimeISO": "2027-02-10T11:35:00.000Z"
+        },
+        {
+          "n": 60,
+          "date": "2027-02-11",
+          "slot": 0,
+          "postNumber": 60,
+          "slotTimeISO": "2027-02-11T11:35:00.000Z"
         }
       ],
       "posts": [
@@ -16208,6 +16983,80 @@
                 "kind": "moral",
                 "narration": "Bài học hôm nay: Đừng vội sợ, hãy nhìn kĩ",
                 "seconds": 4.2
+              },
+              {
+                "kind": "goodbye",
+                "narration": "Hẹn gặp lại ngày mai với một câu chuyện mới nhé!",
+                "seconds": 4.5
+              }
+            ],
+            "music": "mindnest-v2/audio/music-box-loop.mp3"
+          }
+        },
+        {
+          "n": 15,
+          "meta": {
+            "title": "Chintu và Bạn Ẩn Mình | MindNest Tales #15 #shorts",
+            "description": "Chintu và Bạn Ẩn Mình\nBÀI HỌC: Tâm bình yên thấy điều lạ.\n\nMindNest Tales · Truyện thiếu nhi\nSubscribe @VietnameseMindNestTales\n#truyenthieunhi #truyenngungon #truyenkechobe #shorts",
+            "tags": [
+              "mindnest tales",
+              "chintu",
+              "kids story",
+              "moral story",
+              "animated story",
+              "fable",
+              "truyện thiếu nhi",
+              "shorts"
+            ],
+            "caption": "Chintu và Bạn Ẩn Mình 🐆\nBÀI HỌC: Tâm bình yên thấy điều lạ.\n#truyenthieunhi #truyenngungon #truyenkechobe #reels",
+            "language": "vi",
+            "categoryId": "1",
+            "madeForKids": false
+          },
+          "resolve": {
+            "lang": "vi",
+            "fable": 15,
+            "storyStyle": "storybook-classic",
+            "brand": "MINDNEST TALES",
+            "title": [
+              "Chintu và",
+              "Bạn Ẩn Mình"
+            ],
+            "moralLabel": "BÀI HỌC",
+            "moral": [
+              "Tâm bình yên",
+              "thấy điều lạ."
+            ],
+            "scenes": [
+              {
+                "kind": "title",
+                "narration": "Chintu và Bạn Ẩn Mình",
+                "seconds": 1.5
+              },
+              {
+                "kind": "story",
+                "narration": "Chintu tự hào khoe rằng đôi mắt tinh anh của cậu có thể tìm thấy bất kỳ ai trong rừng chỉ trong chớp mắt!",
+                "seconds": 8.1
+              },
+              {
+                "kind": "story",
+                "narration": "Cậu lao vút qua các bụi rậm và vách đá, nhưng một tiếng cười khúc khích vẫn vang lên ngay sát bên cạnh.",
+                "seconds": 7.9
+              },
+              {
+                "kind": "story",
+                "narration": "Nhưng rồi điều kỳ lạ xảy ra—một cành cây khô bỗng chớp mắt và biến thành màu xanh biếc rực rỡ ngay trước mặt cậu!",
+                "seconds": 8.7
+              },
+              {
+                "kind": "story",
+                "narration": "Chú tắc kè Rangoo mỉm cười, giúp Chintu hiểu rằng vội vàng sẽ khiến mắt ta mờ đi, chỉ khi tĩnh lặng mới thấy được điều kỳ diệu.",
+                "seconds": 9.8
+              },
+              {
+                "kind": "moral",
+                "narration": "Bài học hôm nay: Tâm bình yên thấy điều lạ.",
+                "seconds": 4.3
               },
               {
                 "kind": "goodbye",

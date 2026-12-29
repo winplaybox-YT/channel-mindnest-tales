@@ -51,7 +51,7 @@ export const CHANNELS: Record<MindNestChannelId, MindNestChannelConfig> = Object
       name: `MindNest Tales · ${LANGS[lang].name}`,
       composition: "MindNestEpisodeV2",
       storyStyle: "storybook-classic",
-      startDate: disabled ? "2099-01-01" : "2026-11-18",
+      startDate: disabled ? "2099-01-01" : "2026-12-14",
       slots: SLOTS[lang],
       narrated: true,
       fitScenesToVoice: true,
