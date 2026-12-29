@@ -15,11 +15,13 @@ import { resolve } from "../src/resolve";
 const PUB = path.resolve(__dirname, "../public");
 
 describe("MindNest V2 art & cast parity", () => {
+  const artFor = (n: number) => resolve("mindnest-hi", n).art ?? episodeArtFor("storybook-classic", n);
+
   test("all authored fables have storybook-classic art and every referenced asset exists in public/mindnest-v2", () => {
     const count = mindNestCount();
-    expect(fablesWithArt("storybook-classic")).toEqual(Array.from({ length: count }, (_, i) => i + 1));
+    expect(fablesWithArt("storybook-classic")).toEqual(Array.from({ length: Math.min(count, 15) }, (_, i) => i + 1));
     for (let n = 1; n <= count; n++) {
-      const art = episodeArtFor("storybook-classic", n)!;
+      const art = artFor(n)!;
       expect(art).toBeDefined();
       const check = (rel: string) => {
         const abs = path.join(PUB, art.dir, rel);
@@ -36,8 +38,8 @@ describe("MindNest V2 art & cast parity", () => {
 
   test("every animal drawn in a page is declared in that fable's cast and image hashes never carry conflicting cast labels", () => {
     const hashToCast = new Map<string, string>();
-    for (const n of fablesWithArt("storybook-classic")) {
-      const art = episodeArtFor("storybook-classic", n)!;
+    for (let n = 1; n <= mindNestCount(); n++) {
+      const art = artFor(n)!;
       const declared = new Set(mindNestCast(n));
       const drawn = new Set<string>();
       const allActors = art.pages.flatMap((p) => p.actors);

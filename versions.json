@@ -1,7 +1,7 @@
 {
   "$comment": "Pinned refs. CI checks the private ones out with WINPLAYBOX_PRIVATE_TOKEN; remotion-live (public Winplaybox/Remotion) renders the golden reference frames. Bump in a PR after the golden run passes.",
   "video-core": "349626eef56ac9e7111b86f14617e34e1f1a6bc0",
-  "style-storybook": "efc8f1a821f61011e15ecca41aea7367fb9b9351",
+  "style-storybook": "e6ad4516a66d155cc151c2d5c36c12f5a4650696",
   "video-actions": "17c7155922930bc35adce633e2d0c17663d7645a",
   "remotion-live": "333a10a04998a91b75b78945caf55abe7840d446"
 }

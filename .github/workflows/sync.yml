@@ -1,0 +1,108 @@
+name: Sync Remotion fables
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "15 */2 * * *"
+
+permissions:
+  contents: read
+  pull-requests: read
+  checks: read
+  statuses: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.MINDNEST_SYNC_TOKEN }}
+          path: channel
+      - id: pins
+        working-directory: channel
+        run: |
+          echo "core=$(node -p 'require("./versions.json")["video-core"]')" >> "$GITHUB_OUTPUT"
+          echo "style=$(node -p 'require("./versions.json")["style-storybook"]')" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: winplaybox-YT/video-core
+          ref: ${{ steps.pins.outputs.core }}
+          token: ${{ secrets.WINPLAYBOX_PRIVATE_TOKEN }}
+          path: video-core
+      - uses: actions/checkout@v4
+        with:
+          repository: winplaybox-YT/style-storybook
+          ref: ${{ steps.pins.outputs.style }}
+          token: ${{ secrets.WINPLAYBOX_PRIVATE_TOKEN }}
+          path: style-storybook
+      - uses: actions/checkout@v4
+        with:
+          repository: Winplaybox/Remotion
+          ref: main
+          path: Remotion
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: channel/package-lock.json
+      - name: Install FFmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Install sync dependencies
+        working-directory: channel
+        run: npm ci --no-audit --no-fund && npm run private
+      - id: sync
+        name: Sync authored fables and art
+        working-directory: channel
+        env:
+          START_MINDNEST_HI: "2026-12-14"
+          START_MINDNEST_ES: "2026-12-14"
+          START_MINDNEST_AR: "2026-12-14"
+          START_MINDNEST_DE: "2026-12-14"
+          START_MINDNEST_JA: "2026-12-14"
+          START_MINDNEST_KO: "2026-12-14"
+          START_MINDNEST_FIL: "2026-12-14"
+          START_MINDNEST_VI: "2026-12-14"
+        run: |
+          sha="$(git -C ../Remotion rev-parse HEAD)"
+          npx tsx scripts/sync-from-remotion.ts --ref "$sha" --remotion-dir ../Remotion
+          if [ -z "$(git status --porcelain --untracked-files=all)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.sync.outputs.changed == 'true'
+        name: Validate sync
+        working-directory: channel
+        run: npm ci --no-audit --no-fund && npm run private && npm run check && ./scripts/golden.sh
+      - if: steps.sync.outputs.changed == 'true'
+        id: pr
+        name: Push and open sync pull request
+        working-directory: channel
+        env:
+          GH_TOKEN: ${{ secrets.MINDNEST_SYNC_TOKEN }}
+          REMOTION_SHA: ${{ steps.sync.outputs.sha }}
+        run: |
+          branch="sync/remotion-${REMOTION_SHA:0:7}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add -A -- content/mindnest/fables.ts content/mindnest/cast.json public/mindnest-v2/storybook-classic tests/golden/remotion-parity.json versions.json
+          if [ -d content/mindnest/art ]; then git add -A -- content/mindnest/art; fi
+          git commit -m "sync: Remotion MindNest fables ${REMOTION_SHA:0:7}"
+          git push origin "$branch"
+          pr="$(gh pr create --base main --head "$branch" --title "Sync MindNest fables from Remotion ${REMOTION_SHA:0:7}" --body "Automated append-only sync from Remotion@${REMOTION_SHA}. Full checks and golden parity passed before opening this PR.")"
+          echo "url=$pr" >> "$GITHUB_OUTPUT"
+      - if: steps.sync.outputs.changed == 'true'
+        name: Wait for pull request checks
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_URL: ${{ steps.pr.outputs.url }}
+        run: gh pr checks "$PR_URL" --watch
+      - if: steps.sync.outputs.changed == 'true'
+        name: Merge checked pull request
+        env:
+          GH_TOKEN: ${{ secrets.MINDNEST_SYNC_TOKEN }}
+          PR_URL: ${{ steps.pr.outputs.url }}
+        run: gh pr merge "$PR_URL" --merge --delete-branch
