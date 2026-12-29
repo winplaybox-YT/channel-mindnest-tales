@@ -3,8 +3,15 @@ const path = require("node:path");
 const { execFileSync } = require("node:child_process");
 
 const root = path.resolve(__dirname, "../..");
-const liveDir = path.resolve(process.argv[2] ?? process.env.LIVE_REPO_DIR ?? "../Remotion");
-const expectedSha = require(path.join(root, "versions.json"))["remotion-live"];
+const args = process.argv.slice(2);
+const option = (name) => {
+  const index = args.indexOf(name);
+  return index < 0 ? undefined : args[index + 1];
+};
+const positional = args.find((arg, index) => !arg.startsWith("--") && args[index - 1] !== "--live" && args[index - 1] !== "--out");
+const liveDir = path.resolve(option("--live") ?? positional ?? process.env.LIVE_REPO_DIR ?? "../Remotion");
+const outputPath = path.resolve(option("--out") ?? path.join(__dirname, "remotion-parity.json"));
+const expectedSha = process.env.REMOTION_EXPECTED_SHA ?? require(path.join(root, "versions.json"))["remotion-live"];
 const liveSha = execFileSync("git", ["-C", liveDir, "rev-parse", "HEAD"], { encoding: "utf8" }).trim();
 const liveStatus = execFileSync("git", ["-C", liveDir, "status", "--porcelain", "--untracked-files=no"], {
   encoding: "utf8",
@@ -23,7 +30,6 @@ require("tsx/cjs");
 const { CHANNELS, dateOfPost, postNumber, slotTimeISO, startDateOf } = require(path.join(liveDir, "channels/channels.ts"));
 const { mindNestCount } = require(path.join(liveDir, "content/mindnest/fables.ts"));
 const fableCount = mindNestCount();
-const fixturePath = path.join(__dirname, "remotion-parity.json");
 const channels = {};
 
 for (const id of Object.keys(CHANNELS).filter((key) => key.startsWith("mindnest-"))) {
@@ -49,8 +55,5 @@ for (const id of Object.keys(CHANNELS).filter((key) => key.startsWith("mindnest-
   };
 }
 
-fs.writeFileSync(
-  fixturePath,
-  JSON.stringify({ source: `Winplaybox/Remotion@${liveSha}`, fableCount, channels }, null, 2) + "\n",
-);
+fs.writeFileSync(outputPath, JSON.stringify({ source: `Winplaybox/Remotion@${liveSha}`, fableCount, channels }, null, 2) + "\n");
 console.log(`Generated MindNest parity fixture from Remotion@${liveSha} (${Object.keys(channels).length} channels, ${fableCount} fables)`);

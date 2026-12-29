@@ -47,7 +47,11 @@ describe("MindNest parity with Winplaybox/Remotion@333a10a04998a91b75b78945caf55
       for (const p of g.posts) {
         expect(meta(id, p.n)).toEqual(p.meta);
         const { style: _unusedLegacyLook, ...expectedProps } = p.resolve;
-        expect(resolve(id, p.n, { requireArt: true })).toEqual(expectedProps);
+        const actualProps = resolve(id, p.n, { requireArt: true });
+        const { art, ...comparableProps } = actualProps;
+        expect(comparableProps).toEqual(expectedProps);
+        if (p.n > 15) expect(art).toBeDefined();
+        else expect(Object.prototype.hasOwnProperty.call(actualProps, "art")).toBe(false);
       }
 
       // Unauthored fables fail closed, matching Remotion.
