@@ -13,7 +13,7 @@ describe("MindNest 11-language schedule", () => {
     }
     for (const id of ENABLED_CHANNEL_IDS) {
       expect(CHANNELS[id].disabled).toBe(false);
-      expect(CHANNELS[id].startDate).toBe("2026-11-18");
+      expect(CHANNELS[id].startDate).toBe("2026-12-14");
     }
   });
 
@@ -29,7 +29,7 @@ describe("MindNest 11-language schedule", () => {
   });
 
   test("dueSlots schedules enabled channels in IST and never schedules disabled en/pt/fr", () => {
-    const from = new Date("2026-11-18T00:00:00+05:30");
+    const from = new Date("2026-12-14T00:00:00+05:30");
     const slots = dueSlots(from, 24, 15);
     expect(slots).toHaveLength(8);
     const ids = new Set(slots.map((s) => s.channel));
@@ -38,8 +38,8 @@ describe("MindNest 11-language schedule", () => {
     expect(ids.has("mindnest-fr")).toBe(false);
     for (const s of slots) {
       expect(s.n).toBe(1);
-      expect(s.date).toBe("2026-11-18");
-      expect(s.publishAt).toBe(slotTimeISO("2026-11-18", CHANNELS[s.channel].slots[0]!));
+      expect(s.date).toBe("2026-12-14");
+      expect(s.publishAt).toBe(slotTimeISO("2026-12-14", CHANNELS[s.channel].slots[0]!));
     }
   });
 });

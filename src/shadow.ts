@@ -2,6 +2,7 @@ import type { PostMeta } from "./channel";
 
 export const SHADOW_DAYS = 7;
 export const MIN_SSIM = 0.98;
+export const SHADOW_FRAMES = [15, 120] as const;
 
 export interface SlotSnapshot {
   channel: string;
@@ -45,10 +46,17 @@ export function compareSnapshots(a: SlotSnapshot, b: SlotSnapshot): string[] {
   return d;
 }
 
-export function ssimFailures(ssim: Record<string, number>, min = MIN_SSIM): string[] {
-  return Object.entries(ssim)
-    .filter(([, v]) => !(v >= min))
-    .map(([k, v]) => `frame ${k}: SSIM ${v} < ${min}`);
+export function ssimFailures(
+  ssim: Record<string, number>,
+  min = MIN_SSIM,
+  frames: readonly number[] = SHADOW_FRAMES,
+): string[] {
+  return frames.flatMap((frame) => {
+    const key = String(frame);
+    if (!Object.prototype.hasOwnProperty.call(ssim, key)) return [`frame ${frame}: SSIM missing`];
+    const value = ssim[key]!;
+    return value >= min ? [] : [`frame ${frame}: SSIM ${value} < ${min}`];
+  });
 }
 
 export function streak(records: DayRecord[]): number {
