@@ -146,7 +146,7 @@ async function main(): Promise<void> {
       assert.ok(fs.statSync(sourceDir).isDirectory(), `Remotion is missing fable ${n} art assets`);
       assets.push({ source: sourceDir, destination: path.join(root, "public/mindnest-v2/storybook-classic", `fable-${n}`) });
     }
-    for (const [file, content] of [...changes, ...artFiles]) {
+    for (const [file, content] of artFiles) {
       if (fs.existsSync(file)) assert.equal(fs.readFileSync(file, "utf8"), content, `${path.relative(root, file)} already exists with different contents`);
     }
     for (const { source, destination } of assets) {
