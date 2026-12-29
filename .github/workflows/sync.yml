@@ -1,5 +1,9 @@
 name: Sync Remotion fables
 
+concurrency:
+  group: mindnest-sync
+  cancel-in-progress: false
+
 on:
   workflow_dispatch:
   schedule:
@@ -14,10 +18,12 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
       - uses: actions/checkout@v4
         with:
-          token: ${{ secrets.MINDNEST_SYNC_TOKEN }}
           path: channel
       - id: pins
         working-directory: channel
@@ -72,19 +78,41 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
             echo "sha=$sha" >> "$GITHUB_OUTPUT"
           fi
-      - if: steps.sync.outputs.changed == 'true'
+      - id: guard
+        if: steps.sync.outputs.changed == 'true'
+        name: Skip duplicate sync
+        working-directory: channel
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REMOTION_SHA: ${{ steps.sync.outputs.sha }}
+        run: |
+          branch="sync/remotion-${REMOTION_SHA:0:7}"
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null; then
+            echo "Skipping sync: $branch already exists on origin."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          open_sync_pr="$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 1000 --json headRefName --jq 'any(.[]; .headRefName | startswith("sync/remotion-"))')"
+          if [ "$open_sync_pr" = "true" ]; then
+            echo "Skipping sync: an open sync PR already exists."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+      - if: steps.sync.outputs.changed == 'true' && steps.guard.outputs.skip != 'true'
         name: Validate sync
         working-directory: channel
         run: npm ci --no-audit --no-fund && npm run private && npm run check && ./scripts/golden.sh
-      - if: steps.sync.outputs.changed == 'true'
+      - if: steps.sync.outputs.changed == 'true' && steps.guard.outputs.skip != 'true'
         id: pr
         name: Push and open sync pull request
         working-directory: channel
         env:
-          GH_TOKEN: ${{ secrets.MINDNEST_SYNC_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
           REMOTION_SHA: ${{ steps.sync.outputs.sha }}
         run: |
           branch="sync/remotion-${REMOTION_SHA:0:7}"
+          run_url="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branch"
@@ -92,17 +120,11 @@ jobs:
           if [ -d content/mindnest/art ]; then git add -A -- content/mindnest/art; fi
           git commit -m "sync: Remotion MindNest fables ${REMOTION_SHA:0:7}"
           git push origin "$branch"
-          pr="$(gh pr create --base main --head "$branch" --title "Sync MindNest fables from Remotion ${REMOTION_SHA:0:7}" --body "Automated append-only sync from Remotion@${REMOTION_SHA}. Full checks and golden parity passed before opening this PR.")"
+          pr="$(gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" --title "Sync MindNest fables from Remotion ${REMOTION_SHA:0:7}" --body "Automated append-only sync from Remotion@${REMOTION_SHA}. Full checks and golden parity passed. Checks ran in run ${run_url}.")"
           echo "url=$pr" >> "$GITHUB_OUTPUT"
-      - if: steps.sync.outputs.changed == 'true'
-        name: Wait for pull request checks
-        env:
-          GH_TOKEN: ${{ github.token }}
-          PR_URL: ${{ steps.pr.outputs.url }}
-        run: gh pr checks "$PR_URL" --watch
-      - if: steps.sync.outputs.changed == 'true'
+      - if: steps.sync.outputs.changed == 'true' && steps.guard.outputs.skip != 'true'
         name: Merge checked pull request
         env:
-          GH_TOKEN: ${{ secrets.MINDNEST_SYNC_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
           PR_URL: ${{ steps.pr.outputs.url }}
         run: gh pr merge "$PR_URL" --merge --delete-branch
