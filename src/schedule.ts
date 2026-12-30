@@ -36,6 +36,27 @@ export interface DueSlot {
   publishAt: string;
 }
 
+export interface DueSlotSelection {
+  include: DueSlot[];
+  skipped: DueSlot[];
+}
+
+export function selectDueSlots(
+  slots: readonly DueSlot[],
+  now: Date,
+  hasFable: (n: number) => boolean,
+): DueSlotSelection {
+  const today = todayIST(now);
+  const include: DueSlot[] = [];
+  const skipped: DueSlot[] = [];
+  for (const slot of slots) {
+    const date = dateOfPost(slot.channel, slot.n);
+    if (date > today && !hasFable(slot.n)) skipped.push(slot);
+    else include.push(slot);
+  }
+  return { include, skipped };
+}
+
 /**
  * Every enabled MindNest channel slot whose IST time falls in [from + lead, from + lead + hours].
  * Disabled languages (en/pt/fr) are never scheduled.

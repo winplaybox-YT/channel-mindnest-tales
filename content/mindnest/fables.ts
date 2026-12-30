@@ -2450,8 +2450,12 @@ const FABLES: Fable[] = [
 
 export const mindNestCount = () => FABLES.length;
 
+const fableAt = (n: number): Fable | undefined => FABLES[Math.floor(n) - 1];
+
+export const hasFable = (n: number): boolean => Boolean(fableAt(n));
+
 function fable(n: number): Fable {
-  const f = FABLES[Math.floor(n) - 1];
+  const f = fableAt(n);
   if (!f) throw new Error(`MindNest fable #${n} is not written yet in content/mindnest/fables.ts`);
   return f;
 }
