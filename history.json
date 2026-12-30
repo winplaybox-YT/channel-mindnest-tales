@@ -82,5 +82,108 @@
         "ok": true
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "liveSha": "f9f2d992c481dabbe5e3bb13c7e4a22a31ee91a2",
+    "ok": true,
+    "slots": [
+      {
+        "channel": "mindnest-hi",
+        "slot": 0,
+        "n": 17,
+        "diffs": [],
+        "ssim": {
+          "15": 1,
+          "120": 1
+        },
+        "renderSeconds": 10.5,
+        "ok": true
+      },
+      {
+        "channel": "mindnest-es",
+        "slot": 0,
+        "n": 17,
+        "diffs": [],
+        "ssim": {
+          "15": 1,
+          "120": 1
+        },
+        "renderSeconds": 6.1,
+        "ok": true
+      },
+      {
+        "channel": "mindnest-ar",
+        "slot": 0,
+        "n": 17,
+        "diffs": [],
+        "ssim": {
+          "15": 1,
+          "120": 1
+        },
+        "renderSeconds": 6.5,
+        "ok": true
+      },
+      {
+        "channel": "mindnest-de",
+        "slot": 0,
+        "n": 17,
+        "diffs": [],
+        "ssim": {
+          "15": 1,
+          "120": 1
+        },
+        "renderSeconds": 6.4,
+        "ok": true
+      },
+      {
+        "channel": "mindnest-ja",
+        "slot": 0,
+        "n": 17,
+        "diffs": [],
+        "ssim": {
+          "15": 1,
+          "120": 1
+        },
+        "renderSeconds": 6.6,
+        "ok": true
+      },
+      {
+        "channel": "mindnest-ko",
+        "slot": 0,
+        "n": 17,
+        "diffs": [],
+        "ssim": {
+          "15": 1,
+          "120": 1
+        },
+        "renderSeconds": 6.4,
+        "ok": true
+      },
+      {
+        "channel": "mindnest-fil",
+        "slot": 0,
+        "n": 17,
+        "diffs": [],
+        "ssim": {
+          "15": 1,
+          "120": 1
+        },
+        "renderSeconds": 6.4,
+        "ok": true
+      },
+      {
+        "channel": "mindnest-vi",
+        "slot": 0,
+        "n": 17,
+        "diffs": [],
+        "ssim": {
+          "15": 1,
+          "120": 1
+        },
+        "renderSeconds": 6.4,
+        "ok": true
+      }
+    ]
   }
 ]
