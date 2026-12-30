@@ -1,5 +1,20 @@
 import { CHANNEL_IDS, CHANNELS, DISABLED_MINDNEST_LANGS, ENABLED_CHANNEL_IDS } from "../src/channel";
-import { dateOfPost, dayNumber, dueSlots, postNumber, slotOfPost, slotTimeISO } from "../src/schedule";
+import { hasFable, mindNestCount } from "../content/mindnest/fables";
+import { dateOfPost, dayNumber, dueSlots, postNumber, selectDueSlots, slotOfPost, slotTimeISO, todayIST, type DueSlot } from "../src/schedule";
+
+const dueSlot = (n: number): DueSlot => {
+  const channel = "mindnest-de";
+  const date = dateOfPost(channel, n);
+  const slot = slotOfPost(channel, n);
+  return {
+    channel,
+    lang: "de",
+    n,
+    date,
+    slot,
+    publishAt: slotTimeISO(date, CHANNELS[channel].slots[slot]!),
+  };
+};
 
 describe("MindNest 11-language schedule", () => {
   test("owns all 11 MindNest config ids with en/pt/fr disabled", () => {
@@ -41,5 +56,37 @@ describe("MindNest 11-language schedule", () => {
       expect(s.date).toBe("2026-12-14");
       expect(s.publishAt).toBe(slotTimeISO("2026-12-14", CHANNELS[s.channel].slots[0]!));
     }
+  });
+
+  test("drops future slots only when their fable has not been synced", () => {
+    const now = new Date("2026-12-30T12:00:00Z");
+    const futureMissing = dueSlot(mindNestCount() + 1);
+    const todayMissing = dueSlot(mindNestCount() + 1);
+    const futurePresent = dueSlot(mindNestCount());
+
+    const missingFuture = selectDueSlots([futureMissing], now, hasFable);
+    expect(missingFuture.include).toEqual([]);
+    expect(missingFuture.skipped).toEqual([futureMissing]);
+
+    const today = new Date("2026-12-31T12:00:00Z");
+    const todaySelection = selectDueSlots([todayMissing], today, hasFable);
+    expect(todaySelection.include).toEqual([todayMissing]);
+    expect(todaySelection.skipped).toEqual([]);
+
+    const beforePresent = new Date("2026-12-29T12:00:00Z");
+    const presentSelection = selectDueSlots([futurePresent], beforePresent, hasFable);
+    expect(presentSelection.include).toEqual([futurePresent]);
+    expect(presentSelection.skipped).toEqual([]);
+  });
+
+  test("uses the IST date at midnight when filtering future missing fables", () => {
+    const now = new Date("2026-12-30T18:40:00Z");
+    const todayMissing = dueSlot(mindNestCount() + 1);
+    const futureMissing = dueSlot(mindNestCount() + 2);
+    expect(todayIST(now)).toBe("2026-12-31");
+
+    const selection = selectDueSlots([todayMissing, futureMissing], now, hasFable);
+    expect(selection.include).toEqual([todayMissing]);
+    expect(selection.skipped).toEqual([futureMissing]);
   });
 });
